@@ -4,6 +4,10 @@ Welcome to the ontology wiki!
 
 This ontology is designed to improve the transparency and communicability of these processes. In order to gather the specific needs of different users, a number of use cases have been formulated [here](Use-Cases).
 
+## [Best Practice Principles](Best-Practice-Principles)
+Based on the book _Building Ontologies with Basic Formal Ontology_ by Robert Arp, Barry Smith and Andrew D. Spear, some best practice principles are derived for the OEO. The collection is a guideline for OEO developers and reviewers to achieve and maintain a high quality of the ontology. [Read more](Best-Practice-Principles)
+
 ## Openmod Discussion
 
 During the Openmod Workshop in Zürich there was a [working group on the common ontology](https://forum.openmod-initiative.org/t/developing-a-common-ontology-for-energy-system-analysis/783/6).
+
