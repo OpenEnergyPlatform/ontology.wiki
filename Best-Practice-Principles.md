@@ -13,6 +13,8 @@ The OEO is an ontology of the energy system modelling domaine. Regarding the sel
 ### 3. Do not reinvent the wheel. 
 There are already plenty of terminologies and ontologies which might be useful for the OEO. Employ them.
 
+### tbc
+
 ## Principles for Definitions
 ### 1. Provide all (nonroot) terms with definitions! 
 Provide all (nonroot) terms with definitions! ALL.
@@ -31,3 +33,6 @@ For example a definition for _wind turbine_ which may be an immediate child of _
 
 ### 3. Use simple terms.
 Use simpler terms than the term you are defining, the improve the intelligibility of the definition. 
+
+## Principles for taxonomy
+### tbc
