@@ -6,4 +6,4 @@ Based on the book _Building Ontologies with Basic Formal Ontology_ by Robert Arp
 ### 1. What is to consider for the chioce of terms? [Principles for Terminology](Principles-for-Terminology)
 ### 2. What is to consider for creating definitions? [Principles for Definitions](Principles-for-Definitions)
 Always provide all (nonroot) terms with definitions.
-### 3. What is to consider for the OEO structure? Principles for Taxonomy
+### 3. What is to consider for the OEO structure? [Principles for Taxonomy](Principles-for-Taxonomy)
