@@ -1,0 +1,28 @@
+Continuants continue to exist though time , they may loose or gain parts, BUT at each point in time at which they exist, they exist completely.
+
+## 1. BFO: Independent Continuant
+### 1.1 BFO: Material Entity
+#### 1.1.1 BFO: Object 
+Objects are 3D and "maximally selfconnected", which often means that they have a "physical layer" or membrane around. E.g. a human being or a tomatoe.
+#### 1.1.2 BFO: Fiat Object Part
+Part of an object, that are not objects itself. E.g. an undetached arm of a human being.
+#### 1.1.3 BFO: Object Aggregate
+A group ob objects. E.g. a dance troupe, a pile of stones.
+### 1.2 BFO: Immaterial Entity
+They have a material host. The immaterial entity can change its location, shape and size, as their material host changes.
+#### 1.2.1 BFO: Site
+#### 1.2.2 BFO: Spatial Region
+#### 1.2.3 BFO: Continuant Fiat Boundary
+
+## 2. BFO: Generically Dependent Continuant
+GDCs are dependent on an BFO: Independent Continuant, but not on a specific one. They can be moved from one host to another. E.g. a PDF-File, which can be moved from one device to another. 
+
+## 3. BFO: Specifically Dependent Continuant
+SDCs is dependent on a specific Independent Continuant, that is its bearer. It cannot be moved from one bearer to another.
+### 3.1 BFO: Quality
+A Quality of an Independent Continuant can be its mass, its color, its shape, ...
+#### 3.1.1 BFO: Relational Quality
+Some Qualities are Relational Entities. This is the case when they have a plurality of independent bearers, e.g. a marriage bond between two persons.
+### 3.2 BFO: Realizable Entity
+#### 3.2.1 BFO: Role
+#### 3.2.2 BFO: Disposition
