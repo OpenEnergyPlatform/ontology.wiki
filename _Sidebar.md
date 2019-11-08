@@ -7,5 +7,5 @@
     * [Principles for Definitions](/OpenEnergyPlatform/ontology/wiki/Principles-for-Definitions)
     * [Principles for Taxonomy](/OpenEnergyPlatform/ontology/wiki/Principles-for-Taxonomy)
   * [Classes of the BFO Upper Ontology](BFO-Upper-Ontology-Classes)
-    * A) [BFO: Continuant](/OpenEnergyPlatform/ontology/wiki/BFO:-Continuant)
-    * B) BFO: Occurant
+    * [BFO: Continuant](/OpenEnergyPlatform/ontology/wiki/BFO:-Continuant)
+    * [BFO: Occurent](/OpenEnergyPlatform/ontology/wiki/BFO:-Occurent)
