@@ -18,5 +18,12 @@ There are already plenty of terminologies and ontologies which might be useful f
 
 ### 6. Ensure univocity of terms and relational expressions.
 
-### 7. Focus on the general.
+### 7. What about mass nouns?
+Mass nouns are terms such as 'water',  'gas',  'fuel', ... That means, it is possible to ask _how much_ water there is, but not without asking e.g. _how many litres_ of water there are. 
+
+Mass nouns can be part of the OEO, when their definition makes clear, that the term refers to "a portion of" water, gas, air, ... Mass nouns can be classified as _BFO: object aggegates_ or _BFO: fiat object part_, depending on the definition. 
+
+[Here](https://github.com/OpenEnergyPlatform/ontology/pull/58) is also an issue disussing mass nouns inside the OEO.
+
+### 8. Focus on the general.
 General terms are universals and defined classes. Particulars, which are instances of universals, are to be avoided. 
