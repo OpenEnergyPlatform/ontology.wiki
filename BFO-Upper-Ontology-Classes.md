@@ -2,12 +2,12 @@ Here a brief overview on the BFO classes, explained by examples. Please choose a
 
 The great two super classes are *BFO: Continuant* and *BFO: Occurent*.
 
-## [BFO: Continuant](OpenEnergyPlatform/ontology/wiki/BFO:-Continuant)
+## [BFO: Continuant](https://github.com/OpenEnergyPlatform/ontology/wiki/BFO:-Continuant)
 Continuants continue to exist though time , they may loose or gain parts, BUT at each point in time at which they exist, they exist completely. 
 
-Description of [subclasses](OpenEnergyPlatform/ontology/wiki/BFO:-Continuant).
+Description of [subclasses](https://github.com/OpenEnergyPlatform/ontology/wiki/BFO:-Continuant).
 
-## [BFO: Occurent](OpenEnergyPlatform/ontology/wiki/BFO:-Occurent)
+## [BFO: Occurent](https://github.com/OpenEnergyPlatform/ontology/wiki/BFO:-Occurent)
 Occurents are entities that occur, happen, unfold or develop in time. 
 
-Description of [subclasses](OpenEnergyPlatform/ontology/wiki/BFO:-Occurent).
+Description of [subclasses](https://github.com/OpenEnergyPlatform/ontology/wiki/BFO:-Occurent).
