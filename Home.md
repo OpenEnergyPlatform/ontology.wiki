@@ -10,6 +10,8 @@ Based on the book _Building Ontologies with Basic Formal Ontology_ by Robert Arp
 ## [Classes of the BFO Upper Ontology](BFO-Upper-Ontology-Classes)
 Brief description of classes goes [here](BFO-Upper-Ontology-Classes).
 
+## [Ontology test guide](ontology-test-guide)
+
 ## Openmod Discussion
 
 During the Openmod Workshop in Zürich there was a [working group on the common ontology](https://forum.openmod-initiative.org/t/developing-a-common-ontology-for-energy-system-analysis/783/6).
