@@ -26,3 +26,4 @@ Some Qualities are Relational Entities. This is the case when they have a plural
 ### 3.2 BFO: Realizable Entity
 #### 3.2.1 BFO: Role
 #### 3.2.2 BFO: Disposition
+If a disposition ceases to exist, then its bearer is physically changed. Example: the disposition of a portion of metal in to conduct electrons
