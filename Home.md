@@ -11,6 +11,7 @@ Based on the book _Building Ontologies with Basic Formal Ontology_ by Robert Arp
 Brief description of classes goes [here](BFO-Upper-Ontology-Classes).
 
 ## [Ontology test guide](ontology-test-guide)
+How one can perform test on an ontology.
 
 ## Openmod Discussion
 
