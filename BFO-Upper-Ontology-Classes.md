@@ -1,4 +1,4 @@
-Here a brief overview on the BFO classes, explained by examples. Please choose an adequate upper class for new terms or else discuss it in an issue.
+Here a brief overview on the BFO classes, explained by examples. Please choose an adequate upper class for new terms or else discuss it in an issue. BFO classes are based ased on the book _Building Ontologies with Basic Formal Ontology_ by Robert Arp, Barry Smith and Andrew D. Spear, MIT Press 2015 and ....
 
 The great two super classes are *BFO: Continuant* and *BFO: Occurent*.
 
