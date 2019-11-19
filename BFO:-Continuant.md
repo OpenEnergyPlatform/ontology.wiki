@@ -27,6 +27,8 @@ A Quality of an Independent Continuant can be its mass, its color, its shape, ..
 #### 3.1.1 BFO: Relational Quality
 Some Qualities are Relational Entities. This is the case when they have a plurality of independent bearers, e.g. a marriage bond between two persons.
 ### 3.2 BFO: Realizable Entity
+Inheres in an independent continuant and has to be realised in a process.
 #### 3.2.1 BFO: Role
+If a role ceases to exist, its bearer is notphysically changed.
 #### 3.2.2 BFO: Disposition
 If a disposition ceases to exist, then its bearer is physically changed. Example: the disposition of a portion of metal in to conduct electrons
