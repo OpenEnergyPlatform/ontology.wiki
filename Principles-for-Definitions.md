@@ -14,4 +14,4 @@ For example a definition for _wind turbine_ which may be an immediate child of _
 
 
 ### 3. Use simple terms.
-Use simpler terms than the term you are defining, the improve the intelligibility of the definition. 
+Use simpler terms than the term you are defining. This improves the intelligibility of the definition. 
