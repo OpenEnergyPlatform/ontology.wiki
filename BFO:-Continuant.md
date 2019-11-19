@@ -11,8 +11,11 @@ A group ob objects. E.g. a dance troupe, a pile of stones.
 ### 1.2 BFO: Immaterial Entity
 They have a material host. The immaterial entity can change its location, shape and size, as their material host changes.
 #### 1.2.1 BFO: Site
+A three-dimensional immaterial part of a material entity. E.g. a hole in the interior of a portion of cheese.
 #### 1.2.2 BFO: Spatial Region
+One- to three- dimensional part of space. E.g. a cube-shaped region of space (three dimensional).
 #### 1.2.3 BFO: Continuant Fiat Boundary
+A zero- to two- dimensional immaterial boundary of a material entity. E.g. the north pole.
 
 ## 2. BFO: Generically Dependent Continuant
 GDCs are dependent on an BFO: Independent Continuant, but not on a specific one. They can be moved from one host to another. E.g. a PDF-File, which can be moved from one device to another. 
