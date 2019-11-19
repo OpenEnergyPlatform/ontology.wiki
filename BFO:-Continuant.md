@@ -29,6 +29,6 @@ Some Qualities are Relational Entities. This is the case when they have a plural
 ### 3.2 BFO: Realizable Entity
 Inheres in an independent continuant (bearer) and has to be realised in a process in which the bearer participates. The realizable entity can have periods of actualization and periods of dormancy.
 #### 3.2.1 BFO: Role
-If a role ceases to exist, its bearer is not physically changed.
+If a role ceases to exist, its bearer is not physically changed. Examples: The role of a stone in marking a boundary. Being bankrupt.
 #### 3.2.2 BFO: Disposition
 If a disposition ceases to exist, then its bearer is physically changed. Example: the disposition of a portion of metal in to conduct electrons
