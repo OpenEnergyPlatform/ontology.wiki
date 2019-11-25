@@ -31,4 +31,4 @@ Inheres in an independent continuant (bearer) and has to be realised in a proces
 #### 3.2.1 BFO: Role
 If a role ceases to exist, its bearer is not physically changed. Examples: The role of a stone in marking a boundary. Being bankrupt.
 #### 3.2.2 BFO: Disposition
-If a disposition ceases to exist, then its bearer is physically changed. Example: the disposition of a portion of metal in to conduct electrons
+If a disposition ceases to exist, then its bearer is physically changed. Example: the disposition of a portion of metal  to conduct electrons
