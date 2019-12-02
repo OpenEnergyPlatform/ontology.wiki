@@ -3,11 +3,11 @@ Continuants continue to exist though time , they may loose or gain parts, BUT at
 ## 1. BFO: Independent Continuant
 ### 1.1 BFO: Material Entity
 #### 1.1.1 BFO: Object 
-Objects are 3D and "maximally selfconnected", which often means that they have a "physical layer" or membrane around. E.g. a human being or a tomatoe.
+Objects are 3D and "maximally selfconnected", which often means that they have a "physical layer" or membrane around. E.g. a human being or a tomato.
 #### 1.1.2 BFO: Fiat Object Part
 Part of an object, that are not objects itself. E.g. an undetached arm of a human being.
 #### 1.1.3 BFO: Object Aggregate
-A group ob objects. E.g. a dance troupe, a pile of stones.
+A group of objects. E.g. a dance troupe, a pile of stones.
 ### 1.2 BFO: Immaterial Entity
 They have a material host. The immaterial entity can change its location, shape and size, as their material host changes.
 #### 1.2.1 BFO: Site
@@ -31,4 +31,4 @@ Inheres in an independent continuant (bearer) and has to be realised in a proces
 #### 3.2.1 BFO: Role
 If a role ceases to exist, its bearer is not physically changed. Examples: The role of a stone in marking a boundary. Being bankrupt.
 #### 3.2.2 BFO: Disposition
-If a disposition ceases to exist, then its bearer is physically changed. Example: the disposition of a portion of metal  to conduct electrons
+If a disposition ceases to exist, then its bearer is physically changed. Example: the disposition of a portion of metal to conduct electrons
