@@ -13,6 +13,8 @@ Brief description of classes goes [here](BFO-Upper-Ontology-Classes).
 ## [Ontology test guide](ontology-test-guide)
 How one can perform test on an ontology.
 
+## [OEO Steering Committee](oeo-sc)
+
 ## Openmod Discussion
 
 During the Openmod Workshop in Zürich there was a [working group on the common ontology](https://forum.openmod-initiative.org/t/developing-a-common-ontology-for-energy-system-analysis/783/6).
