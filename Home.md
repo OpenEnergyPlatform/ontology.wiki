@@ -14,6 +14,7 @@ Brief description of classes goes [here](BFO-Upper-Ontology-Classes).
 How one can perform test on an ontology.
 
 ## [OEO Steering Committee](oeo-sc)
+Information about the Steering Committee.
 
 ## Openmod Discussion
 
