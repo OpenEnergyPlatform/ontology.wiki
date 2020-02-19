@@ -21,6 +21,6 @@ Die Mitglieder sind:
 
 Die zentrale Platform für die Arbeiten und Kommunikation zur Ontologie ist das GitHub-Repository.
 
-GitHub der Ontologie: https://github.com/OpenEnergyPlatform/ontology
-GitHub-Team: https://github.com/orgs/OpenEnergyPlatform/teams/steering-committee
-GitHub-Issues: https://github.com/OpenEnergyPlatform/ontology/issues
+GitHub der Ontologie: https://github.com/OpenEnergyPlatform/ontology <br>
+GitHub-Team: https://github.com/orgs/OpenEnergyPlatform/teams/steering-committee <br>
+GitHub-Issues: https://github.com/OpenEnergyPlatform/ontology/issues 
