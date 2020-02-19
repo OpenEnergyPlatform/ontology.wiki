@@ -1,6 +1,6 @@
 ### Was ist eine Ontologie? Was ist die Open Energy Ontology (OEO)?
 
-In der Energiesystemanalyse werden zunehmend komplexere Modelle und Modellverbünde verwendet. Es ergeben sich hohe Anforderungen an die Szenarien-Daten in Bezug auf Umfang, Komplexität, Qualität und Transparenz. Ein aktueller Arbeitsschwerpunkt in SzenarienDB ist die Erstellung einer Ontologie der Energiesystemmodellierungs-Domäne, die **Open Energy Ontology (OEO)**. Dieses projektübergreifende Begriffssystem dient der Identifikation, Diskussion, Harmonisierung und Dokumentation von Wortdefinitionen, verwendeten Begriffen und Abkürzungen. 
+In der Energiesystemanalyse werden zunehmend komplexere Modelle und Modellverbünde verwendet. Es ergeben sich hohe Anforderungen an die Szenarien-Daten in Bezug auf Umfang, Komplexität, Qualität und Transparenz. Ein aktueller Arbeitsschwerpunkt ist die Erstellung einer Ontologie der Energiesystemmodellierungs-Domäne, die **Open Energy Ontology (OEO)**. Dieses projektübergreifende Begriffssystem dient der Identifikation, Diskussion, Harmonisierung und Dokumentation von Wortdefinitionen, verwendeten Begriffen und Abkürzungen. 
 
 
 ### Was ist das Open Energy Steering Committee (OEO-SC)?
