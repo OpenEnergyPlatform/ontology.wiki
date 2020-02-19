@@ -1,11 +1,12 @@
 ### Was ist eine Ontologie? Was ist die Open Energy Ontology (OEO)?
 
 In der Energiesystemanalyse werden zunehmend komplexere Modelle und Modellverbünde verwendet. Es ergeben sich hohe Anforderungen an die Szenarien-Daten in Bezug auf Umfang, Komplexität, Qualität und Transparenz. Ein aktueller Arbeitsschwerpunkt ist die Erstellung einer Ontologie der Energiesystemmodellierungs-Domäne, die **Open Energy Ontology (OEO)**. Dieses projektübergreifende Begriffssystem dient der Identifikation, Diskussion, Harmonisierung und Dokumentation von Wortdefinitionen, verwendeten Begriffen und Abkürzungen. 
+Dieses Begriffssystem dient der ...
 
 
 ### Was ist das Open Energy Steering Committee (OEO-SC)?
 
-Um die Entwicklung der Ontologie zu begleiten, den Bekanntheitsgrad zu erhöhen sowie bestehenden und geplanten Arbeiten einzubinden, wurde ein Lenkungsausschuss berufen: Das **OEO Steering Committee (OEO-SC)**. Regelmäßige, kurzen Telefonkonferenzen werden zur Weitergabe von Informationen über geplante und erledigte Aufgaben sowie persönliche Treffen (z.B. auf bereits geplanten Veranstaltungen). Ein kontinuierlicher Austausch zwischen den Ontologie-Entwickelnden und des OEO-SC erfolgt direkt über GitHub.
+Um die Entwicklung der Ontologie zu begleiten, den Bekanntheitsgrad zu erhöhen sowie bestehenden und geplanten Arbeiten einzubinden, wurde ein Lenkungsausschuss berufen: Das **OEO Steering Committee (OEO-SC)**. Regelmäßige, kurzen Telefonkonferenzen sowie persönliche Treffen (z.B. auf bereits geplanten Veranstaltungen) werden zur Weitergabe von Informationen über geplante und erledigte Aufgaben genutzt.. Ein kontinuierlicher Austausch zwischen den Ontologie-Entwickelnden und des OEO-SC erfolgt direkt über GitHub.
 
 ### Wer ist beteiligt am OEO-SC?
 
