@@ -13,7 +13,7 @@ Brief description of classes goes [here](BFO-Upper-Ontology-Classes).
 ## [Ontology test guide](ontology-test-guide)
 How one can perform test on an ontology.
 
-## [OEO Steering Committee](oeo-sc)
+## [OEO Steering Committee](https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-Steering-Committee)
 Information about the Steering Committee.
 
 ## Openmod Discussion
