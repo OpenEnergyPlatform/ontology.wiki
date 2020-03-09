@@ -21,7 +21,7 @@ There are already plenty of terminologies and ontologies which might be useful f
 ### 7. What about mass nouns?
 Mass nouns are terms such as 'water',  'gas',  'fuel', ... That means, it is possible to ask _how much_ water there is, but not without asking e.g. _how many litres_ of water there are. 
 
-Mass nouns can be part of the OEO, when their definition makes clear, that the term refers to "a portion of" water, gas, air, ... Mass nouns can be classified as _BFO: object aggegates_ or _BFO: fiat object part_, depending on the definition. 
+Mass nouns can be part of the OEO, when their definition makes clear, that the term refers to "a portion of" water, gas, air, etc. They are classified as subclasses of the "PortionOfMatter" class which is a _BFO: object aggregate_. 
 
 [Here](https://github.com/OpenEnergyPlatform/ontology/pull/58) is also an issue disussing mass nouns inside the OEO.
 
