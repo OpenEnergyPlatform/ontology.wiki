@@ -10,6 +10,9 @@ Based on the book _Building Ontologies with Basic Formal Ontology_ by Robert Arp
 ## [Classes of the BFO Upper Ontology](BFO-Upper-Ontology-Classes)
 Brief description of classes goes [here](BFO-Upper-Ontology-Classes).
 
+## [Ontology Visualisation](OWLViz)
+Enables class hierarchies in an OWL ontology to be viewed and incrementally navigated, allowing comparison of the asserted class hierarchy and the inferred class hierarchy.
+
 ## [Ontology test guide](ontology-test-guide)
 How one can perform test on an ontology.
 
