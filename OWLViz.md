@@ -15,4 +15,3 @@
 
 1. [DOT Error](https://github.com/protegeproject/owlviz#troubleshooting) - Set path to dot.exe
 * [File] -> [Preferences] -> [OWLViz] -> "Path to DOT" = `C:\Program Files (x86)\Graphviz2.38\bin\dot.exe`
-1. 
