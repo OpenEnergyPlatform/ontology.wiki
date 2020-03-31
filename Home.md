@@ -13,9 +13,6 @@ Brief description of classes goes [here](BFO-Upper-Ontology-Classes).
 ## [Handling Protégé](Protégé)
 [Protégé](https://en.wikipedia.org/wiki/Prot%C3%A9g%C3%A9_(software)) is a free, open source ontology editor and a knowledge management system. Protégé provides a graphic user interface to define ontologies.
 
-## [Ontology Visualisation](OWLViz)
-Enables class hierarchies in an OWL ontology to be viewed and incrementally navigated, allowing comparison of the asserted class hierarchy and the inferred class hierarchy.
-
 ## [Ontology test guide](ontology-test-guide)
 How one can perform test on an ontology.
 
