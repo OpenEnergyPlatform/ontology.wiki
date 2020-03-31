@@ -8,3 +8,6 @@ https://protege.stanford.edu/products.php#desktop-protege
 ## Change font size
 
 [File] -> [Preferences...] -> [Renderer] -> [Font]
+
+## [Ontology Visualisation](OWLViz)
+Enables class hierarchies in an OWL ontology to be viewed and incrementally navigated, allowing comparison of the asserted class hierarchy and the inferred class hierarchy.
