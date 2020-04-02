@@ -6,6 +6,8 @@ To add the annotation in protege:
 2. click the plus sign next to "Annotation" in the annotations window where definitions etc are added
 3. choose "term tracker item" in the list of annotations on the left side of the opened window (should be all the way down the list)
 4. write the annotation. It's structured like this:
-  issue: https://github.com/OpenEnergyPlatform/ontology/issues/227
-  pull request: https://github.com/OpenEnergyPlatform/ontology/pull/279
+
+     issue: https://github.com/OpenEnergyPlatform/ontology/issues/227  
+     pull request: https://github.com/OpenEnergyPlatform/ontology/pull/279
+     
 5. save and push your changes as usual
