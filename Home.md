@@ -13,9 +13,6 @@ Brief description of classes goes [here](BFO-Upper-Ontology-Classes).
 ## [Handling Protégé](Protégé)
 [Protégé](https://en.wikipedia.org/wiki/Prot%C3%A9g%C3%A9_(software)) is a free, open source ontology editor and a knowledge management system. Protégé provides a graphic user interface to define ontologies.
 
-## [Ontology test guide](ontology-test-guide)
-How one can perform test on an ontology.
-
 ## [OEO Steering Committee](https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-Steering-Committee)
 Information about the Steering Committee.
 
@@ -25,3 +22,4 @@ During the Openmod Workshop in Zürich there was a [working group on the common 
 
 ## [Tutorials](https://github.com/OpenEnergyPlatform/ontology/wiki/Tutorials)
 
+Tutorials on how to set up Protégé, test the ontology, use OwlViz and more
