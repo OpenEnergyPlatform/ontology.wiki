@@ -9,6 +9,4 @@
   * [Classes of the BFO Upper Ontology](BFO-Upper-Ontology-Classes)
     * [BFO: Continuant](/OpenEnergyPlatform/ontology/wiki/BFO:-Continuant)
     * [BFO: Occurent](/OpenEnergyPlatform/ontology/wiki/BFO:-Occurent)
-  * [Ontology test guide](/OpenEnergyPlatform/ontology/wiki/ontology-test-guide)
-  * [Class types](/OpenEnergyPlatform/ontology/wiki/class-types)
   * [Tutorials](/OpenEnergyPlatform/ontology/wiki/Tutorials)
