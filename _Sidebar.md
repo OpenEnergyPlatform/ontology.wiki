@@ -11,4 +11,4 @@
     * [BFO: Occurent](/OpenEnergyPlatform/ontology/wiki/BFO:-Occurent)
   * [Ontology test guide](/OpenEnergyPlatform/ontology/wiki/ontology-test-guide)
   * [Class types](/OpenEnergyPlatform/ontology/wiki/class-types)
-  *[Tutorials](/OpenEnergyPlatform/ontology/wiki/Tutorials)
+  * [Tutorials](/OpenEnergyPlatform/ontology/wiki/Tutorials)
