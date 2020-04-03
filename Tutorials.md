@@ -1,3 +1,7 @@
-set up Protege:
-use term tracker items:
-set up OwlViz: 
+How to...
+* (extern link) [set up Protégé](https://protege.stanford.edu/)
+* [use term tracker items](https://github.com/OpenEnergyPlatform/ontology/wiki/term-tracker-item)
+* [set up OwlViz](https://github.com/OpenEnergyPlatform/ontology/wiki/OWLViz) 
+* [test the ontology](https://github.com/OpenEnergyPlatform/ontology/wiki/ontology-test-guide)
+* [contribute](https://github.com/OpenEnergyPlatform/ontology/blob/dev/CONTRIBUTING.md)
+* [choose a class type](https://github.com/OpenEnergyPlatform/ontology/wiki/Class-types)
