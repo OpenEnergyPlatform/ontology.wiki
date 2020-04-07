@@ -23,7 +23,7 @@ They are structured in three parts:  OEO_[yyyy][xxxx]
 # How to change your settings
 Every user has to set his protégé user settings according to the structure of the identifiers used in the OEO.  
 
-This is done by clicking on `File -> Preferences -> new entities`. 
+This is done by opening the "oeo.omn" file in Protégé and clicking on `File -> Preferences -> new entities`. 
 
 Then the following settings are selected:
 
