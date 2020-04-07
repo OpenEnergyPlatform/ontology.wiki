@@ -5,12 +5,12 @@ To get a personal user ID, add yourself to the list at the end of this page.
  See the [#133](https://github.com/OpenEnergyPlatform/ontology/issues/133) for the whole discussion. 
 Alphanumeric identifiers are listed as best practice and commonly used because in most cases their advantages outweigh the disadvantages. A short summary is given below:
 ### Advantages
-- versioning and backward compability: a name for a concept can change in a new version of the ontology without its identifier (in databases etc) having to be changed everywhere
-- user groups: if people talk about the same concept but can't decide on a main name for it they can both be added as labels for this concept and the people can get there own views showing their prefered label
-- better readability of long names: in labels we dont have to use CamelCase so long names like NonRenewableMunicipalWasteFuel would be better readable as "non renewable municipial waste fuel"
+- versioning and backward compability: a name for a concept can change in a new version of the ontology without its identifier (in databases etc) having to be changed everywhere.
+- user groups: if people talk about the same concept but can't decide on a main name for it they can both be added as labels for this concept and the people can get their own views of the ontology showing their preferred label.
+- better readability of long names: in labels we dont have to use CamelCase. Long names like NonRenewableMunicipalWasteFuel are better readable in lower case as "non renewable municipial waste fuel".  
 
 ### Disadvantages
-- the file is harder to read without a tool like protege (that will automatically show labels instead of the alphanumerical identifiers)
+- the file is harder to read without a tool like protege (that will automatically show labels instead of the alphanumerical identifiers).
 
 # Implementation in the OEO
 Identifiers will look like this: OEO_00140123
