@@ -22,23 +22,25 @@ They are structured in three parts:  OEO_[yyyy][xxxx]
 # How to change your settings
 Every user has to set his protégé user settings according to the structure of the identifiers used in the OEO.  
 
-This is done by clicking on File -> Preferences -> new entities. Then the following settings are selected:
+This is done by clicking on `File -> Preferences -> new entities`. 
 
-Select:
-Entity IRI:  
-- Active ontology IRI
-- /
-- Auto-generated ID
+Then the following settings are selected:
 
-Entity Label: 
-- Same as label renderer
+`Entity IRI:`  
+- `Active ontology IRI`
+- `/`
+- `Auto-generated ID`
 
-Auto-generated ID: 
-- Numeric (iterative)
-- prefix: OEO_[your user id] e.g. OEO_0001 if you user ID is 1
-- Digit count: 4
+`Entity Label:` 
+- `Same as label renderer`
 
-check "Remember last ID between Protégé sessions"
+`Auto-generated ID:` 
+- `Numeric (iterative)`
+- `prefix: OEO_[your user id] e.g. OEO_0001 if you user ID is 1`
+- `Digit count: 4`
+
+check `"Remember last ID between Protégé sessions"`
+
 then click "OK"
 
 ![](https://user-images.githubusercontent.com/56925445/78691083-882b8f00-78f8-11ea-9ef6-861a888f347b.png)
