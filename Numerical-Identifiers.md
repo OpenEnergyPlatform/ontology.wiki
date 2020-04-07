@@ -38,6 +38,7 @@ Auto-generated ID:
 - prefix: OEO_[your user id] e.g. OEO_0001 if you user ID is 1
 - Digit count: 4
 
+check "Remember last ID between Protégé sessions"
 then click "OK"
 
-![](https://user-images.githubusercontent.com/56925445/78690271-84e3d380-78f7-11ea-9a25-74bec6cc5d84.png)
+![](https://user-images.githubusercontent.com/56925445/78691083-882b8f00-78f8-11ea-9ef6-861a888f347b.png)
