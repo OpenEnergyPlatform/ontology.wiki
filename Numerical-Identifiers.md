@@ -44,3 +44,12 @@ check `"Remember last ID between Protégé sessions"`
 then click "OK"
 
 ![](https://user-images.githubusercontent.com/56925445/78692279-ec9b1e00-78f9-11ea-8c57-c1e92b22d316.png)
+
+# List of user IDs
+Please add yourself to the list to reserve an ID.
+
+- 0000: entities created before the switch to IDs
+- 0001: @l-emele
+- 0002: @stap-m
+- 0003: @akleinau
+- 0004: @jannahastings
