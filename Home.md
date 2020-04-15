@@ -11,7 +11,7 @@ Based on the book _Building Ontologies with Basic Formal Ontology_ by Robert Arp
 A description of the separate modules the OEO is built of.
 
 ## [Classes of the BFO Upper Ontology](BFO-Upper-Ontology-Classes)
-Brief description of classes goes [here](BFO-Upper-Ontology-Classes).
+A brief description of classes of the BFO Upper Ontology used as the foundation of this ontology.
 
 ## [Handling Protégé](Protégé)
 [Protégé](https://en.wikipedia.org/wiki/Prot%C3%A9g%C3%A9_(software)) is a free, open source ontology editor and a knowledge management system. Protégé provides a graphic user interface to define ontologies.
