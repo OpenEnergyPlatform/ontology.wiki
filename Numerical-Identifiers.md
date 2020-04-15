@@ -1,7 +1,7 @@
 The OEO switched from human readable names to alphanumeric identifiers. 
 To get a personal user ID, add yourself to the list at the end of this page.
 
-# Reasoning
+# Motivation
  See the [#133](https://github.com/OpenEnergyPlatform/ontology/issues/133) for the whole discussion. 
 Alphanumeric identifiers are listed as best practice and commonly used because in most cases their advantages outweigh the disadvantages. A short summary is given below:
 ### Advantages
