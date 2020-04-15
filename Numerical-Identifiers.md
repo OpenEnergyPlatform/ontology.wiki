@@ -44,7 +44,7 @@ check `"Remember last ID between Protégé sessions"`
 
 then click "OK"
 
-![](https://user-images.githubusercontent.com/56925445/78692279-ec9b1e00-78f9-11ea-8c57-c1e92b22d316.png)
+![](https://user-images.githubusercontent.com/56925445/79339344-086d7800-7f29-11ea-804f-1b4e2df3e6d5.png)
 
 # List of user IDs
 Please add yourself to the list to reserve an ID.
