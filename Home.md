@@ -7,6 +7,9 @@ This ontology is designed to improve the transparency and communicability of the
 ## [Best Practice Principles](Best-Practice-Principles)
 Based on the book _Building Ontologies with Basic Formal Ontology_ by Robert Arp, Barry Smith and Andrew D. Spear, MIT Press 2015, some best practice principles are derived for the OEO. The collection is a guideline for OEO developers and reviewers to achieve and maintain a high quality of the ontology. [Read more](Best-Practice-Principles)
 
+## [Structure of the OEO](Structure-of-the-OEO)
+A description of the separate modules the OEO is built of.
+
 ## [Classes of the BFO Upper Ontology](BFO-Upper-Ontology-Classes)
 Brief description of classes goes [here](BFO-Upper-Ontology-Classes).
 
@@ -20,6 +23,6 @@ Information about the Steering Committee.
 
 During the Openmod Workshop in Zürich there was a [working group on the common ontology](https://forum.openmod-initiative.org/t/developing-a-common-ontology-for-energy-system-analysis/783/6).
 
-## [Tutorials](https://github.com/OpenEnergyPlatform/ontology/wiki/Tutorials)
+## [Tutorials](Tutorials)
 
 Tutorials on how to set up Protégé, test the ontology, use OwlViz and more
