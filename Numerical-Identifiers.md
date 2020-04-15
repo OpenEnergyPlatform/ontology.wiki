@@ -1,5 +1,14 @@
 The OEO switched from human readable names to alphanumeric identifiers. 
-To get a personal user ID, add yourself to the list at the end of this page.
+To get a personal user ID, add yourself to the list.
+
+# List of user IDs
+Please add yourself to the list to reserve an ID.
+
+- 0000: entities created before the switch to IDs
+- 0001: @l-emele
+- 0002: @stap-m
+- 0003: @akleinau
+- 0004: @jannahastings
 
 # Motivation
  See the [#133](https://github.com/OpenEnergyPlatform/ontology/issues/133) for the whole discussion. 
@@ -45,12 +54,3 @@ check `"Remember last ID between Protégé sessions"`
 then click "OK"
 
 ![](https://user-images.githubusercontent.com/56925445/79339344-086d7800-7f29-11ea-804f-1b4e2df3e6d5.png)
-
-# List of user IDs
-Please add yourself to the list to reserve an ID.
-
-- 0000: entities created before the switch to IDs
-- 0001: @l-emele
-- 0002: @stap-m
-- 0003: @akleinau
-- 0004: @jannahastings
