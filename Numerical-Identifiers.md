@@ -1,4 +1,4 @@
-Shortly the OEO will switch from human readable names to alphanumeric identifiers. 
+The OEO switched from human readable names to alphanumeric identifiers. 
 To get a personal user ID, add yourself to the list at the end of this page.
 
 # Reasoning
