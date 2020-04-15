@@ -19,7 +19,7 @@ Brief description of classes goes [here](BFO-Upper-Ontology-Classes).
 ## [OEO Steering Committee](https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-Steering-Committee)
 Information about the Steering Committee.
 
-## Openmod Discussion
+## [Openmod Discussion](https://forum.openmod-initiative.org/t/developing-a-common-ontology-for-energy-system-analysis/783/6)
 
 During the Openmod Workshop in Zürich there was a [working group on the common ontology](https://forum.openmod-initiative.org/t/developing-a-common-ontology-for-energy-system-analysis/783/6).
 
