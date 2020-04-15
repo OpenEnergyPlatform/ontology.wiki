@@ -13,7 +13,7 @@ Alphanumeric identifiers are listed as best practice and commonly used because i
 - the file is harder to read without a tool like protege (that will automatically show labels instead of the alphanumerical identifiers).
 
 # Implementation in the OEO
-Identifiers will look like this: OEO_00140123
+Identifiers look like this: OEO_00140123
 
 They are structured in three parts:  OEO_[yyyy][xxxx]
 - "OEO_" identifies them as part of the OEO ontology
