@@ -1,5 +1,8 @@
 Welcome to the ontology wiki!
 
+## [How to change settings to numerical identifiers](Numerical-Identifiers)
+We just changed to numerical identifiers, please change your protégé settings accordingly.
+
 ## [Use Cases](Use-Cases)
 
 This ontology is designed to improve the transparency and communicability of these processes. In order to gather the specific needs of different users, a number of use cases have been formulated [here](Use-Cases).
