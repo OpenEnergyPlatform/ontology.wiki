@@ -10,6 +10,7 @@ Please add yourself to the list to reserve an ID.
 - 0003: @akleinau
 - 0004: @jannahastings
 - 0005: @Vera-IER
+- 0006: @han-f
 
 # Motivation
  See the [#133](https://github.com/OpenEnergyPlatform/ontology/issues/133) for the whole discussion. 
