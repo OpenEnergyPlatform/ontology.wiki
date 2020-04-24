@@ -43,7 +43,7 @@ The members are:
 
 * Name 1 (Institute1)
 * Name 2 (Institute2)
-(Wait for explicit release!)
+(Wait for explicit confirmation!)
 
 ### How can I participate in current and future work? Who can I contact?
 
