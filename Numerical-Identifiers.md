@@ -12,7 +12,7 @@ Please add yourself to the list to reserve an ID.
 - 0005: @Vera-IER
 - 0006: @han-f
 - 0007: @p-kuckertz
-- 0008:
+- 0008: @carstenhoyerklick
 - 0009:
 - 0010:
 - 0011: @Ludee
