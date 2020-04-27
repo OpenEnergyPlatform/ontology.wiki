@@ -30,5 +30,5 @@ During the Openmod Workshop in Zürich there was a [working group on the common 
 
 Tutorials on how to set up Protégé, test the ontology, use OwlViz and more
 
-## [Portion of matter](mass-nouns)
+## [Portion of matter](Explanation-on-mass-nouns)
 How OEO handles matter and portions of matter
