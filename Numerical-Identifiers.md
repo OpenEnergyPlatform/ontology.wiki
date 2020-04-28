@@ -14,8 +14,10 @@ Please add yourself to the list to reserve an ID.
 - 0007: @p-kuckertz
 - 0008: @carstenhoyerklick
 - 0009:
-- 0010:
+- 0010: 
 - 0011: @Ludee
+- 0012:
+- 0013: @christian-rli
 
 # Motivation
  See the [#133](https://github.com/OpenEnergyPlatform/ontology/issues/133) for the whole discussion. 
