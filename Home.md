@@ -11,10 +11,7 @@ This ontology is designed to improve the transparency and communicability of the
 Based on the book _Building Ontologies with Basic Formal Ontology_ by Robert Arp, Barry Smith and Andrew D. Spear, MIT Press 2015, some best practice principles are derived for the OEO. The collection is a guideline for OEO developers and reviewers to achieve and maintain a high quality of the ontology. [Read more](Best-Practice-Principles)
 
 ## [Structure of the OEO](Structure-of-the-OEO)
-A description of the separate modules the OEO is built of.
-
-## [Classes of the BFO Upper Ontology](BFO-Upper-Ontology-Classes)
-A brief description of classes of the BFO Upper Ontology used as the foundation of this ontology.
+A description of the modules, classes and structures the OEO is built of.
 
 ## [Handling Protégé](Protégé)
 [Protégé](https://en.wikipedia.org/wiki/Prot%C3%A9g%C3%A9_(software)) is a free, open source ontology editor and a knowledge management system. Protégé provides a graphic user interface to define ontologies.
@@ -29,6 +26,3 @@ During the Openmod Workshop in Zürich there was a [working group on the common 
 ## [Tutorials](Tutorials)
 
 Tutorials on how to set up Protégé, test the ontology, use OwlViz and more
-
-## [Portion of matter](Explanation-on-mass-nouns)
-How OEO handles matter and portions of matter
