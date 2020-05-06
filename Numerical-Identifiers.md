@@ -2,7 +2,7 @@ The OEO switched from human readable names to alphanumeric identifiers.
 To get a personal user ID, add yourself to the list.
 
 # List of user IDs
-Please add yourself to the list to reserve an ID.
+**Please don't add yourself right now, this will be moved soon!**
 
 - 0000: entities created before the switch to IDs
 - 0001: @l-emele
