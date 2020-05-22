@@ -2,7 +2,7 @@ The OEO switched from human readable names to alphanumeric identifiers.
 To get a personal user ID, add yourself to the list.
 
 # List of user ID's
-The list of user ID's can be found in the main ontology file "oeo.omn". The ID's got added in front of the person they belong to. Please add yourself via pull request.
+The list of user ID's can be found in the main ontology file "oeo.omn". The ID's got added in front of the _dc:contributor_ annotation of the person they belong to. Please add yourself via pull request.
 
 # Motivation
  See the [#133](https://github.com/OpenEnergyPlatform/ontology/issues/133) for the whole discussion. 
