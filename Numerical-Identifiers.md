@@ -1,22 +1,8 @@
 The OEO switched from human readable names to alphanumeric identifiers. 
 To get a personal user ID, add yourself to the list.
 
-# List of user IDs
-**Please don't add yourself right now, this will be moved soon!**
-
-- 0000: entities created before the switch to IDs
-- 0001: @l-emele
-- 0002: @stap-m
-- 0003: @akleinau
-- 0004: @jannahastings
-- 0005: @Vera-IER
-- 0006: @han-f
-- 0007: @p-kuckertz
-- 0008: @carstenhoyerklick
-- 0009: @christian-rli
-- 0010: 
-- 0011: @Ludee
-- 0012: @izzet91
+# List of user ID's
+The list of user ID's can be found in the main ontology file "oeo.omn". The ID's got added in front of the person they belong to. Please add yourself via pull request.
 
 # Motivation
  See the [#133](https://github.com/OpenEnergyPlatform/ontology/issues/133) for the whole discussion. 
