@@ -4,11 +4,15 @@ When an issue is discussed and a conclusion reached, it's time for the implement
 The OEO is structured in several modules with different scopes. If you just change existing classes, find out in which module they are created (please don't confuse with files were they were just imported) and change them there. In most cases please don't make the changes in the oeo.omn file. Most classes there were created in another module and just imported here. 
 
 If you add new classes add them in the file that's most appropriate for your topic:
-- oeo.omn: Change this file if your concepts combine two or more modules and therefore can't be classified in any of the other modules. This should only be the case with object properties that link concepts from different modules together.
-- oeo-physical.omn: Change this file if your concepts concern the "physical world of energy systems modeling" like artificial objects or portion of matter.
-- oeo-model.omn: Change this file if your concepts concern models, studies or other aspects of modeling and documents.
-- oeo-social.omn: Change this file if your concepts concern social aspects like sectors, persons or organisations.
+- **oeo.omn**: Change this file if your concepts combine two or more modules and therefore can't be classified in any of the other modules. This should only be the case with object properties that link concepts from different modules together.
+- **oeo-physical.omn**: Change this file if your concepts concern the "physical world of energy systems modeling" like artificial objects or portion of matter.
+- **oeo-model.omn**: Change this file if your concepts concern models, studies or other aspects of modeling and documents.
+- **oeo-social.omn**: Change this file if your concepts concern social aspects like sectors, persons or organisations.
 Please don't hesitate to ask in your issue where to implement your changes.
+- **oeo-shared.omn**: Change this file if your concepts are needed in two or more other modules and should therefore be included in all of them.
+
+![ontology modules](https://raw.githubusercontent.com/OpenEnergyPlatform/ontology/6d39716f2809d65a7fd5b3a1e75fbea4f76da5fe/figures/OEOModuleVis.svg)
+_Ontology structure at time of release 1.0.0_
 
 ## 2. Open ontology files
 There are at least three ways to open your chosen file in protégé:
@@ -21,3 +25,24 @@ There are at least three ways to open your chosen file in protégé:
 This section lists common changes to make to the ontology:
 
 ### Add classes
+Please make sure you set your protégé preferences to numeric identifiers!
+1. open Entities tab
+2. select parent class
+3. Click the yellow icon on the left to add a new class as subclass 
+
+![add subclass](https://user-images.githubusercontent.com/56925445/86027976-9d184a00-ba31-11ea-8a76-c9ec60d89233.png)
+
+### Add relation to a class
+1. open Entities tab
+2. select the class
+3. click the plus next to "SubClass Of" (or the appropriate field) in the Description window 
+
+![description window](https://user-images.githubusercontent.com/36884905/85980682-26546000-b9e3-11ea-96a3-0200de9c028a.png)
+
+
+### Add annotation to a class
+1. open Entities tab
+2. select the class
+3. click the plus next to "Annotations" in the Annotations window 
+
+![annotations window](https://user-images.githubusercontent.com/36884905/85980620-0f157280-b9e3-11ea-93e7-303deb4e7d7c.png)
