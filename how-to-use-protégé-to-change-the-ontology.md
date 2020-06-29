@@ -1,4 +1,4 @@
-When an issue is discussed and a conclusion reached, it's time for the implementation. Follow the CONTRIBUTING.md to get git set up to implement the changes.
+When an issue is discussed and a conclusion reached, it's time for the implementation. Follow the CONTRIBUTING.md to get git set up to implement the changes. This article expands on step 3, implementing the changes.
 
 ## 1. Choose the right ontology module file
 The OEO is structured in several modules with different scopes. If you just change existing classes, find out in which module they are created (please don't confuse with files were they were just imported) and change them there. In most cases please don't make the changes in the oeo.omn file. Most classes there were created in another module and just imported here. 
