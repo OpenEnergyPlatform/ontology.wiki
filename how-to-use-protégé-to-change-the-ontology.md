@@ -33,6 +33,7 @@ Please make sure you set your protégé preferences to numeric identifiers!
 ![add subclass](https://user-images.githubusercontent.com/56925445/86027976-9d184a00-ba31-11ea-8a76-c9ec60d89233.png)
 
 ### Add relation to a class
+Relations say sth about how the class is related to other classes. They are written in a formal language
 1. open Entities tab
 2. select the class
 3. click the plus next to "SubClass Of" (or the appropriate field) in the Description window 
@@ -41,6 +42,7 @@ Please make sure you set your protégé preferences to numeric identifiers!
 
 
 ### Add annotation to a class
+Annotations say sth about the class itself. They contain additional information in natural language, like definitions and term trackers.
 1. open Entities tab
 2. select the class
 3. click the plus next to "Annotations" in the Annotations window 
