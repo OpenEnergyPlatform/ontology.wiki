@@ -8,8 +8,9 @@ If you add new classes add them in the file that's most appropriate for your top
 - **oeo-physical.omn**: Change this file if your concepts concern the "physical world of energy systems modeling" like artificial objects or portion of matter.
 - **oeo-model.omn**: Change this file if your concepts concern models, studies or other aspects of modeling and documents.
 - **oeo-social.omn**: Change this file if your concepts concern social aspects like sectors, persons or organisations.
-Please don't hesitate to ask in your issue where to implement your changes.
 - **oeo-shared.omn**: Change this file if your concepts are needed in two or more other modules and should therefore be included in all of them.
+
+Please don't hesitate to ask in your issue where to implement your changes.
 
 ![ontology modules](https://raw.githubusercontent.com/OpenEnergyPlatform/ontology/6d39716f2809d65a7fd5b3a1e75fbea4f76da5fe/figures/OEOModuleVis.svg)
 _Ontology structure at time of release 1.0.0_
@@ -25,7 +26,7 @@ There are at least three ways to open your chosen file in protégé:
 This section lists common changes to make to the ontology:
 
 ### Add classes
-Please make sure you set your protégé preferences to numeric identifiers!
+Please make sure you set your protégé preferences to [numeric identifiers](https://github.com/OpenEnergyPlatform/ontology/wiki/Numerical-Identifiers)!
 1. open Entities tab
 2. select parent class
 3. Click the yellow icon on the left to add a new class as subclass 
@@ -42,7 +43,7 @@ Relations say sth about how the class is related to other classes. They are writ
 
 
 ### Add annotation to a class
-Annotations say sth about the class itself. They contain additional information in natural language, like definitions and term trackers.
+Annotations say something about the class itself. They contain additional information in natural language, like definitions and term trackers.
 1. open Entities tab
 2. select the class
 3. click the plus next to "Annotations" in the Annotations window 
