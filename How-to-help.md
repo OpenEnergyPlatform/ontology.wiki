@@ -4,7 +4,7 @@ If you want to help but don't know how to start this article is for you!
 
 ## Get to know our project
 First of all you can download our ontology and click a bit through it to get an overview of what it is about. Githubs [Getting Started page](https://docs.github.com/en/github/getting-started-with-github) as well as Protégé and it's [user guides](https://protegeproject.github.io/protege/) will help you if you're new to Github, ontologies or Protégé. 
-Documents about the structure of our ontology, it's modules, and the underlying bfo ontology, can be found [here](https://github.com/OpenEnergyPlatform/ontology/wiki/Structure-of-the-OEO).
+Documents about the structure of our ontology, it's modules, and the underlying bfo ontology can be found [here](https://github.com/OpenEnergyPlatform/ontology/wiki/Structure-of-the-OEO).
 
 ## Finding issues to contribute
 If you want to start helping first find issues that you think you can help solving. Some ways to do that are:
