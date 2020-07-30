@@ -1,0 +1,21 @@
+## Welcome!
+
+If you want to help but don't know how to start this article is for you!
+
+## Get to know our project
+First of all you can download our ontology and click a bit through it to get an overview of what it is about. Githubs [Getting Started page](https://docs.github.com/en/github/getting-started-with-github) as well as Protégé and it's [user guides](https://protegeproject.github.io/protege/) will help you if you're new to Github, ontologies or Protégé. 
+Documents about the structure of our ontology, it's modules, and the underlying bfo ontology, can be found [here](https://github.com/OpenEnergyPlatform/ontology/wiki/Structure-of-the-OEO).
+
+## Finding issues to contribute
+If you want to start helping first find issues that you think you can help solving. Some ways to do that are:
+- simply scroll through the [Issues page](https://github.com/OpenEnergyPlatform/ontology/issues) and see if you find sth that interests you
+- use our [Issues Project](https://github.com/OpenEnergyPlatform/ontology/projects/3) to find all our issues sorted into...
+   -  "To Dos": issues that got not or little discussed yet
+   - "In discussion": issues that get discussed right now where solutions get proposed and discussed and help is always needed
+   - further categories for issues that are getting implemented, reviewed or are done
+- on the [Issues page](https://github.com/OpenEnergyPlatform/ontology/issues) you have a variety of options to filter the issues by the next milestone, most commented or least updated issues
+
+## Contribute
+- if you are a domain expert you can contribute in discussions to share and help with your knowledge
+- if you are an ontology expert you can contribute in discussions to help categorize the proposed terms and implement them
+- for a more detailled workflow see our [CONTRIBUTING.md](https://github.com/OpenEnergyPlatform/ontology/blob/dev/CONTRIBUTING.md) file
