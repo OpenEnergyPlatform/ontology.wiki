@@ -10,7 +10,7 @@ Documents about the structure of our ontology, its modules, and the underlying b
 If you want to start helping, first find issues that you think you can help solving. Some ways to do that are:
 - simply scroll through the [Issues page](https://github.com/OpenEnergyPlatform/ontology/issues) and see if you find something that interests you
 - use our [Issues Project](https://github.com/OpenEnergyPlatform/ontology/projects/3) to find all our issues sorted into...
-   -  "To Dos": issues that were not discussed yet, or were only discussed a little
+   -  "To Do's": issues that were not discussed yet, or were only discussed a little
    - "In discussion": issues that are under discussion right now, for which solutions are being proposed and discussed, and help is always needed
    - further categories for issues that are getting implemented, reviewed or are done
 - on the [Issues page](https://github.com/OpenEnergyPlatform/ontology/issues) you have a variety of options to filter the issues by the next milestone, most commented or least updated issues
