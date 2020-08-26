@@ -30,3 +30,6 @@ Tutorials on how to set up Protégé, test the ontology, use OwlViz and more.
 ## [Outreach](Outreach)
 
 Documentation and links to press releases and other outreach.
+
+## Documentation of OEO-dev-meetings
+Every couple of weeks, open developer meetings are held, where topics related to OWO developnent are discussed. The documentation can be found here.
