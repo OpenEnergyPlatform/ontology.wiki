@@ -25,4 +25,8 @@ During the Openmod Workshop in Zürich there was a [working group on the common 
 
 ## [Tutorials](Tutorials)
 
-Tutorials on how to set up Protégé, test the ontology, use OwlViz and more
+Tutorials on how to set up Protégé, test the ontology, use OwlViz and more.
+
+## [Outreach](Outreach)
+
+Documentation and links to press releases and other outreach.
