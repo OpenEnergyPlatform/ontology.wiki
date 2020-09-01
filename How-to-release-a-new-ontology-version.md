@@ -1,3 +1,5 @@
+We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching-model/).
+
 1. Create a release branch from dev branch: `git checkout -b releases/v1.2.3`
 2. Update version number in all `*.omn` files.
 3. Change heading of the _unreleased_ section in `CHANGELOG.md` with version number and release date.
