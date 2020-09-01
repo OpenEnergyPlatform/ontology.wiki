@@ -8,3 +8,4 @@ How to...
 * [test the ontology](https://github.com/OpenEnergyPlatform/ontology/wiki/ontology-test-guide)
 * [contribute](https://github.com/OpenEnergyPlatform/ontology/blob/dev/CONTRIBUTING.md)
 * [choose a class type](https://github.com/OpenEnergyPlatform/ontology/wiki/Class-types)
+* [release a new ontology version](https://github.com/OpenEnergyPlatform/ontology/wiki/How-to-release-a-new-ontology-version)
