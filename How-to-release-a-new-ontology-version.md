@@ -1,5 +1,7 @@
 We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching-model/).
 
+# Normal (scheduled) release
+
 1. Create a **release** branch from **dev** branch: `git checkout -b releases/v1.2.3`
 2. Update version number in:
     * all `*.omn` files
@@ -9,3 +11,7 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
     * from **release** branch to **dev** branch
     * from **release** branch to **master** branch
 5. Draft a new release: https://github.com/OpenEnergyPlatform/ontology/releases/new
+
+# Hotfix release
+
+Same workflow as above, but branch from **master** branch instead of **dev** branch.
