@@ -3,7 +3,7 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 1. Create a **release** branch from **dev** branch: `git checkout -b releases/v1.2.3`
 2. Update version number in:
     * all `*.omn` files
-    * `catalog-v001.xml`
+    * _both_ `catalog-v001.xml` files. Attention: there are two catalog files with identical names `src/ontology/catalog-v001.xml` and `src/ontology/edits/catalog-v001.xml`
 3. Change heading of the _unreleased_ section in `CHANGELOG.md` with version number and release date.
 4. Create two pull requests:
     * from **release** branch to **dev** branch
