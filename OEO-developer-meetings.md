@@ -3,6 +3,7 @@
 
 ## OEO dev meeting #8.2 - _money_ : focus on including economic terms
 26.08.2020 9:30 - 12:00
+[Protocol](oeo-dev-docs/oeo-dev-8-2.pdf) 
 
 ## OEO dev meeting #8.3 - _money/FIBO_ : focus on including economic terms
 16.09.2020 14:00 - 17:00
