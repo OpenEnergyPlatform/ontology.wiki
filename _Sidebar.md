@@ -13,4 +13,4 @@
       * [BFO: Occurent](/OpenEnergyPlatform/ontology/wiki/BFO:-Occurent)
     * [Explanation on mass nouns](Explanation-on-mass-nouns)
   * [Tutorials](/OpenEnergyPlatform/ontology/wiki/Tutorials)
-  * [Developer meetings and protocols](https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings)
+  * [Developer meetings and notes](https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings)
