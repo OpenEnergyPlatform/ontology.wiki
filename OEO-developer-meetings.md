@@ -8,3 +8,5 @@
    * [Minutes](https://github.com/OpenEnergyPlatform/ontology/files/5233079/2020-09-16_OEO-DEV_08_3.pdf)
 * 2020-09-16_OEO-DEV_08_3 MONEY
    * [Minutes](https://github.com/OpenEnergyPlatform/ontology/files/5233079/2020-09-16_OEO-DEV_08_3.pdf)
+* 2020-09-21_OEO-DEV_09 REGIONS 
+   * [Protocol] https://github.com/OpenEnergyPlatform/ontology/files/5256724/2020-09-21_OEO-DEV-09_Protokoll.pdf
