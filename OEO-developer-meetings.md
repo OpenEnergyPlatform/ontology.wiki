@@ -1,12 +1,12 @@
 # 2020
 
 * 2020-08-13 OEO-DEV_08
-   * [Protocol](https://github.com/OpenEnergyPlatform/ontology/files/5069921/2020-08-13_OEO-dev-8.pdf)
+   * [Protocol OEO-DEV_08](https://github.com/OpenEnergyPlatform/ontology/files/5069921/2020-08-13_OEO-dev-8.pdf)
    * [Presentation: Recent Work](https://github.com/OpenEnergyPlatform/ontology/files/5073723/20200813_recent.work.pdf)
    * [Presentation: Object Attribute](https://github.com/OpenEnergyPlatform/ontology/files/5073724/20200813_oeo_object_attribute.pdf)
 *  2020-08-26_OEO-DEV_08_2 FIBO
-   * [Protocol](https://github.com/OpenEnergyPlatform/ontology/files/5233079/2020-09-16_OEO-DEV_08_3.pdf)
+   * [Protocol OEO-DEV_08_2](https://github.com/OpenEnergyPlatform/ontology/files/5233079/2020-09-16_OEO-DEV_08_3.pdf)
 * 2020-09-16_OEO-DEV_08_3 MONEY
-   * [Protocol](https://github.com/OpenEnergyPlatform/ontology/files/5233079/2020-09-16_OEO-DEV_08_3.pdf)
+   * [Protocol EO-DEV_08_3](https://github.com/OpenEnergyPlatform/ontology/files/5233079/2020-09-16_OEO-DEV_08_3.pdf)
 * 2020-09-21_OEO-DEV_09 REGIONS 
-   * [Protocol](https://github.com/OpenEnergyPlatform/ontology/files/5256724/2020-09-21_OEO-DEV-09_Protokoll.pdf)
+   * [Protocol OEO-DEV_09](https://github.com/OpenEnergyPlatform/ontology/files/5256724/2020-09-21_OEO-DEV-09_Protokoll.pdf)
