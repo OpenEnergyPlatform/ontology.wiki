@@ -10,3 +10,7 @@
    * [Protocol OEO-DEV_08_3](https://github.com/OpenEnergyPlatform/ontology/files/5233079/2020-09-16_OEO-DEV_08_3.pdf)
 * 2020-09-21_OEO-DEV_09 REGIONS 
    * [Protocol OEO-DEV_09](https://github.com/OpenEnergyPlatform/ontology/files/5256724/2020-09-21_OEO-DEV-09_Protokoll.pdf)
+
+
+# How to add files here:
+Clone the OEO wiki. There is a folder called oeo-dev-docs. Save the respective file there and commit. Link it in the list above.
