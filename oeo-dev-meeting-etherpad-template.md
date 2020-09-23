@@ -1,26 +1,22 @@
-OEO Developer Meeting #XX
+**OEO Developer Meeting #XX**
 
-    https://etherpad.wikimedia.org/p/oeo-dev-XX
+* https://etherpad.wikimedia.org/p/oeo-dev-XX
 
+**Date:**
 
-Date: 
-
-    https://dudle.inf.tu-dresden.de/oeo-dev_XX/
-
-    2020-10-XX
+* https://dudle.inf.tu-dresden.de/oeo-dev_XX/
+* 2020-10-XX
 
 
-Participants: 
+**Participants:**
 
-    moderator: 
-
-    main reporter: 
-
-    next meeting organisier: 
+* moderator: 
+* main reporter: 
+* next meeting organisier: 
 
 
+**Preparation:**
+* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
 
-Preparation: 
-
-
-Subjects: 
+**Subjects:**
