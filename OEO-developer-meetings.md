@@ -1,3 +1,5 @@
+[Documentation and templates for developer meetings](oeo-dev-meeting-plan)
+
 # 2020
 
 * 2020-08-13 OEO-DEV_08
