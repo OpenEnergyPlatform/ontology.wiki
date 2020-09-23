@@ -1,0 +1,26 @@
+OEO Developer Meeting #XX
+
+    https://etherpad.wikimedia.org/p/oeo-dev-XX
+
+
+Date: 
+
+    https://dudle.inf.tu-dresden.de/oeo-dev_XX/
+
+    2020-10-XX
+
+
+Participants: 
+
+    moderator: 
+
+    main reporter: 
+
+    next meeting organisier: 
+
+
+
+Preparation: 
+
+
+Subjects: 
