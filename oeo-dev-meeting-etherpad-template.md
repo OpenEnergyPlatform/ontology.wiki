@@ -18,5 +18,6 @@
 **Preparation:**
 * Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
 * Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+* Already prepare for next meeting: fill out dudle. 
 
 **Subjects:**
