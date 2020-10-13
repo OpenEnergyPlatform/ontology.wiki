@@ -1,5 +1,6 @@
 [Documentation and templates for developer meetings](oeo-dev-meeting-plan)
-_HF: Question: could we consider having the most recent meeting up top, i.e. reverse the order? Like this we see newest developments first. _
+
+_Question: could we consider having the most recent meeting up top, i.e. reverse the order? Like this we see newest developments first._
 
 # 2020
 
