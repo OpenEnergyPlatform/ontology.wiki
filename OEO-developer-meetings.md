@@ -1,6 +1,8 @@
 [Documentation and templates for developer meetings](oeo-dev-meeting-plan)
 
 # 2020
+* 2020-10-14 OEO-DEV_10
+
 
 * 2020-08-13 OEO-DEV_08
    * [Protocol OEO-DEV_08](https://github.com/OpenEnergyPlatform/ontology/files/5069921/2020-08-13_OEO-dev-8.pdf)
