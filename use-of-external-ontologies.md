@@ -15,6 +15,6 @@ An important role plays the bfo upper ontology that structures all our classes i
 - **Modern Science Ontology (ModSci):** This ontology describes the modern sciences and related terms. It does not implement bfo and is currently discussed (#194).
 - **Ontology for Dataset Quality Information (daQ):** This ontology describes quality criteria for datasets. It is currently getting discussed (#16).
 
-##other relevant ontologies
+## other relevant ontologies
 - **enArgus Ontology:** This ontology defines terms about the energy domain in german language. It can be used as a knowledge source as it is close to our domain, but not imported because it is protected and in german.
 
