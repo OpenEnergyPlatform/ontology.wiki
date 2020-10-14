@@ -10,3 +10,11 @@ An important role plays the bfo upper ontology that structures all our classes i
 - **GAZ:** This ontology provides a lot of geographic locations like different states, federal states and regions. It is a large ontology and doesn't use bfo. Because of it's size we decided to not import this ontology, but use it as another namespace when using the oeo, if the classes of GAZ are needed.
 
 ## ontologies in discussion 
+- **Financial Industry Business Ontology (FIBO):** This ontology provides an extensive amount of classes to describe economic terms. It does not use the bfo and has more terms than we need, so we are currently working on creating an excel sheet with the needed classes, definitions and potential oeo superclasses.
+- **OBO Metadata Ontology:** This ontology provides metadata properties and is currently discussed (#409).
+- **Modern Science Ontology (ModSci):** This ontology describes the modern sciences and related terms. It does not implement bfo and is currently discussed (#194).
+- **Ontology for Dataset Quality Information (daQ): This ontology describes quality criteria for datasets. It is currently getting discussed (#16).
+
+##other relevant ontologies
+- **enArgus Ontology:** This ontology defines terms about the energy domain in german language. It can be used as a knowledge source as it is close to our domain, but not imported because it is protected and in german.
+
