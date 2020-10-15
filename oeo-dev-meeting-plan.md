@@ -1,5 +1,10 @@
 # Planing an organising OEO-DEV-meetings
 
+## Regular Meeting
+
+* Everyone is invited to attend the meetings
+* **2nd Wednesday of the month**
+
 ## Create an Etherpad
 
 1. Use the [_Wikimedia Etherpad_](https://etherpad.wikimedia.org/) and name _oeo-dev-[#]_ <br>
@@ -9,7 +14,7 @@ Add the correct version number: _https://etherpad.wikimedia.org/p/oeo-dev-[#]_
 [oeo-dev-meeting-etherpad-template](oeo-dev-meeting-etherpad-template)
 
 
-## Create an appointment poll
+## Additional Meeting: Create an appointment poll
 
 1. Use the [_TU Dresden dudle_](https://dudle.inf.tu-dresden.de/)
 
