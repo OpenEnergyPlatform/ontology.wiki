@@ -1,5 +1,5 @@
 The oeo re-uses other ontologies to support compatability between different ontologies as well as to avoid "re-inventing the wheel". External ontologies can either be used in parallel to the oeo, get imported by the oeo or be in the phase of discussion if and how we want to use them.
-An important role plays the bfo upper ontology that structures all our classes into a bigger world view. External ontologies that also use bfo can be imported as-is. All others have to be looked at to decide which superclasses of the bfo are the best fit for the classes that get importet.
+An important role plays the bfo upper ontology that structures all our classes into a bigger world view. External ontologies that also use bfo can be imported as-is. All others have to be looked at to decide which superclasses of the bfo are the best fit for the classes that get imported.
 
 ## imported ontologies
 - **Information Artifact Ontology (IAO):** This ontology provides classes to describe information artifacts as well as useful annotation properties. It does not use bfo and got classified by us as generically dependent continuant classes. It gets imported through the iao-module and iao-minimal-module, as well as the iao-annotation-module.
@@ -16,5 +16,5 @@ An important role plays the bfo upper ontology that structures all our classes i
 - **Ontology for Dataset Quality Information (daQ):** This ontology describes quality criteria for datasets. It is currently getting discussed (#16).
 
 ## other relevant ontologies
-- **enArgus Ontology:** This ontology defines terms about the energy domain in german language. It can be used as a knowledge source as it is close to our domain, but not imported because it is protected and in german.
+- **enArgus Ontology:** This ontology defines terms about the energy domain in German language. It can be used as a knowledge source as it is close to our domain, but not imported because it is protected and in German.
 
