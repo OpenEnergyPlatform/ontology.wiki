@@ -2,7 +2,7 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 
 # Normal (scheduled) release
 
-1. Make sure that all issues and pull requests that should go into the issue are closed and merged.
+1. Make sure that all issues and pull requests that should go into the issue are closed and merged. These issues are usually collected in a [release milestone](https://github.com/OpenEnergyPlatform/ontology/milestones).
 1. Create a **release** branch from **dev** branch: `git checkout -b releases/v1.2.3`
 1. Update version number in:
     * all `*.omn` and `*.owl` files (oeo.omn, the edit modules and the imported modules)
@@ -13,6 +13,7 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
     * from **release** branch to **master** branch
 1. Draft a new release: https://github.com/OpenEnergyPlatform/ontology/releases/new
 1. Inform @mglauer before actually pressing the release button.
+1. Close the release milestone.
 
 # Hotfix release
 
