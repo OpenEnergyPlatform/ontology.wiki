@@ -11,6 +11,7 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
     * from **release** branch to **dev** branch
     * from **release** branch to **master** branch
 5. Draft a new release: https://github.com/OpenEnergyPlatform/ontology/releases/new
+6. Inform @mglauer before actually pressing the release button.
 
 # Hotfix release
 
