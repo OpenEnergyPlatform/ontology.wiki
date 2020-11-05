@@ -49,3 +49,12 @@ Annotations say something about the class itself. They contain additional inform
 3. click the plus next to "Annotations" in the Annotations window 
 
 ![annotations window](https://user-images.githubusercontent.com/36884905/85980620-0f157280-b9e3-11ea-93e7-303deb4e7d7c.png)
+
+Every class must have at least the following three annotations:
+1. A `label` which is the name of the class.
+2. The `definition` that was agree upon in an issue (or an OEO dev meeting).
+3. A term tracker item which includes both the issue of the discussion and the pull request implementing the class (or changes to the class). An example might look like:
+```
+issue: https://github.com/OpenEnergyPlatform/ontology/issues/123
+pull request: https://github.com/OpenEnergyPlatform/ontology/pull/456
+```
