@@ -53,7 +53,7 @@ Annotations say something about the class itself. They contain additional inform
 Every class must have at least the following three annotations:
 1. A `label` which is the name of the class.
 2. The `definition` that was agree upon in an issue (or an OEO dev meeting).
-3. A term tracker item which includes both the issue of the discussion and the pull request implementing the class (or changes to the class). An example might look like:
+3. A [`term tracker item`](/OpenEnergyPlatform/ontology/wiki/term-tracker-item) which includes both the issue of the discussion and the pull request implementing the class (or changes to the class). An example might look like:
 ```
 issue: https://github.com/OpenEnergyPlatform/ontology/issues/123
 pull request: https://github.com/OpenEnergyPlatform/ontology/pull/456
