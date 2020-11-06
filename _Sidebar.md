@@ -8,6 +8,7 @@
     * [Principles for Taxonomy](/OpenEnergyPlatform/ontology/wiki/Principles-for-Taxonomy)
   * [Structure of the OEO](Structure-of-the-OEO)
     * [Modules of the OEO](Modules-of-the-OEO)
+    * [Class types](Class-types)
     * [Classes of the BFO Upper Ontology](BFO-Upper-Ontology-Classes)
       * [BFO: Continuant](/OpenEnergyPlatform/ontology/wiki/BFO:-Continuant)
       * [BFO: Occurent](/OpenEnergyPlatform/ontology/wiki/BFO:-Occurent)
