@@ -1,4 +1,3 @@
-# term tracker item
 The term tracker item is an annotation to link a class in the ontology to the corresponding issue and pull request.
 
 ![example image of a term tracker item](https://user-images.githubusercontent.com/56925445/78230560-c88ea580-74d1-11ea-921c-a9606c69563f.png)
