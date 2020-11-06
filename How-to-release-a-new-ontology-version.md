@@ -14,6 +14,7 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 1. Draft a new release: https://github.com/OpenEnergyPlatform/ontology/releases/new
 1. Inform @mglauer before actually pressing the release button.
 1. Close the release milestone.
+1. After the release, create new _unreleased section_ in the CONTRIBUTING.md.
 
 # Hotfix release
 
