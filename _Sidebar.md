@@ -14,9 +14,10 @@
       * [BFO: Occurent](/OpenEnergyPlatform/ontology/wiki/BFO:-Occurent)
     * [Use of external ontologies](/OpenEnergyPlatform/ontology/wiki/Use-of-external-ontologies)
     * [Explanation on mass nouns](/OpenEnergyPlatform/ontology/wiki/Explanation-on-mass-nouns)
-  * [OEO Steering Committee](/OpenEnergyPlatform/ontology/wiki/OEO-Steering-Committee)
   * [Tutorials](/OpenEnergyPlatform/ontology/wiki/Tutorials)
-  * [Developer meetings and notes](https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings)
-  * [Outreach](/OpenEnergyPlatform/ontology/wiki/Outreach)
+  * Community
+    * [Developer meetings and notes](https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings)
+    * [OEO Steering Committee](/OpenEnergyPlatform/ontology/wiki/OEO-Steering-Committee)
+    * [Outreach](/OpenEnergyPlatform/ontology/wiki/Outreach)
   * Other
     * [Translating into turtle RDF](Problems-and-Questions-while-translating-into-turtle-RDF)
