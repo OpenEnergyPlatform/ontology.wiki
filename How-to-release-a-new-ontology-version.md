@@ -7,7 +7,7 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 1. Update version number in:
     * all `*.omn` and `*.owl` files (oeo.omn, the edit modules and the imported modules)
     * _both_ `catalog-v001.xml` files. Attention: there are two catalog files with identical names `src/ontology/catalog-v001.xml` and `src/ontology/edits/catalog-v001.xml`
-1. Change heading of the _unreleased_ section in `CHANGELOG.md` with version number and release date.
+1. Change heading of the _unreleased_ section in `CHANGELOG.md` with version number and release date. Add a new _unreleased_ section according to the template as well.
 1. Create two pull requests:
     * from **release** branch to **dev** branch
     * from **release** branch to **master** branch
