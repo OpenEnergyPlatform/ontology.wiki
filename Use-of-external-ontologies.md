@@ -13,8 +13,8 @@ An important role plays the bfo upper ontology that structures all our classes i
 - **Financial Industry Business Ontology (FIBO):** This ontology provides an extensive amount of classes to describe economic terms. It does not use the bfo and has more terms than we need, so we are currently working on creating an excel sheet with the needed classes, definitions and potential oeo superclasses.
 - **OBO Metadata Ontology:** This ontology provides metadata properties and is currently discussed (#409).
 - **Modern Science Ontology (ModSci):** This ontology describes the modern sciences and related terms. It does not implement bfo and is currently discussed (#194).
-- **Ontology for Dataset Quality Information (daQ):** This ontology describes quality criteria for datasets. It is currently getting discussed (#16).
 
-## other relevant ontologies
+
+## other ontologies
 - **enArgus Ontology:** This ontology defines terms about the energy domain in German language. It can be used as a knowledge source as it is close to our domain, but not imported because it is protected and in German.
-
+- **Ontology for Dataset Quality Information (daQ):** This ontology describes quality criteria for datasets. The issue (#16) got closed until someone has a relevant use case where this ontology would be of help.
