@@ -16,6 +16,10 @@ _Question: could we consider having the most recent meeting up top, i.e. reverse
    * [Protocol OEO-DEV_09](https://github.com/OpenEnergyPlatform/ontology/files/5256724/2020-09-21_OEO-DEV-09_Protokoll.pdf)
 * 2020-10-14 OEO-DEV_10
    * [Protocol OEO-DEV_10](oeo-dev-docs/2020-10-14_OEO-dev-10.pdf)
+* 2020-11-11 OEO-DEV_11
+   * [Protocol OEO-DEV_11](oeo-dev-docs/20201111_OEO_dev_11.pdf)
+   * [Presentation on Data Quality Vocabulary DaQ](oeo-dev-docs/20201111_DaQ_Tabellenblatt1.pdf)
+   * [Table with DaQ classes](oeo-dev-docs/20201111_Dataset_Quality_Vocabulary.pdf)
 
 # How to add files here:
 Clone the OEO wiki. There is a folder called oeo-dev-docs. Save the respective file there and commit. Link it in the list above.
