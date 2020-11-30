@@ -14,6 +14,7 @@
       * [BFO: Occurent](/OpenEnergyPlatform/ontology/wiki/BFO:-Occurent)
     * [Use of external ontologies](/OpenEnergyPlatform/ontology/wiki/Use-of-external-ontologies)
     * [Explanation on mass nouns](/OpenEnergyPlatform/ontology/wiki/Explanation-on-mass-nouns)
+    * [Handling ambiguous terms](/OpenEnergyPlatform/ontology/wiki/Handling-ambiguous-terms)
   * [Tutorials](/OpenEnergyPlatform/ontology/wiki/Tutorials): How to...
     * [help (first steps)](/OpenEnergyPlatform/ontology/wiki/How-to-help)
     * [contribute](/OpenEnergyPlatform/ontology/blob/dev/CONTRIBUTING.md)
