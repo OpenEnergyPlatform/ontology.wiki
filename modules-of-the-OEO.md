@@ -8,9 +8,7 @@ These modules are the primary editable files in which the OEO is developed. They
 * **oeo-shared:** covers entities and relations needed in all of the modules above to prevent them getting implemented multiple times.
 
 # Imports Modules
-These modules are external ontologies or subsets of external ontologies imported in the OEO to improve compatability with other ontologies and to not "re-invent the wheel". For more information see [this wiki article](use-of-external-ontologies).
-* **iao-annotation-module.owl:** a subset of the information artifact ontology containing all its annotation properties
+These modules are external ontologies or subsets of external ontologies imported in the OEO to improve compatibility with other ontologies and to not "re-invent the wheel". For more information see [this wiki article](use-of-external-ontologies).
 * **iao-module.owl:** a subset of the information artifact ontology containing classes to describe information artifacts
-* **iao-minimal-module.owl:** a subset of iao-module.owl containing just the most important classes
 * **ro-module.owl:** a subset of the relationship ontology containing relations relevant for the OEO
 * **uo-module.owl:** the unit ontology containing classes to describe units  
