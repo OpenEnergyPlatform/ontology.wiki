@@ -20,6 +20,9 @@ _Question: could we consider having the most recent meeting up top, i.e. reverse
    * [Protocol OEO-DEV_11](oeo-dev-docs/20201111_OEO_dev_11.pdf)
    * [Presentation on Data Quality Vocabulary DaQ](oeo-dev-docs/20201111_DaQ_Tabellenblatt1.pdf)
    * [Table with DaQ classes](oeo-dev-docs/20201111_Dataset_Quality_Vocabulary.pdf)
+* 2020-12-09 OEO-DEV_12
+   * [Protocol OEO-DEV_12](oeo-dev-docs/2020-12-09_OEO-dev-12.pdf)
+   * [Presentation on Improving the Development Progress](oeo-dev-docs/2020-12-09_ImprovingOEOdevelopmentProgress.pdf)
 
 # How to add files here:
 Clone the OEO wiki. There is a folder called oeo-dev-docs. Save the respective file there and commit. Link it in the list above.
