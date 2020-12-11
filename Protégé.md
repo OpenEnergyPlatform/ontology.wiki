@@ -1,6 +1,6 @@
 # Version
 
-Use at least version 5.5.0 (stable, not beta).
+Use at least version 5.5.0 (stable). Beta versions of 5.5.0 might cause trouble.
 
 # Install
 
