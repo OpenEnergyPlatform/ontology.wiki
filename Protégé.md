@@ -1,7 +1,10 @@
+# Version
+
+Use at least version 5.5.0 (stable, not beta).
+
 # Install
 
 https://protege.stanford.edu/products.php#desktop-protege
-
 
 # Preferences
 
