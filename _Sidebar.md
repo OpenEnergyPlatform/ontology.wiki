@@ -28,7 +28,7 @@
     * [use the GitHub labels](/OpenEnergyPlatform/ontology/wiki/Usage-of-github-labels)
     * [set up OwlViz](/OpenEnergyPlatform/ontology/wiki/OWLViz)
     * [release a new ontology version](/OpenEnergyPlatform/ontology/wiki/How-to-release-a-new-ontology-version)
-  * Workflow
+  * [Workflow](https://github.com/OpenEnergyPlatform/ontology/wiki/workflow)
     * [Discussion workflow](https://github.com/OpenEnergyPlatform/ontology/wiki/Discussion-workflow)
     * [Meeting workflow](https://github.com/OpenEnergyPlatform/ontology/wiki/Meeting-workflow)
   * Community
