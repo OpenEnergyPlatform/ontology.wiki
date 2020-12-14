@@ -7,7 +7,8 @@ First of all, you can download our ontology and click through it a bit to get an
 Documents about the structure of our ontology, its modules, and the underlying bfo ontology can be found [here](https://github.com/OpenEnergyPlatform/ontology/wiki/Structure-of-the-OEO).
 
 ## Our workflow
-- for a more detailled workflow see our [CONTRIBUTING.md](https://github.com/OpenEnergyPlatform/ontology/blob/dev/CONTRIBUTING.md) file
+Please see [here](https://github.com/OpenEnergyPlatform/ontology/wiki/Workflow) for our workflows.
+For the general implementation workflow see our [CONTRIBUTING.md](https://github.com/OpenEnergyPlatform/ontology/blob/dev/CONTRIBUTING.md) file
 
 ## Contribute as an ontology expert
 - if you are a domain expert you can contribute in discussions to share and help with your knowledge
@@ -16,7 +17,8 @@ Documents about the structure of our ontology, its modules, and the underlying b
 - if you are an ontology expert you can contribute in discussions to help categorize the proposed terms and implement them
 
 ## helpful resources
-Github's [Getting Started page](https://docs.github.com/en/github/getting-started-with-github) as well as Protégé and its [user guides](https://protegeproject.github.io/protege/) will help you if you're new to Github, ontologies or Protégé. 
+- Github's [Getting Started page](https://docs.github.com/en/github/getting-started-with-github) 
+- Protégé's [user guides](https://protegeproject.github.io/protege/) 
 
 ## Finding issues to contribute
 If you want to start helping, first find issues that you think you can help solving. Some ways to do that are:
