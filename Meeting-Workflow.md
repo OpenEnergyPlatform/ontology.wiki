@@ -18,6 +18,6 @@ Tools to improve the discussion:
 - vote to reach a solution
 
 ## After meeting
-- upload protocoll
+- [upload protocoll](https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings)
 - create etherpad for next dev meeting
 - implement solutions
