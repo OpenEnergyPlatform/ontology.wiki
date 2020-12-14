@@ -1,4 +1,7 @@
 ## 1. Assign jobs
+- Moderator
+- Protocol
+- next meeting organizer
 
 ## 2. Discuss general issues
 Next all general issues should be discussed.
@@ -12,3 +15,9 @@ Tools to improve the discussion:
 - whiteboard apps (e.g. awwapp.com
 - break-out groups
 - define concepts first without labels (use X, Y... instead)
+- vote to reach a solution
+
+## After meeting
+- upload protocoll
+- create etherpad for next dev meeting
+- implement solutions
