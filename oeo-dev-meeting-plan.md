@@ -38,9 +38,14 @@ Add the correct version number: _https://etherpad.wikimedia.org/p/oeo-dev-[#]_
 * The meeting should follow this structure:
 
 ### 1. Assign jobs
-- Moderator
-- Protocol
-- Organizer of next meeting
+* Moderator
+* Protocol 
+  * make sure everything import is written down in the etherpad, upload protocol afterwards (see aftermath)
+* Organizer of next meeting
+  * two persons
+  * initiate and lead compromise meetings (see [discussion workflow](https://github.com/OpenEnergyPlatform/ontology/wiki/Discussion-workflow))
+  * create an etherpad for the next dev meeting
+  * select issues for the next dev meeting 
 
 ### 2. Discuss general issues
 Next all general issues should be discussed.
@@ -51,7 +56,7 @@ Last specific github issues can be discussed.
 Issues discussed here should have had an unsuccessful compromise meeting before.
 All sides that took part in the compromise meeting can now present their solutions again.
 Tools to improve the discussion:
-- whiteboard apps (e.g. [awwapp](awwapp.com))
+- whiteboard apps (e.g. [awwapp](https://awwapp.com))
 - break-out groups
 - define concepts first without labels (use X, Y... instead)
 - vote to reach a solution
