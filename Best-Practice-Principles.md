@@ -5,3 +5,10 @@ Based on the book _Building Ontologies with Basic Formal Ontology_ by Robert Arp
 ### 2. What is to consider for creating definitions? [Principles for Definitions](Principles-for-Definitions)
 Always provide all (nonroot) terms with definitions.
 ### 3. What is to consider for the OEO structure? [Principles for Taxonomy](Principles-for-Taxonomy)
+
+## Ontology Literature
+
+* _Building Ontologies with Basic Formal Ontology_ by Robert Arp, Barry Smith and Andrew D. Spear, MIT Press 2015, ISBN: [9780262527811](https://mitpress.mit.edu/books/building-ontologies-basic-formal-ontology)
+* Keet, C.M. (2018). [An Introduction to Ontology Engineering.](https://people.cs.uct.ac.za/~mkeet/files/OEbook.pdf)
+* The University Of Manchester - [Protégé OWL Tutorial](http://owl.cs.manchester.ac.uk/publications/talks-and-tutorials/protg-owl-tutorial/)
+* The University Of Manchester - [Manchester Family History Advanced OWL Tutorial](http://owl.cs.manchester.ac.uk/publications/talks-and-tutorials/fhkbtutorial/)
