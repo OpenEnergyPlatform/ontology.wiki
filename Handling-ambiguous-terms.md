@@ -14,4 +14,7 @@ In the OEO, we solve this problem-type by using **alternative terms**. For one o
 
 With this solution, you can add two different concepts to the OEO and make sure that everyone can easily see that they are indeed distinct concepts. At the same time, people who want to find one the concepts you added and look for the widely used, but ambiguous name of this concept are able to find the concept they need (because the ambiguous term is included as an alternative term for the concept). They also see that there is another concept which can be described by that term and are reminded to be careful with the ambiguous term's use.
 
+<img align="left" src="https://raw.githubusercontent.com/wiki/OpenEnergyPlatform/ontology/images/ambigous_wind_turbine.png" >
+
+###
 <sup>1</sup> <sub>You can find the discussion about wind turbine [here](https://github.com/OpenEnergyPlatform/ontology/issues/299)</sub>
