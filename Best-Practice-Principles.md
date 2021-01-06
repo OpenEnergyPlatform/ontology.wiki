@@ -8,7 +8,7 @@ Always provide all (nonroot) terms with definitions.
 
 ## Ontology Literature
 
-* _Building Ontologies with Basic Formal Ontology_ by Robert Arp, Barry Smith and Andrew D. Spear, MIT Press 2015, ISBN: [9780262527811](https://mitpress.mit.edu/books/building-ontologies-basic-formal-ontology)
+* Arp, Robert, Barry Smith, and Andrew D Spear (July 2015).  *Building ontologies with basic formal ontology*.  Cambridge, Massachusetts, USA: MIT Press.  ISBN 978-0-262-52781-1.  [Publisher](https://mitpress.mit.edu/books/building-ontologies-basic-formal-ontology).
 * Keet, C Maria (2020).  [*An introduction to ontology engineering — v1.5*](https://people.cs.uct.ac.za/~mkeet/files/OEbook.pdf).  Cape Town, South Africa: Department of Computer Science, University of Cape Town.
 * The University Of Manchester - [Protégé OWL Tutorial](http://owl.cs.manchester.ac.uk/publications/talks-and-tutorials/protg-owl-tutorial/)
 * The University Of Manchester - [Manchester Family History Advanced OWL Tutorial](http://owl.cs.manchester.ac.uk/publications/talks-and-tutorials/fhkbtutorial/)
