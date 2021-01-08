@@ -30,7 +30,7 @@
     * [release a new ontology version](/OpenEnergyPlatform/ontology/wiki/How-to-release-a-new-ontology-version)
   * [Workflow](https://github.com/OpenEnergyPlatform/ontology/wiki/workflow)
     * [Discussion workflow](https://github.com/OpenEnergyPlatform/ontology/wiki/Discussion-workflow)
-    * [Meeting workflow](https://github.com/OpenEnergyPlatform/ontology/wiki/Meeting-workflow)
+    * [Meeting workflow](https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-plan)
   * Community
     * [Developer meetings and notes](https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings)
     * [OEO Steering Committee](/OpenEnergyPlatform/ontology/wiki/OEO-Steering-Committee)
