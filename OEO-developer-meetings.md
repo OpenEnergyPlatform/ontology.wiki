@@ -2,6 +2,11 @@
 
 _Question: could we consider having the most recent meeting up top, i.e. reverse the order? Like this we see newest developments first._
 
+# 2021
+* 2020-08-13 OEO-DEV_13
+   * [Presentation: Recent Work](https://github.com/OpenEnergyPlatform/ontology/files/5073723/20210113_recent.work.pdf)
+
+
 # 2020
 
 * 2020-08-13 OEO-DEV_08
