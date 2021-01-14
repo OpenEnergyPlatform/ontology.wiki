@@ -4,8 +4,9 @@ _Question: could we consider having the most recent meeting up top, i.e. reverse
 
 # 2021
 * 2020-08-13 OEO-DEV_13
+   * [Protocol OEO-DEV_13](oeo-dev-docs/2021-01-13_OEO-dev-13.pdf)
    * [Presentation: Recent Work](oeo-dev-docs/20210113_recent.work.pdf)
-
+   * [Presentation: Energy Transformation](oeo-dev-docs/2021-01-13_energy-transformation.pdf)
 
 # 2020
 
