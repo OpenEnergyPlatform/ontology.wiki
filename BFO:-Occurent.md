@@ -1,4 +1,4 @@
-Occurants are entities that occur, happen, unfold or develop in time.
+Occurents are entities that occur, happen, unfold or develop in time.
 
 ## 1. BFO: Process
 Depends at least for some time on a material entity and has temporal parts. E.g. the process of sleeping (depends on some life form).
