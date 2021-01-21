@@ -12,6 +12,7 @@ An important role plays the BFO upper ontology that structures all our classes i
 
 ## ontologies in discussion 
 - **Financial Industry Business Ontology (FIBO):** This ontology provides an extensive amount of classes to describe economic terms. It does not use the BFO and has more terms than we need, so we are currently working on creating an excel sheet with the needed classes, definitions and potential OEO superclasses.
+- **[Environment Ontology (ENVO)](http://www.obofoundry.org/ontology/envo.html):** EnvO is a community ontology for the concise, controlled description of environments.
 - **Modern Science Ontology (ModSci):** This ontology describes the modern sciences and related terms. It does not implement BFO and is currently discussed ([#194](https://github.com/OpenEnergyPlatform/ontology/issues/194)).
 - **enArgus Ontology:** This ontology defines terms about the energy domain in German language. It can be used as a knowledge source as it is close to our domain, but not imported because it is protected and in German.
 - **Ontology for Dataset Quality Information (daQ):** This ontology describes quality criteria for datasets. The issue ([#16](https://github.com/OpenEnergyPlatform/ontology/issues/16)) got closed until someone has a relevant use case where this ontology would be of help.
