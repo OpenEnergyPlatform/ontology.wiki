@@ -12,3 +12,4 @@ Always provide all (nonroot) terms with definitions.
 * Keet, C Maria (2020).  [*An introduction to ontology engineering — v1.5*](https://people.cs.uct.ac.za/~mkeet/files/OEbook.pdf).  Cape Town, South Africa: Department of Computer Science, University of Cape Town.
 * The University Of Manchester - [Protégé OWL Tutorial](http://owl.cs.manchester.ac.uk/publications/talks-and-tutorials/protg-owl-tutorial/)
 * The University Of Manchester - [Manchester Family History Advanced OWL Tutorial](http://owl.cs.manchester.ac.uk/publications/talks-and-tutorials/fhkbtutorial/)
+* Michael DeBellis - [New Protégé Pizza Tutorial](https://www.michaeldebellis.com/post/new-protege-pizza-tutorial)
