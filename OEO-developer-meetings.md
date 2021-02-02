@@ -11,25 +11,26 @@
 
 # 2020
 
-* 2020-08-13 OEO-DEV_08
-   * [Protocol OEO-DEV_08](https://github.com/OpenEnergyPlatform/ontology/files/5069921/2020-08-13_OEO-dev-8.pdf)
-   * [Presentation: Recent Work](https://github.com/OpenEnergyPlatform/ontology/files/5073723/20200813_recent.work.pdf)
-   * [Presentation: Object Attribute](https://github.com/OpenEnergyPlatform/ontology/files/5073724/20200813_oeo_object_attribute.pdf)
-*  2020-08-26_OEO-DEV_08_2 FIBO
-   * [Protocol OEO-DEV_08_2](https://github.com/OpenEnergyPlatform/ontology/files/5233079/2020-09-16_OEO-DEV_08_3.pdf)
-* 2020-09-16_OEO-DEV_08_3 MONEY
-   * [Protocol OEO-DEV_08_3](https://github.com/OpenEnergyPlatform/ontology/files/5233079/2020-09-16_OEO-DEV_08_3.pdf)
-* 2020-09-21_OEO-DEV_09 REGIONS 
-   * [Protocol OEO-DEV_09](https://github.com/OpenEnergyPlatform/ontology/files/5256724/2020-09-21_OEO-DEV-09_Protokoll.pdf)
-* 2020-10-14 OEO-DEV_10
-   * [Protocol OEO-DEV_10](oeo-dev-docs/2020-10-14_OEO-dev-10.pdf)
+* 2020-12-09 OEO-DEV_12
+   * [Protocol OEO-DEV_12](oeo-dev-docs/2020-12-09_OEO-dev-12.pdf)
+   * [Presentation on Improving the Development Progress](oeo-dev-docs/2020-12-09_ImprovingOEOdevelopmentProgress.pdf)
 * 2020-11-11 OEO-DEV_11
    * [Protocol OEO-DEV_11](oeo-dev-docs/20201111_OEO_dev_11.pdf)
    * [Presentation on Data Quality Vocabulary DaQ](oeo-dev-docs/20201111_DaQ_Tabellenblatt1.pdf)
    * [Table with DaQ classes](oeo-dev-docs/20201111_Dataset_Quality_Vocabulary.pdf)
-* 2020-12-09 OEO-DEV_12
-   * [Protocol OEO-DEV_12](oeo-dev-docs/2020-12-09_OEO-dev-12.pdf)
-   * [Presentation on Improving the Development Progress](oeo-dev-docs/2020-12-09_ImprovingOEOdevelopmentProgress.pdf)
+* 2020-10-14 OEO-DEV_10
+   * [Protocol OEO-DEV_10](oeo-dev-docs/2020-10-14_OEO-dev-10.pdf)
+* 2020-09-21_OEO-DEV_09 REGIONS 
+   * [Protocol OEO-DEV_09](https://github.com/OpenEnergyPlatform/ontology/files/5256724/2020-09-21_OEO-DEV-09_Protokoll.pdf)
+* 2020-09-16_OEO-DEV_08_3 MONEY
+   * [Protocol OEO-DEV_08_3](https://github.com/OpenEnergyPlatform/ontology/files/5233079/2020-09-16_OEO-DEV_08_3.pdf)
+*  2020-08-26_OEO-DEV_08_2 FIBO
+   * [Protocol OEO-DEV_08_2](https://github.com/OpenEnergyPlatform/ontology/files/5233079/2020-09-16_OEO-DEV_08_3.pdf)
+* 2020-08-13 OEO-DEV_08
+   * [Protocol OEO-DEV_08](https://github.com/OpenEnergyPlatform/ontology/files/5069921/2020-08-13_OEO-dev-8.pdf)
+   * [Presentation: Recent Work](https://github.com/OpenEnergyPlatform/ontology/files/5073723/20200813_recent.work.pdf)
+   * [Presentation: Object Attribute](https://github.com/OpenEnergyPlatform/ontology/files/5073724/20200813_oeo_object_attribute.pdf)
 
-# How to add files here:
-Clone the OEO wiki. There is a folder called oeo-dev-docs. Save the respective file there and commit. Link it in the list above.
+#### How to add files here:
+Clone the OEO wiki. There is a folder called _oeo-dev-docs_. 
+Save the respective file there, link it in the list above and commit.
