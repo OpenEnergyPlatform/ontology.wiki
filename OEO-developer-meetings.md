@@ -1,9 +1,10 @@
 [Documentation and templates for developer meetings](oeo-dev-meeting-plan)
 
-_Question: could we consider having the most recent meeting up top, i.e. reverse the order? Like this we see newest developments first._
-
 # 2021
-* 2020-08-13 OEO-DEV_13
+* 2021-02-02 OEO-DEV_13_2 Energy Subclasses
+   * [Protocol OEO-DEV_13_2](oeo-dev-docs/2021-02-02_OEO-dev-13_2.pdf)
+   * [Presentation: Energy Subclasses](oeo-dev-docs/ToDo.pdf)
+* 2021-01-13 OEO-DEV_13
    * [Protocol OEO-DEV_13](oeo-dev-docs/2021-01-13_OEO-dev-13.pdf)
    * [Presentation: Recent Work](oeo-dev-docs/20210113_recent.work.pdf)
    * [Presentation: Energy Transformation](oeo-dev-docs/2021-01-13_energy-transformation.pdf)
