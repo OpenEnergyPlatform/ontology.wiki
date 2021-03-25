@@ -2,7 +2,7 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 
 # Normal (scheduled) release
 
-1. Make sure that all issues and pull requests that should go into the issue are closed and merged. These issues are usually collected in a [release milestone](https://github.com/OpenEnergyPlatform/ontology/milestones).
+1. Make sure that all issues and pull requests that should go into the issue are closed and merged. These issues are usually collected in a [release milestone](https://github.com/OpenEnergyPlatform/ontology/milestones). Also have a look at stale and merged branches, so we have a tidy repository.
 1. Make sure that all automated tests are successful
 1. Create a **release** branch from **dev** branch: `git checkout -b releases/v1.2.3`
 1. Update version number in VERSION file
