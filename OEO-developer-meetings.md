@@ -2,7 +2,7 @@
 
 # 2021
 * 2021-04-14 OEO-DEV_16 
-   * [Protocol OEO-DEV_16](2021-04-14_OEO-dev-16.pdf)
+   * [Protocol OEO-DEV_16](oeo-dev-docs/2021-04-14_OEO-dev-16.pdf)
    * [Protocol as plain text OEO-DEV_16](oeo-dev-docs/2021-04-14_OEO-dev-16.txt)
 * 2021-03-10 OEO-DEV_15 Conventions and ENVO Classes
    * [Protocol OEO-DEV_15](oeo-dev-docs/2021-03-10_OEO-dev-15.pdf)
