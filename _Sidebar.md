@@ -13,6 +13,7 @@
       * [BFO: Continuant](/OpenEnergyPlatform/ontology/wiki/BFO:-Continuant)
       * [BFO: Occurent](/OpenEnergyPlatform/ontology/wiki/BFO:-Occurent)
     * [Use of external ontologies](/OpenEnergyPlatform/ontology/wiki/Use-of-external-ontologies)
+    * [Namespaces used by DCAT-AP](/OpenEnergyPlatform/ontology/wiki/Namespaces-used-by-DCAT-AP)
     * [Explanation on mass nouns](/OpenEnergyPlatform/ontology/wiki/Explanation-on-mass-nouns)
     * [Handling ambiguous terms](/OpenEnergyPlatform/ontology/wiki/Handling-ambiguous-terms)
   * [Tutorials](/OpenEnergyPlatform/ontology/wiki/Tutorials): How to...
