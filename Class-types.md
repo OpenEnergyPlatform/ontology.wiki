@@ -10,4 +10,5 @@ An example of the OEO would be _solid portion of matter_ which is defined as `'p
  and (has_normal_state_of_matter value solid)` 
 
 ## Anonymous Classes
-Classes that don't have a name and are defined by a set of conditions. When a class meets all those conditions it's automatically a subclass of this class. E.g. the class ElectricityGridComponent is a subclass of the anonymous class defined by the relation "part_of some ElectricityGrid".
+Classes that don't have a name and are defined by a set of conditions. When a class meets all those conditions it's automatically a subclass of this class. E.g. the class `electricity grid component` is a subclass of the anonymous class defined by the relation `'grid component'
+ and ('part of' some 'electricity grid')`.
