@@ -17,7 +17,7 @@
     * [Explanation on mass nouns](/OpenEnergyPlatform/ontology/wiki/Explanation-on-mass-nouns)
     * [Handling ambiguous terms](/OpenEnergyPlatform/ontology/wiki/Handling-ambiguous-terms)
   * [Tutorials](/OpenEnergyPlatform/ontology/wiki/Tutorials): How to...
-    * [help (first steps)](/OpenEnergyPlatform/ontology/wiki/How-to-help)
+    * [get involved (first steps)](/OpenEnergyPlatform/ontology/wiki/Welcome!-How-to-participate)
     * [contribute](/OpenEnergyPlatform/ontology/blob/dev/CONTRIBUTING.md)
     * [set up Protégé](https://protege.stanford.edu/) (external link)
     * [change settings to numeric identifiers](/OpenEnergyPlatform/ontology/wiki/Numerical-Identifiers)
