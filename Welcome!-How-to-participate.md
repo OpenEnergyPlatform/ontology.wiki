@@ -21,9 +21,15 @@ Please see [here](https://github.com/OpenEnergyPlatform/ontology/wiki/Workflow) 
 For the general implementation workflow see our [CONTRIBUTING.md](https://github.com/OpenEnergyPlatform/ontology/blob/dev/CONTRIBUTING.md) file
 
 ## Helpful resources
-- Further tutorials [in this wiki](https://github.com/OpenEnergyPlatform/ontology/wiki/Tutorials)
 - Github's [Getting Started page](https://docs.github.com/en/github/getting-started-with-github) 
 - Protégé's [user guides](https://protegeproject.github.io/protege/) 
+- BOOKS: 
+  -  Arp, Smith and Spear (2015) Building Ontologies with Basic Formal Ontology 
+  -  Keet (2018), Introduction to Ontology Engineering 
+- The classic Manchester [tutorial](http://owl.cs.manchester.ac.uk/publications/talks-and-tutorials/protg-owl-tutorial/
+) on OWL and Protege
+- [Further tutorials](https://github.com/OpenEnergyPlatform/ontology/wiki/Tutorials) in this wiki
+- OEO [paper](https://doi.org/10.1016/j.egyai.2021.100074) "Introducing the Open Energy Ontology: Enhancing Data Interpretation and Interfacing in Energy Systems Analysis" 
 
 ## Finding issues to contribute
 If you want to start helping, first find issues that you think you can help solving. Some ways to do that are:
