@@ -1,5 +1,5 @@
 How to...
-* [help (first steps)](How-to-help)
+* [get involved (first steps)](Welcome!-How-to-participate)
 * [contribute](https://github.com/OpenEnergyPlatform/ontology/blob/dev/CONTRIBUTING.md)
 * (extern link) [set up Protégé](https://protege.stanford.edu/)
 * [change settings to numeric identifiers](https://github.com/OpenEnergyPlatform/ontology/wiki/Numerical-Identifiers)
