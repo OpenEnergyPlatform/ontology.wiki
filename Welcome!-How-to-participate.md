@@ -1,22 +1,24 @@
 ## Welcome!
 
-If you want to help but don't know how to start this article is for you!
+If you want to participate in the development process, but don't know how to start, this article is for you!
 
 ## Get to know our project
-First of all, you can download our ontology and click through it a bit to get an overview of what it is about. 
+First of all, you can download our ontology and click through it a bit (e.g. with protégé) to get an overview of what it is about. 
+
+Our scientific paper with an introduction of the OEO "Introducing the Open Energy Ontology: Enhancing Data Interpretation and Interfacing in Energy Systems Analysis" you can find [here](https://doi.org/10.1016/j.egyai.2021.100074).
+
 Documents about the structure of our ontology, its modules, and the underlying bfo ontology can be found [here](https://github.com/OpenEnergyPlatform/ontology/wiki/Structure-of-the-OEO).
+
 
 ## Our workflow
 Please see [here](https://github.com/OpenEnergyPlatform/ontology/wiki/Workflow) for our workflows.
 For the general implementation workflow see our [CONTRIBUTING.md](https://github.com/OpenEnergyPlatform/ontology/blob/dev/CONTRIBUTING.md) file
 
-## Contribute as an ontology expert
+## Contribute as an ontology or domain expert
 - if you are a domain expert you can contribute in discussions to share and help with your knowledge
-
-## Contribute as a domain expert
 - if you are an ontology expert you can contribute in discussions to help categorize the proposed terms and implement them
 
-## helpful resources
+## Helpful resources
 - Github's [Getting Started page](https://docs.github.com/en/github/getting-started-with-github) 
 - Protégé's [user guides](https://protegeproject.github.io/protege/) 
 
