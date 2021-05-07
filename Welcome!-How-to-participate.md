@@ -28,6 +28,7 @@ For the general implementation workflow see our [CONTRIBUTING.md](https://github
   -  Keet (2018), Introduction to Ontology Engineering 
 - The classic Manchester [tutorial](http://owl.cs.manchester.ac.uk/publications/talks-and-tutorials/protg-owl-tutorial/
 ) on OWL and Protege
+- BFO and ontologies [tutorial](https://www.youtube.com/watch?v=p0buEjR3t8A&list=PLyngZgIl3WTg5f36E7r3W5px_58OOWE5I) by Barry Smith
 - [Further tutorials](https://github.com/OpenEnergyPlatform/ontology/wiki/Tutorials) in this wiki
 - OEO [paper](https://doi.org/10.1016/j.egyai.2021.100074) "Introducing the Open Energy Ontology: Enhancing Data Interpretation and Interfacing in Energy Systems Analysis" 
 
