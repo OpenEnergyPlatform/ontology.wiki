@@ -21,6 +21,7 @@ Please see [here](https://github.com/OpenEnergyPlatform/ontology/wiki/Workflow) 
 For the general implementation workflow see our [CONTRIBUTING.md](https://github.com/OpenEnergyPlatform/ontology/blob/dev/CONTRIBUTING.md) file
 
 ## Helpful resources
+- Further tutorials [in this wiki](https://github.com/OpenEnergyPlatform/ontology/wiki/Tutorials)
 - Github's [Getting Started page](https://docs.github.com/en/github/getting-started-with-github) 
 - Protégé's [user guides](https://protegeproject.github.io/protege/) 
 
