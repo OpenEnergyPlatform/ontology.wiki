@@ -9,14 +9,16 @@ Our scientific paper with an introduction of the OEO "Introducing the Open Energ
 
 Documents about the structure of our ontology, its modules, and the underlying bfo ontology can be found [here](https://github.com/OpenEnergyPlatform/ontology/wiki/Structure-of-the-OEO).
 
+## Contribute as an ontology or domain expert
+We're always looking for people or project teams who want to get involved and extend the team!
+Our current team consists of domain experts (with energy systems analysis background) and ontology experts (e.g. computer scientists). 
+-If you are a domain expert you can contribute in discussions to share and help with your knowledge
+-If you are an ontology expert you can contribute in discussions to help categorize the proposed terms and implement them
+The "getting used to the OEO" process might take some time and work. A regular and contiuous engagement in github discussions and participation in online dev meetings will probably make that process smooth and successful.
 
 ## Our workflow
 Please see [here](https://github.com/OpenEnergyPlatform/ontology/wiki/Workflow) for our workflows.
 For the general implementation workflow see our [CONTRIBUTING.md](https://github.com/OpenEnergyPlatform/ontology/blob/dev/CONTRIBUTING.md) file
-
-## Contribute as an ontology or domain expert
-- if you are a domain expert you can contribute in discussions to share and help with your knowledge
-- if you are an ontology expert you can contribute in discussions to help categorize the proposed terms and implement them
 
 ## Helpful resources
 - Github's [Getting Started page](https://docs.github.com/en/github/getting-started-with-github) 
