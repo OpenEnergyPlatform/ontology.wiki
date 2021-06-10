@@ -3,7 +3,7 @@
 ## Regular Meeting
 
 * Everyone is invited to attend the meetings
-* **2nd Wednesday of the month**
+* **Thursdays (even weeks)**
 
 ## Create an Etherpad
 
