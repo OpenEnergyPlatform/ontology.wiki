@@ -17,9 +17,11 @@ With this solution, you can add two different concepts to the OEO and make sure 
 ### alternative term
 We use the annotation property [`alternative term`](http://purl.obolibrary.org/obo/IAO_0000118) from the IAO to express that a term is a synonym to the class label. This means that we don't follow the definition of `alternative term` strictly, which reads: _An alternative name for a class or property which means the same thing as the preferred name (semantically equivalent)_.
 
-In our example, we use `alternative term` to connect `wind turbine` to the class `wind rotor`, even though they are not completely semantically equivalent. 
+In our example, we use `alternative term` to connect `wind turbine` to the class `wind rotor`, even though they are not completely semantically equivalent. This entails the problem, that `wind rotor` could be seen as equivalent to `wind energy converting device`, the other class which has the `alternative term` `wind turbine`.
 
-There are two reasons for this decision: Firstly, `alternative term` is widely used and therefore known to many tools that work with ontologies. If we would define our own property or choose another existing property, we wouldn't have this advantage. And secondly, using `alternative term` for synonyms and not strictly according to it's definition is common among other ontologies as well. This lessens the risk of confusing anyone by our decision.
+There are two reasons why we made this decision nonetheless: Firstly, `alternative term` is widely used and therefore known to many tools that work with ontologies. If we would define our own property or choose another existing property, we wouldn't have this advantage. And secondly, using `alternative term` for synonyms and not strictly according to it's definition is common among other ontologies as well. This lessens the risk of confusing anyone by our decision. 
+
+The discussion about `alternative term` can be found [here](https://github.com/OpenEnergyPlatform/ontology/issues/619)
 
 <img align="left" src="https://raw.githubusercontent.com/wiki/OpenEnergyPlatform/ontology/images/ambigous_wind_turbine.PNG" width="950">
 
