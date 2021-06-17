@@ -12,7 +12,14 @@ Another option would be to introduce two classes which are both called `wind tur
 ### OEO-solution
 In the OEO, we solve this problem-type by using **alternative terms**. For one or even both of the concepts which share an ambiguous name like `wind turbine`, you find a **new term** that is unambiguous and use that as the classes label. In the case of `wind turbine` (subclass of `turbine`) this could be `wind rotor`. Additionally, to show that the ambiguous name is commonly used for this concept, you add it as an alternative term.
 
-With this solution, you can add two different concepts to the OEO and make sure that everyone can easily see that they are indeed distinct concepts. At the same time, people who want to find one the concepts you added and look for the widely used, but ambiguous name of this concept are able to find the concept they need (because the ambiguous term is included as an alternative term for the concept). They also see that there is another concept which can be described by that term and are reminded to be careful with the ambiguous term's use.
+With this solution, you can add two different concepts to the OEO and make sure that everyone can easily see that they are indeed distinct concepts. At the same time, people who want to find one of the concepts you added and look for the widely used, but ambiguous name of this concept are able to find the concept they need (because the ambiguous term is included as an alternative term for the concept). They also see that there is another concept which can be described by that term and are reminded to be careful with the ambiguous term's use.
+
+### alternative term
+We use the annotation property [`alternative term`](http://purl.obolibrary.org/obo/IAO_0000118) from the IAO to express that a term is a synonym to the class label. This means that we don't follow the definition of `alternative term` strictly, which reads: _An alternative name for a class or property which means the same thing as the preferred name (semantically equivalent)_.
+
+In our example, we use `alternative term` to connect `wind turbine` to the class `wind rotor`, even though they are not completely semantically equivalent. 
+
+There are two reasons for this decision: Firstly, `alternative term` is widely used and therefore known to many tools that work with ontologies. If we would define our own property or choose another existing property, we wouldn't have this advantage. And secondly, using `alternative term` for synonyms and not strictly according to it's definition is common among other ontologies as well. This lessens the risk of confusing anyone by our decision.
 
 <img align="left" src="https://raw.githubusercontent.com/wiki/OpenEnergyPlatform/ontology/images/ambigous_wind_turbine.PNG" width="950">
 
