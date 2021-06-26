@@ -1,6 +1,9 @@
 [Documentation and templates for developer meetings](oeo-dev-meeting-plan)
 
 # 2021
+* 2021-06-25 OEO-DEV-Markets 
+   * [Protocol OEO-DEV-Markets](oeo-dev-docs/2021-06-25_OEO-dev-markets.pdf)
+   * [Protocol as plain text OEO-DEV-Markets](oeo-dev-docs/2021-06-25_OEO-dev-markets.txt)
 * 2021-06-17 OEO-DEV_19 
    * [Protocol OEO-DEV_19](oeo-dev-docs/2021-06-17_OEO-dev-19.pdf)
    * [Protocol as plain text OEO-DEV_19](oeo-dev-docs/2021-06-17_OEO-dev-19.txt)
