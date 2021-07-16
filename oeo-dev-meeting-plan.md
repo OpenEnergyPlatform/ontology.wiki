@@ -1,6 +1,6 @@
 # Planing an organising OEO-DEV-meetings
 
-## Regular Meeting
+## Regular Meetings
 
 * Everyone is invited to attend the meetings
 * **Thursdays (even weeks)**
