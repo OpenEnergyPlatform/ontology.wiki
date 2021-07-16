@@ -1,6 +1,9 @@
 [Documentation and templates for developer meetings](oeo-dev-meeting-plan)
 
 # 2021
+* 2021-07-15 OEO-DEV_21 
+   * [Protocol OEO-DEV_21](oeo-dev-docs/2021-07-15_OEO-dev-21.pdf)
+   * [Protocol as plain text OEO-DEV_21](oeo-dev-docs/2021-07-15_OEO-dev-21.txt)
 * 2021-07-01 OEO-DEV_20 
    * [Protocol OEO-DEV_20](oeo-dev-docs/2021-07-01_OEO-dev-20.pdf)
    * [Protocol as plain text OEO-DEV_20](oeo-dev-docs/2021-07-01_OEO-dev-20.txt)
@@ -10,6 +13,12 @@
 * 2021-06-17 OEO-DEV_19 
    * [Protocol OEO-DEV_19](oeo-dev-docs/2021-06-17_OEO-dev-19.pdf)
    * [Protocol as plain text OEO-DEV_19](oeo-dev-docs/2021-06-17_OEO-dev-19.txt)
+* 2021-06-09 OEO-DEV_18
+   * [Protocol OEO-DEV_18](oeo-dev-docs/2021-06-09_OEO-dev-18.pdf)
+   * [Protocol as plain text OEO-DEV_18](oeo-dev-docs/2021-06-09_OEO-dev-18.txt)
+* 2021-05-12 OEO-DEV_17
+   * [Protocol OEO-DEV_17](oeo-dev-docs/2021-05-12_OEO-dev-17.pdf)
+   * [Protocol as plain text OEO-DEV_17](oeo-dev-docs/2021-05-12_OEO-dev-17.txt)
 * 2021-04-14 OEO-DEV_16 
    * [Protocol OEO-DEV_16](oeo-dev-docs/2021-04-14_OEO-dev-16.pdf)
    * [Protocol as plain text OEO-DEV_16](oeo-dev-docs/2021-04-14_OEO-dev-16.txt)
