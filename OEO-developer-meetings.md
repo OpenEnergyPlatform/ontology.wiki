@@ -1,5 +1,9 @@
 [Documentation and templates for developer meetings](oeo-dev-meeting-plan)
 
+# How to add files here:
+Clone the OEO wiki. There is a folder called _oeo-dev-docs_. 
+Save the respective file there, link it in the list above and commit.
+
 # 2021
 * 2021-07-15 OEO-DEV_21 
    * [Protocol OEO-DEV_21](oeo-dev-docs/2021-07-15_OEO-dev-21.pdf)
@@ -56,7 +60,3 @@
    * [Protocol OEO-DEV_08](https://github.com/OpenEnergyPlatform/ontology/files/5069921/2020-08-13_OEO-dev-8.pdf)
    * [Presentation: Recent Work](https://github.com/OpenEnergyPlatform/ontology/files/5073723/20200813_recent.work.pdf)
    * [Presentation: Object Attribute](https://github.com/OpenEnergyPlatform/ontology/files/5073724/20200813_oeo_object_attribute.pdf)
-
-#### How to add files here:
-Clone the OEO wiki. There is a folder called _oeo-dev-docs_. 
-Save the respective file there, link it in the list above and commit.
