@@ -38,6 +38,6 @@ Information about the Steering Committee.
 
 During the Openmod Workshop in Zürich there was a [working group on the common ontology](https://forum.openmod-initiative.org/t/developing-a-common-ontology-for-energy-system-analysis/783/6).
 
-# [Outreach](Outreach)
+## [Outreach](Outreach)
 
 Documentation and links to press releases and other outreach.
