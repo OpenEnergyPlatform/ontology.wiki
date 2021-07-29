@@ -1,5 +1,7 @@
 Welcome to the ontology wiki!
 
+# [How to participate](/OpenEnergyPlatform/ontology/wiki/Welcome!-How-to-participate)
+
 # [Use Cases](Use-Cases)
 
 This ontology is designed to improve the transparency and communicability of these processes. In order to gather the specific needs of different users, a number of use cases have been formulated [here](Use-Cases).
