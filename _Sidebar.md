@@ -35,7 +35,7 @@
   * [Workflow](/OpenEnergyPlatform/ontology/wiki/workflow)
     * [Discussion workflow](/OpenEnergyPlatform/ontology/wiki/Discussion-workflow)
     * [Meeting workflow](/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-plan)
-      * [OEO dev meetings and protocols](/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings-and-protocols)
+      * [OEO developer meetings](/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings)
       * [oeo dev meeting etherpad template](/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template)
       * <s>[OEO developer meetings and protocols](/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings-and-protocols)</s> (depricated)
   * Community
