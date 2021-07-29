@@ -1,6 +1,7 @@
 * [Home](/ontology/wiki)
   * [Welcome!](/OpenEnergyPlatform/ontology/wiki/Welcome!-How-to-participate)
   * [Use Cases](/OpenEnergyPlatform/ontology/wiki/use-cases)
+    * [Explore definitions](/OpenEnergyPlatform/ontology/wiki/explore-definitions)
     * [Find data](/OpenEnergyPlatform/ontology/wiki/find-data)
     * [Compare data](/OpenEnergyPlatform/ontology/wiki/compare-data)
   * [Best Practice Principles](/OpenEnergyPlatform/ontology/wiki/Best-Practice-Principles)
