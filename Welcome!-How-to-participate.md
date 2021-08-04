@@ -12,8 +12,8 @@ Documents about the structure of our ontology, its modules, and the underlying b
 ## Contribute as an ontology or domain expert
 We're always looking for people or project teams who want to get involved and extend the team!
 Our current team consists of domain experts (with energy systems analysis background) and ontology experts (e.g. computer scientists). 
--If you are a domain expert you can contribute in discussions to share and help with your knowledge
--If you are an ontology expert you can contribute in discussions to help categorize the proposed terms and implement them
+* If you are a domain expert you can contribute in discussions to share and help with your knowledge
+* If you are an ontology expert you can contribute in discussions to help categorize the proposed terms and implement them
 The "getting used to the OEO" process might take some time and work. A regular and contiuous engagement in github discussions and participation in online dev meetings will probably make that process smooth and successful.
 
 ## Our workflow
