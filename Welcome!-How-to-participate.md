@@ -3,9 +3,9 @@
 If you want to participate in the development process, but don't know how to start, this article is for you!
 
 ## Get to know our project
-First of all, you can download our ontology and click through it a bit (e.g. with protégé) to get an overview of what it is about. 
+First of all, you can download our ontology and click through it a bit (e.g. with [Protégé](https://github.com/OpenEnergyPlatform/ontology/wiki/How-to-use-prot%C3%A9g%C3%A9-to-change-the-ontology)) to get an overview of what it is about. 
 
-Our scientific paper with an introduction of the OEO "Introducing the Open Energy Ontology: Enhancing Data Interpretation and Interfacing in Energy Systems Analysis" you can find [here](https://doi.org/10.1016/j.egyai.2021.100074).
+Our scientific paper with an introduction of the OEO _"Introducing the Open Energy Ontology: Enhancing Data Interpretation and Interfacing in Energy Systems Analysis"_ you can find [here](https://doi.org/10.1016/j.egyai.2021.100074).
 
 Documents about the structure of our ontology, its modules, and the underlying bfo ontology can be found [here](https://github.com/OpenEnergyPlatform/ontology/wiki/Structure-of-the-OEO).
 
