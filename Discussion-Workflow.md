@@ -1,5 +1,5 @@
 ## Add new terms
-When new terms should be included in the ontology the following workflow is recommended:
+When new terms should be included in the ontology we recommend the following workflow:
 1. find a definition and a label without using "BFO words" to encourage domain experts
 2. look for parent classes and rewrite definition
 3. Add relations
