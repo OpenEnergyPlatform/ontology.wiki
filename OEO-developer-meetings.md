@@ -5,7 +5,10 @@ Clone the OEO wiki. There is a folder called _oeo-dev-docs_.
 Save the respective file there, link it in the list above and commit.
 
 # 2021
-* 2021-07-22 OEO-DEV_22
+* 2021-08-26 OEO-DEV_23
+   * [Protocol OEO-DEV_23](oeo-dev-docs/2021-08-26_OEO-dev-23.pdf)
+* 2021-07-29 OEO-DEV_22
+   * [Protocol OEO-DEV_22](oeo-dev-docs/2021-07-29_OEO-dev-22.pdf)
    * [Presentation on energy transformation and power](oeo-dev-docs/2021-07-29_OEO_dev_22_Energy_transformation_and_power.pdf) (Issue #737)
 * 2021-07-15 OEO-DEV_21 
    * [Protocol OEO-DEV_21](oeo-dev-docs/2021-07-15_OEO-dev-21.pdf)
