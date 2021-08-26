@@ -7,6 +7,8 @@ Save the respective file there, link it in the list above and commit.
 # 2021
 * 2021-08-26 OEO-DEV_23
    * [Protocol OEO-DEV_23](oeo-dev-docs/2021-08-26_OEO-dev-23.pdf)
+   * [Presentation: renewable (#741)](https://github.com/OpenEnergyPlatform/ontology/files/7062739/issue741-renewable.pdf)
+
 * 2021-07-29 OEO-DEV_22
    * [Protocol OEO-DEV_22](oeo-dev-docs/2021-07-29_OEO-dev-22.pdf)
    * [Presentation on energy transformation and power](oeo-dev-docs/2021-07-29_OEO_dev_22_Energy_transformation_and_power.pdf) (Issue #737)
