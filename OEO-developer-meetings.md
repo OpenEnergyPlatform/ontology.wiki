@@ -2,7 +2,7 @@
 
 # How to add files here:
 Clone the OEO wiki. There is a folder called _oeo-dev-docs_. 
-Save the respective file there, link it in the list above and commit.
+Save the respective file there, link it in the list below and commit.
 
 # 2021
 * 2021-09-09 OEO-DEV_24
