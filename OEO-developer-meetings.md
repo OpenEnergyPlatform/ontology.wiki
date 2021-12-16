@@ -5,6 +5,15 @@ Clone the OEO wiki. There is a folder called _oeo-dev-docs_.
 Save the respective file there, link it in the list below and commit.
 
 # 2021
+* 2021-11-18 OEO-DEV_28
+   * [Protocol OEO-DEV_28](oeo-dev-docs/2021-11-18_oeo-dev-28.pdf)  
+* 2021-11-04 OEO-DEV_27
+   * [Protocol OEO-DEV_27](oeo-dev-docs/2021-11-04_oeo-dev-27.pdf)  
+* 2021-10-21 OEO-DEV_26
+   * [Protocol OEO-DEV_26](oeo-dev-docs/2021-10-21_OEO-dev_26.pdf)  
+   * [presentation: hydrocarbons and fuels (#811)](oeo-dev-docs/20211115_hydrocarbon_fuels.pdf)  
+* 2021-10-07 OEO-DEV_25
+   * [Protocol OEO-DEV_25](oeo-dev-docs/2021-10-07_OEO-dev_25.pdf)  
 * 2021-09-09 OEO-DEV_24
    * [Protocol OEO-DEV_24](oeo-dev-docs/20210909_oeo_dev_24.pdf)  
 * 2021-08-26 OEO-DEV_23
