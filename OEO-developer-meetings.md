@@ -6,7 +6,7 @@ Save the respective file there, link it in the list below and commit.
 
 # 2022
 * 2022-01-27 OEO-DEV_31
-    * [Protocol OEO-DEV_31](oeo-dev-docs/2022-01-13_OEO-dev-31.pdf)   - will be pushed asap. 
+    * [Protocol OEO-DEV_31](oeo-dev-docs/2022-01-27_OEO-dev-31.pdf) 
 * 2022-01-13 OEO-DEV_30
    * [Protocol OEO-DEV_30](oeo-dev-docs/2022-01-13_OEO-dev-30.pdf) 
 
