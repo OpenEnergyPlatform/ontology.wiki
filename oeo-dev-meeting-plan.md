@@ -45,7 +45,7 @@ Add the correct version number: _https://etherpad.wikimedia.org/p/oeo-dev-[#]_
   * two persons
   * initiate and lead compromise meetings (see [discussion workflow](https://github.com/OpenEnergyPlatform/ontology/wiki/Discussion-workflow))
   * create an etherpad for the next dev meeting
-  * select issues for the next dev meeting 
+  * select issues for the next dev meeting ([How can I identify good issues?](https://github.com/OpenEnergyPlatform/ontology/discussions/707))
 
 ### 2. Discuss general issues
 Next all general issues should be discussed.
@@ -56,7 +56,7 @@ Last specific github issues can be discussed.
 Issues discussed here should have had an unsuccessful compromise meeting before.
 All sides that took part in the compromise meeting can now present their solutions again.
 Tools to improve the discussion:
-- whiteboard apps (e.g. [awwapp](https://awwapp.com))
+- whiteboard apps (e.g. [Miro](https://miro.com))
 - break-out groups
 - define concepts first without labels (use X, Y... instead)
 - vote to reach a solution
@@ -67,8 +67,10 @@ Tools to improve the discussion:
 * Sort and clean up the shared notes
 * Remove unnecessary personal information and comments
 * Export a PDF version of the Etherpad and rename file _YYYY-MM-DD_oeo-dev-[##].pdf_
+    * Copy the text to a new [yopad](https://yopad.eu/p/OEO-DEV), it is able to export as PDF
 * Add the [file to the wiki](https://stackoverflow.com/questions/10045517/embedding-images-inside-a-github-wiki-gollum-repository/12453272#12453272)
-    * Add the PDF the local folder of the OEO Wiki _oeo-dev-docs_
+    * Clone the wiki `git clone https://github.com/OpenEnergyPlatform/ontology.wiki.git`
+    * Add the PDF to the local folder of the OEO Wiki _oeo-dev-docs_
     * Push file and link in the wiki page: [OEO-developer-meetings](https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings)
 * Prepare for the next meeting
 * Repeat

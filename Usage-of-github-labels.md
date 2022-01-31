@@ -4,10 +4,10 @@ The OEO uses different github labels to structure and annotate their issues.
 If your issue is about the organisation of the project/ repository add label "organisation".
 If your issue is about the ontology itself add at least one of the following categories:
 - issue type: "[A] new term", "[B] restructure", "[C] definition update"
-- concerned module: "oeo-model", "oeo-physical", "oeo-social"
+- concerned module: "oeo-model", "oeo-physical", "oeo-social", "oeo-shared"
 
 Other issues to add if appropriate:
-- concerned topic: Energ carriers and fuels, extern ontology, geographic
+- concerned topic: Energy carriers and fuels, external ontology, geographic
 - bug
 - ready for implementation
 - specification_sheet: Projektorganisation

@@ -1,20 +1,45 @@
 [Documentation and templates for developer meetings](oeo-dev-meeting-plan)
 
 # How to add files here:
-Clone the OEO wiki. There is a folder called _oeo-dev-docs_. 
-Save the respective file there, link it in the list above and commit.
+Clone the OEO wiki. There is a folder called _oeo-dev-docs_.
+Save the respective file there, link it in the list below and commit.
+
+# 2022
+* 2022-01-27 OEO-DEV_31
+    * [Protocol OEO-DEV_31](oeo-dev-docs/2022-01-13_OEO-dev-31.pdf)   - will be pushed asap. 
+* 2022-01-13 OEO-DEV_30
+   * [Protocol OEO-DEV_30](oeo-dev-docs/2022-01-13_OEO-dev-30.pdf) 
 
 # 2021
-* 2021-07-15 OEO-DEV_21 
+* 2021-10-07 OEO-DEV_29
+   * [Protocol OEO-DEV_29](oeo-dev-docs/2021-12-16_OEO-dev_29.pdf)
+* 2021-11-18 OEO-DEV_28
+   * [Protocol OEO-DEV_28](oeo-dev-docs/2021-11-18_oeo-dev-28.pdf)  
+* 2021-11-04 OEO-DEV_27
+   * [Protocol OEO-DEV_27](oeo-dev-docs/2021-11-04_oeo-dev-27.pdf)  
+* 2021-10-21 OEO-DEV_26
+   * [Protocol OEO-DEV_26](oeo-dev-docs/2021-10-21_OEO-dev_26.pdf)  
+   * [presentation: hydrocarbons and fuels (#811)](oeo-dev-docs/20211115_hydrocarbon_fuels.pdf)  
+* 2021-10-07 OEO-DEV_25
+   * [Protocol OEO-DEV_25](oeo-dev-docs/2021-10-07_OEO-dev_25.pdf)  
+* 2021-09-09 OEO-DEV_24
+   * [Protocol OEO-DEV_24](oeo-dev-docs/20210909_oeo_dev_24.pdf)  
+* 2021-08-26 OEO-DEV_23
+   * [Protocol OEO-DEV_23](oeo-dev-docs/2021-08-26_OEO-dev-23.pdf)
+   * [Presentation: renewable (#741)](https://github.com/OpenEnergyPlatform/ontology/files/7062739/issue741-renewable.pdf)
+* 2021-07-29 OEO-DEV_22
+   * [Protocol OEO-DEV_22](oeo-dev-docs/2021-07-29_OEO-dev-22.pdf)
+   * [Presentation on energy transformation and power](oeo-dev-docs/2021-07-29_OEO_dev_22_Energy_transformation_and_power.pdf) (Issue #737)
+* 2021-07-15 OEO-DEV_21
    * [Protocol OEO-DEV_21](oeo-dev-docs/2021-07-15_OEO-dev-21.pdf)
    * [Protocol as plain text OEO-DEV_21](oeo-dev-docs/2021-07-15_OEO-dev-21.txt)
-* 2021-07-01 OEO-DEV_20 
+* 2021-07-01 OEO-DEV_20
    * [Protocol OEO-DEV_20](oeo-dev-docs/2021-07-01_OEO-dev-20.pdf)
    * [Protocol as plain text OEO-DEV_20](oeo-dev-docs/2021-07-01_OEO-dev-20.txt)
-* 2021-06-25 OEO-DEV-Markets 
+* 2021-06-25 OEO-DEV-Markets
    * [Protocol OEO-DEV-Markets](oeo-dev-docs/2021-06-25_OEO-dev-markets.pdf)
    * [Protocol as plain text OEO-DEV-Markets](oeo-dev-docs/2021-06-25_OEO-dev-markets.txt)
-* 2021-06-17 OEO-DEV_19 
+* 2021-06-17 OEO-DEV_19
    * [Protocol OEO-DEV_19](oeo-dev-docs/2021-06-17_OEO-dev-19.pdf)
    * [Protocol as plain text OEO-DEV_19](oeo-dev-docs/2021-06-17_OEO-dev-19.txt)
 * 2021-06-09 OEO-DEV_18
@@ -23,7 +48,7 @@ Save the respective file there, link it in the list above and commit.
 * 2021-05-12 OEO-DEV_17
    * [Protocol OEO-DEV_17](oeo-dev-docs/2021-05-12_OEO-dev-17.pdf)
    * [Protocol as plain text OEO-DEV_17](oeo-dev-docs/2021-05-12_OEO-dev-17.txt)
-* 2021-04-14 OEO-DEV_16 
+* 2021-04-14 OEO-DEV_16
    * [Protocol OEO-DEV_16](oeo-dev-docs/2021-04-14_OEO-dev-16.pdf)
    * [Protocol as plain text OEO-DEV_16](oeo-dev-docs/2021-04-14_OEO-dev-16.txt)
 * 2021-03-10 OEO-DEV_15 Conventions and ENVO Classes
@@ -50,7 +75,7 @@ Save the respective file there, link it in the list above and commit.
    * [Table with DaQ classes](oeo-dev-docs/20201111_Dataset_Quality_Vocabulary.pdf)
 * 2020-10-14 OEO-DEV_10
    * [Protocol OEO-DEV_10](oeo-dev-docs/2020-10-14_OEO-dev-10.pdf)
-* 2020-09-21_OEO-DEV_09 REGIONS 
+* 2020-09-21_OEO-DEV_09 REGIONS
    * [Protocol OEO-DEV_09](https://github.com/OpenEnergyPlatform/ontology/files/5256724/2020-09-21_OEO-DEV-09_Protokoll.pdf)
 * 2020-09-16_OEO-DEV_08_3 MONEY
    * [Protocol OEO-DEV_08_3](https://github.com/OpenEnergyPlatform/ontology/files/5233079/2020-09-16_OEO-DEV_08_3.pdf)

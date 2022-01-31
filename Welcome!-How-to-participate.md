@@ -3,17 +3,17 @@
 If you want to participate in the development process, but don't know how to start, this article is for you!
 
 ## Get to know our project
-First of all, you can download our ontology and click through it a bit (e.g. with protégé) to get an overview of what it is about. 
+First of all, you can download our ontology and click through it a bit (e.g. with [Protégé](https://github.com/OpenEnergyPlatform/ontology/wiki/How-to-use-prot%C3%A9g%C3%A9-to-change-the-ontology)) to get an overview of what it is about. 
 
-Our scientific paper with an introduction of the OEO "Introducing the Open Energy Ontology: Enhancing Data Interpretation and Interfacing in Energy Systems Analysis" you can find [here](https://doi.org/10.1016/j.egyai.2021.100074).
+Our scientific paper with an introduction of the OEO _"Introducing the Open Energy Ontology: Enhancing Data Interpretation and Interfacing in Energy Systems Analysis"_ you can find [here](https://doi.org/10.1016/j.egyai.2021.100074).
 
 Documents about the structure of our ontology, its modules, and the underlying bfo ontology can be found [here](https://github.com/OpenEnergyPlatform/ontology/wiki/Structure-of-the-OEO).
 
 ## Contribute as an ontology or domain expert
 We're always looking for people or project teams who want to get involved and extend the team!
 Our current team consists of domain experts (with energy systems analysis background) and ontology experts (e.g. computer scientists). 
--If you are a domain expert you can contribute in discussions to share and help with your knowledge
--If you are an ontology expert you can contribute in discussions to help categorize the proposed terms and implement them
+* If you are a domain expert you can contribute in discussions to share and help with your knowledge
+* If you are an ontology expert you can contribute in discussions to help categorize the proposed terms and implement them
 The "getting used to the OEO" process might take some time and work. A regular and contiuous engagement in github discussions and participation in online dev meetings will probably make that process smooth and successful.
 
 ## Our workflow
