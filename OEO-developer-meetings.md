@@ -85,3 +85,8 @@ Save the respective file there, link it in the list below and commit.
    * [Protocol OEO-DEV_08](https://github.com/OpenEnergyPlatform/ontology/files/5069921/2020-08-13_OEO-dev-8.pdf)
    * [Presentation: Recent Work](https://github.com/OpenEnergyPlatform/ontology/files/5073723/20200813_recent.work.pdf)
    * [Presentation: Object Attribute](https://github.com/OpenEnergyPlatform/ontology/files/5073724/20200813_oeo_object_attribute.pdf)
+   
+# Early OEO meetings
+Before OEO DEV meetings, there were other meetings with different names
+* 2020-02-26/27: Onto-Hack
+  * [Protocol](oeo-dev-docs/2020_02_2627_Onto-Hack.pdf)
