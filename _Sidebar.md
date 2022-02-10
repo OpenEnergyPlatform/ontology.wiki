@@ -17,6 +17,7 @@
     * [Use of external ontologies](/OpenEnergyPlatform/ontology/wiki/Use-of-external-ontologies)
     * [Namespaces used by DCAT-AP](/OpenEnergyPlatform/ontology/wiki/Namespaces-used-by-DCAT-AP)
     * [Explanation on mass nouns](/OpenEnergyPlatform/ontology/wiki/Explanation-on-mass-nouns)
+    * [Explanation on Annotation Properties](/ontology/wiki/Explanation-on-Annotation-Properties)
     * [Handling ambiguous terms](/OpenEnergyPlatform/ontology/wiki/Handling-ambiguous-terms)
   * [Tutorials](/OpenEnergyPlatform/ontology/wiki/Tutorials): How to...
     * [get involved (first steps)](/OpenEnergyPlatform/ontology/wiki/Welcome!-How-to-participate)
