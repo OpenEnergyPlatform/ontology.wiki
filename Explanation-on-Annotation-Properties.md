@@ -12,7 +12,7 @@ They are primarily used for metadata: labels, definitions, synonyms, attribution
 In the OEO, we don't follow the definition strictly. We use _alternative term_ for synonyms and ambiguous terms as well. <br>
 See: [Handling-ambiguous-terms](https://github.com/OpenEnergyPlatform/ontology/wiki/Handling-ambiguous-terms)
 
-## mathematical expression
+### mathematical expression
 
 It describes the class with a mathematical formula in LaTeX syntax. <br>
 We decided to use **CamelCase** for all variables in the expression.
