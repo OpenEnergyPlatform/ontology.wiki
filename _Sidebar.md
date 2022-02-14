@@ -8,6 +8,7 @@
     * [Principles for Terminology](/OpenEnergyPlatform/ontology/wiki/Principles-for-Terminology)
     * [Principles for Definitions](/OpenEnergyPlatform/ontology/wiki/Principles-for-Definitions)
     * [Principles for Taxonomy](/OpenEnergyPlatform/ontology/wiki/Principles-for-Taxonomy)
+    * [Principles for Relations](/OpenEnergyPlatform/ontology/wiki/Principles-for-Relations)
   * [Structure of the OEO](/OpenEnergyPlatform/ontology/wiki/Structure-of-the-OEO)
     * [Modules of the OEO](/OpenEnergyPlatform/ontology/wiki/Modules-of-the-OEO)
     * [Class types](/OpenEnergyPlatform/ontology/wiki/Class-types)
