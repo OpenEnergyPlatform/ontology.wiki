@@ -1,9 +1,9 @@
 **OEO Developer Meeting #XX**
 
-Pads:
-* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-XX
-* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-YY
-* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-ZZ
+**Pads:**
+* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-AA
+* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-BB
+* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-CC
 
 **Date:**
 
@@ -11,12 +11,25 @@ Pads:
 
 * moderator: 
 * main reporter: 
-* next meeting organisier: 
-
+* next meeting organiser: 
+* developers with affiliation:
+    * A (AFF)
+    * B (AFF)
 
 **Preparation:**
 * Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
 * Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
-* Load software (GitHub, git, Protégé, DFN)
+* Load software (GitHub, git, Protégé)
 
 **Agenda:**
+
+* Example Topic
+    * https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+    * Note and comment
+
+* Ontology Workspace (use for joint development)
+    * Definition
+    * Axioms
+    * ...
+
+
