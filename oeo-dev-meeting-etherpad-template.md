@@ -23,13 +23,15 @@
 
 **Agenda:**
 
-* Example Topic
+* Template - Example Topic [Name]
     * https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
     * Note and comment
 
-* Ontology Workspace (use for joint development)
-    * Definition
-    * Axioms
+* Template - Ontology Workspace (use for joint development) [NAME]
+    * Issue-Link
+    * Collect related terms
+    * Create an aristotelian Definition
+    * Find Axioms
     * ...
 
 
