@@ -32,8 +32,11 @@ For the general implementation workflow see our [CONTRIBUTING.md](https://github
 - [Further tutorials](https://github.com/OpenEnergyPlatform/ontology/wiki/Tutorials) in this wiki
 - OEO [paper](https://doi.org/10.1016/j.egyai.2021.100074) "Introducing the Open Energy Ontology: Enhancing Data Interpretation and Interfacing in Energy Systems Analysis" 
 
+## Prerequisits
+Become a member of the [Open Energy Family Organisation](https://github.com/orgs/OpenEnergyPlatform/people).
+
 ## Finding issues to contribute
-If you want to start helping, first find issues that you think you can help solving. Some ways to do that are:
+If you want to participate, first find issues that you think you can help solving. Some ways to do that are:
 - simply scroll through the [Issues page](https://github.com/OpenEnergyPlatform/ontology/issues) and see if you find something that interests you
 - use our [Issues Project](https://github.com/OpenEnergyPlatform/ontology/projects/3) to find all our issues sorted into...
    -  "To Do's": issues that were not discussed yet, or were only discussed a little
