@@ -12,6 +12,6 @@ To add the annotation in protege:
      pull request: https://github.com/OpenEnergyPlatform/ontology/pull/279
 ```
 
-5. If there are already term tracker annotations for this term, add your term track _AT THE TOP_ of the annotation.
+5. If there are already term tracker annotations for this term, add your term track _AT THE BOTTOM_ of the annotation.
 6. Add a brief description above your new links.
 7. Save, commit and push your changes as usual.
