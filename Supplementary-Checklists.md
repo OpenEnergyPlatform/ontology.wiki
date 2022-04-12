@@ -11,7 +11,7 @@ For complete workflow-descriptions, see 🏷TODO/_ADD_LINK_
 
 ### PR from developer perspective
 
-🔬 For detailed description, see workflow [developer-guide for PR](https://github.com/OpenEnergyPlatform/ontology/wiki/Pull-request-workflow#developer-guide-create-a-pull-request-for-your-changes)
+For detailed description, see [extensive workflow 🔬](https://github.com/OpenEnergyPlatform/ontology/wiki/Pull-request-workflow#developer-guide-create-a-pull-request-for-your-changes)
 
 - [ ] obtain PR number via draft
   
