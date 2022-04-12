@@ -32,6 +32,8 @@ A pull request requires action from multiple people:
 
 ### Developer-Guide: Create a pull request for your changes
 
+For quick reference, see [condensed checklist ⚗](https://github.com/OpenEnergyPlatform/ontology/wiki/Supplementary-Checklists/_edit#pr-from-developer-perspective)
+
 ⚠: In case you're not familiar with the pull request (PR) functionality on GitHub, read through the [PR-Guide](https://help.github.com/en/articles/creating-a-pull-request) <br>
 It's also a perfect refresher for your existing knowledge ;) 
 
