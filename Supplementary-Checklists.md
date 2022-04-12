@@ -7,6 +7,36 @@ They are rather a help for those who know how to do things, but want to make sur
 
 For complete workflow-descriptions, see 🏷TODO/_ADD_LINK_
 
+## ... for working on the project
+
+### PR from developer perspective
+
+🔬 For detailed description, see workflow [developer-guide for PR](https://github.com/OpenEnergyPlatform/ontology/wiki/Pull-request-workflow#developer-guide-create-a-pull-request-for-your-changes)
+
+- [ ] obtain PR number via draft
+  
+- [ ] provide PR information
+  
+  - [ ] meaningful title
+    
+  - [ ] summarizing description
+    
+  - [ ] referenced issues (remember `closes #IssueNumber`)
+    
+- [ ] add labels
+  
+- [ ] update `CHANGELOG.md`
+  
+- [ ] include `term-tracker` for
+  
+  - [ ] new classes
+    
+  - [ ] updated classes
+    
+- [ ] commit all changes incl. `term-tracker` + `CHANGELOG.md`
+
+🏷TODO/*ADD_CONTENT* : Ask for review-section
+
 ## ... for changing the ontology
 
 Each checklist is classified according to issue labels (see 🏷TODO/_ADD_LINK_):
