@@ -37,7 +37,7 @@ For quick reference, see [condensed checklist ⚗](https://github.com/OpenEnergy
 ⚠: In case you're not familiar with the pull request (PR) functionality on GitHub, read through the [PR-Guide](https://help.github.com/en/articles/creating-a-pull-request) <br>
 It's also a perfect refresher for your existing knowledge ;) 
 
-**The OEO-PR-workflow differs from the standard PR-workflow you might know from otther projects!** <br>
+**The OEO-PR-workflow differs from the standard PR-workflow you might know from other projects!** <br>
 In the middle of the process an additional commit has to be done in order to add the `term-tracker`. <br>
 
 1. 🐙 Create a **draft pull request**
