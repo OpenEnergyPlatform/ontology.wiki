@@ -76,21 +76,21 @@ In the middle of the process an additional commit has to be done in order to add
 
 8. 🔶 **Stage, commit and push the new changes** originating from including the `term tracker` information.
 
+9. 🐙 **[Ask](https://help.github.com/en/github/managing-your-work-on-github/assigning-issues-and-pull-requests-to-other-github-users) for review** of your PR <br>
+Reviews ensure that implementations reflect the aspects agreed on during discusssion. <br>
+Depending of the kind of change different reviewers have to be adressed.
+
+| For changes in ...                                                    | ... there shall be a review by ...               |
+| --------------------------------------------------------------------- | ------------------------------------------------ |
+| ontology **content** <br>( `[A__]` / `[__C]`)                         | a **domain expert**                              |
+| ontology **structure**<br/>(`[_B_]` )                                 | an **ontology expert**                           |
+| both, ontology **content** and **structure** <br/>(`[AB_]` / `[_BC]`) | **both, a domain expert and an ontology expert** |
+
+For **contacting a dedicated team-members**, see the [team-tag section in `README.md`](https://github.com/OpenEnergyPlatform/ontology/blob/dev/README.md#teams) which contains more information about the expertise of different team members.
+
 ---
 
 🏷TODO/_REFINE_CONTENT_
-
-7. 🐙 [Ask](https://help.github.com/en/github/managing-your-work-on-github/assigning-issues-and-pull-requests-to-other-github-users) for review of your PR.  
-  As the issue will have been discussed and agreed on prior to 
-  implementation, the purpose of the review step post-implementation is to
-  check that the implementation has been faithful to what was agreed. One
-  or two reviewers may be needed depending on the nature of the change 
-  that has been made. If the change involves adding content (A), a domain 
-  expert should review the issue. If the change involves restructuring the
-  ontology (B), an ontology expert should review. If the change involves 
-  both changes to content and restructuring (B and C), it is best to ask 
-  both an ontology expert and a domain expert to review. See the section 
-  "Teams tag" of the [README](https://github.com/OpenEnergyPlatform/ontology/blob/dev/README.md) for more information about the expertise of the different team members.
 
 2. Once the you are happy with all your changes in your branch, press the "Ready for review" button and assign one or more reviewers.
 
