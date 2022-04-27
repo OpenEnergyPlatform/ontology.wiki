@@ -35,7 +35,13 @@ For detailed description, see [extensive workflow 🔬](https://github.com/OpenE
     
 - [ ] commit all changes incl. `term-tracker` + `CHANGELOG.md`
 
-🏷TODO/*ADD_CONTENT* : Ask for review-section
+- [ ] ask for review from dedicated expert
+
+| For changes in ...                                                    | ... there shall be a review by ...               |
+| --------------------------------------------------------------------- | ------------------------------------------------ |
+| ontology **content** <br>( `[A__]` / `[__C]`)                         | a **domain expert**                              |
+| ontology **structure**<br/>(`[_B_]` )                                 | an **ontology expert**                           |
+| both, ontology **content** and **structure** <br/>(`[AB_]` / `[_BC]`) | **both, a domain expert and an ontology expert** |
 
 ## ... for changing the ontology
 
