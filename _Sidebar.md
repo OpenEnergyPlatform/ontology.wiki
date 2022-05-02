@@ -34,11 +34,15 @@
     * [set up OwlViz for visualisation](/OpenEnergyPlatform/ontology/wiki/OWLViz)
     * [release a new ontology version](/OpenEnergyPlatform/ontology/wiki/How-to-release-a-new-ontology-version)
       * [translate into turtle RDF](/OpenEnergyPlatform/ontology/wiki/Problems-and-Questions-while-translating-into-turtle-RDF)
-  * [Workflow](/OpenEnergyPlatform/ontology/wiki/workflow)
+  * 🚧 Working Environment & Toolchain
+      * 🚧 🐙 GitHub
+      * [🤖 ROBOT](/OpenEnergyPlatform/ontology/wiki/ROBOT-as-commandline-tool)
+  * [Workflow & Checklist](/OpenEnergyPlatform/ontology/wiki/workflow)
     * [Discussion workflow](/OpenEnergyPlatform/ontology/wiki/Discussion-workflow)
     * [Meeting workflow](/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-plan)
       * [OEO developer meetings](/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings)
       * [oeo dev meeting etherpad template](/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template)
+    * [🚧 Pull request workflow (WIP)](/OpenEnergyPlatform/ontology/wiki/Pull-request-workflow)
   * Community
     * [Developer meetings and notes](/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings)
     * [OEO Steering Committee](/OpenEnergyPlatform/ontology/wiki/OEO-Steering-Committee)
