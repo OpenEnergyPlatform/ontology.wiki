@@ -47,5 +47,6 @@ This page describes ...
 9. 🎉 **You obtained your contributor-id, adjust the numerical identifers now** <br> Follow the [next guide](https://github.com/OpenEnergyPlatform/ontology/wiki/Numerical-Identifiers) to adjust your Protege settings to numerical identifers.
 
 
-   
+---
+This page is based on [#1094](https://github.com/OpenEnergyPlatform/ontology/issues/1094)
 
