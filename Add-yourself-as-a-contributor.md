@@ -1,0 +1,49 @@
+## Overview
+
+This page describes ...
+
+- how get access rights to **the repository**
+- how add yourself as contributor to **the ontology** <br> This is necessary for the [numerical identifers](https://github.com/OpenEnergyPlatform/ontology/wiki/Numerical-Identifiers) used in the ontology.
+
+| This workflow is ... |     |
+| -------------------- | --- |
+| ... successor of       |  ❌ |
+| ... predecessor of       |  **[numerical-identifer set-up](https://github.com/OpenEnergyPlatform/ontology/wiki/Numerical-Identifiers)**   |
+
+
+## Workflow
+
+1. 🐙 **Contact [@oeo-concept-owner](https://github.com/orgs/OpenEnergyPlatform/teams/oeo-concept-owner) to become a member of [Open Energy Family Organisation](https://github.com/orgs/OpenEnergyPlatform/people)** <br> By being added you gain the access permission needed to work on this repository. 
+
+2. 🔶 **Clone the ontology to your local machine** <br> 
+
+3. **Check for next available user-id via ...**
+
+     - 🐙: Look for open **issues** concerning adding new users <br>
+**AND**
+     - 🐙: Look for open **pull-requests** concerning adding new users <br>
+**AND**
+         - 📙: Open the `oeo.omn`-file and look in the "Active ontology tab" for the latest `dc:contributor`-annotation <br>
+**OR**
+         - 📝: Open the `oeo.omn`-file and search for the latest `dc:contributor`-annotation
+
+4. 🐙 **Create an issue for your user-id** <br> Name the issue `Add new contributor/user` and append the next available user-id (latest entry + 1) as a **four-digit number**
+
+5. 🔶 **Create branch named `feature-YourIssueNumber-add-new-contributor` from dev** <br> Use either ...
+     -  **GitHub-Desktop** <br> or 
+     - the **commandline** via `git checkout -b feature-YourIssueNumber-add-new-contributor` <br> **Quick-Tip 🔎:** The naming is consitent with our Git-convention 🏷TODO/ADD_LINK
+
+
+6. 📙 or 📝 **Add yourself as a contributor in the ontology** <br> Create a `dc:contributor`-annotation in the `oeo.omn`-file according to the following pattern: <br> `0000 FirstName LastName (@GitHub-username)` (`0000` is to be replaced by your new user-id!)
+
+7. 🔶 **Stage, commit and push the new changes** (you don't need to add a term-tracker this time) <br> Use either ...
+     -  **GitHub-Desktop** <br> or 
+     - the **commandline** via `git push --set-upstream origin feature-YourIssueNumber-add-new-contributor`
+
+8. 🐙 **Create a pull-request and wait for acceptance**
+
+9. 🎉 **You obtained your contributor-id, adjust the numerical identifers now** <br> Follow the [next guide](https://github.com/OpenEnergyPlatform/ontology/wiki/Numerical-Identifiers) to adjust your Protege settings to numerical identifers.
+
+
+   
+
