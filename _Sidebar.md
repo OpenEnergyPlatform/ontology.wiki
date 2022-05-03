@@ -20,11 +20,12 @@
     * [Explanation on mass nouns](/OpenEnergyPlatform/ontology/wiki/Explanation-on-mass-nouns)
     * [Explanation on Annotation Properties](/OpenEnergyPlatform/ontology/wiki/Explanation-on-Annotation-Properties)
     * [Handling ambiguous terms](/OpenEnergyPlatform/ontology/wiki/Handling-ambiguous-terms)
-  * [Tutorials](/OpenEnergyPlatform/ontology/wiki/Tutorials): How to...
-    * [get involved (first steps)](/OpenEnergyPlatform/ontology/wiki/Welcome!-How-to-participate)
-    * [contribute](/OpenEnergyPlatform/ontology/blob/dev/CONTRIBUTING.md)
-    * [set up Protégé](https://protege.stanford.edu/) (external link)
+  * **Setup your work environment and get involved**
+    * [Install Protégé (external link)](https://protege.stanford.edu/)
+    * [Add yourself as a contributor](https://github.com/OpenEnergyPlatform/ontology/wiki/Add-yourself-as-a-contributor) 🌱
     * [change settings to numeric identifiers](/OpenEnergyPlatform/ontology/wiki/Numerical-Identifiers)
+    * [link to contribute](/OpenEnergyPlatform/ontology/blob/dev/CONTRIBUTING.md)
+  * [Tutorials](/OpenEnergyPlatform/ontology/wiki/Tutorials): How to...
     * [use Protégé to change the ontology](/OpenEnergyPlatform/ontology/wiki/How-to-use-prot%C3%A9g%C3%A9-to-change-the-ontology)
     * [test the ontology](/OpenEnergyPlatform/ontology/wiki/ontology-test-guide)
     * [choose a class type](/OpenEnergyPlatform/ontology/wiki/Class-types)
@@ -34,15 +35,15 @@
     * [set up OwlViz for visualisation](/OpenEnergyPlatform/ontology/wiki/OWLViz)
     * [release a new ontology version](/OpenEnergyPlatform/ontology/wiki/How-to-release-a-new-ontology-version)
       * [translate into turtle RDF](/OpenEnergyPlatform/ontology/wiki/Problems-and-Questions-while-translating-into-turtle-RDF)
-  * 🚧 Working Environment & Toolchain
-      * 🚧 🐙 GitHub
-      * [🤖 ROBOT](/OpenEnergyPlatform/ontology/wiki/ROBOT-as-commandline-tool)
+  * Working Environment & Toolchain
+    * 🚧 🐙 GitHub
+    * [🤖 ROBOT](/OpenEnergyPlatform/ontology/wiki/ROBOT-as-commandline-tool) 🌱
   * [Workflow & Checklist](/OpenEnergyPlatform/ontology/wiki/workflow)
     * [Discussion workflow](/OpenEnergyPlatform/ontology/wiki/Discussion-workflow)
     * [Meeting workflow](/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-plan)
       * [OEO developer meetings](/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings)
       * [oeo dev meeting etherpad template](/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template)
-    * [🚧 Pull request workflow (WIP)](/OpenEnergyPlatform/ontology/wiki/Pull-request-workflow)
+    * [🚧 Pull request workflow (WIP)](/OpenEnergyPlatform/ontology/wiki/Pull-request-workflow) 🌱
   * Community
     * [Developer meetings and notes](/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings)
     * [OEO Steering Committee](/OpenEnergyPlatform/ontology/wiki/OEO-Steering-Committee)
