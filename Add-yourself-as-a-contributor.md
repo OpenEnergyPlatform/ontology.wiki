@@ -15,7 +15,7 @@ This page describes ...
 
 1. 🐙 **Contact [@oeo-concept-owner](https://github.com/orgs/OpenEnergyPlatform/teams/oeo-concept-owner) to become a member of [Open Energy Family Organisation](https://github.com/orgs/OpenEnergyPlatform/people)** <br> By being added you gain the access permission needed to work on this repository. 
 
-⚠: **You have to accept the invitation first!** Otherwise the next partly steps won't work.
+⚠: **You have to accept the invitation first!** Otherwise the next steps will partially not work.
 
 2. 🔶 **Clone the ontology to your local machine** <br> 
 
