@@ -3,7 +3,7 @@
 ⚠: Checklists are not meant to be a workflow description.
 
 They are rather a help for those who know how to do things, but want to make sure that they don't miss anything. <br>
-(Pilots know how to fly their plane, but they still use checklists all the time 🛫)
+(Pilots know how to fly their plane, but they still use checklists all the time)
 
 For complete workflow-descriptions, see 🏷TODO/_ADD_LINK_
 
