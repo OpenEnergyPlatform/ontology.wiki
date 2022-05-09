@@ -1,13 +1,3 @@
------ ⚠ ATTENTION ⚠ -----
-
-This page is **work in progress** (🚧 WIP)!
-
-Discussions concerning this can be found in issue [#1104](https://github.com/OpenEnergyPlatform/ontology/issues/1104)
-
------ ⚠ ATTENTION ⚠ -----
-
----
-
 ## Overview
 
 This page describes ...
@@ -25,7 +15,7 @@ This page describes ...
 
 ### Roles
 A pull request requires action from multiple people:
-* Developer: One person implements changes from an issue
+* Developer: One person implementing changes from an issue
 * Reviewer: One or more persons reviewing the changes
 
 ### Developer-Guide: Create a pull request for your changes
@@ -82,21 +72,20 @@ Depending of the kind of change different reviewers have to be adressed.
 
 For **contacting a dedicated team-members**, see the [team-tag section in `README.md`](https://github.com/OpenEnergyPlatform/ontology/blob/dev/README.md#teams) which contains more information about the expertise of different team members.
 
-10. 🐙 **Press "Ready for review"-button 🎉**
+10. 🐙 **Press "Ready for review"-button 🎉** <br>
 Once the you are happy with all your changes in your branch, press the "Ready for review" button and assign one or more reviewers.
 
 ### Reviewer-Guide: Check changes introduced by a pull-request
 
-For quick reference, see [condensed checklist ⚗](https://github.com/OpenEnergyPlatform/ontology/wiki/Supplementary-Checklists/#pr-from-developer-perspective)
+For quick reference, see [condensed checklist ⚗ 🏷TODO/_ADD_LINK_]()
 
-1. 🐙 **Check that all CI-tests passed**
-<br>
+1. 🐙 **Check that all CI-tests passed** <br>
 ⚠: Only proceed, if the CI-test have been successful and there are no inconsistencies! <br> In case of inconsistencies, try to find the core problem e.g. ****via Protégé's "Explain"-functionality****. (Otherwise, you might do some things twice)
 <br><br>
 **Make sure that a potential fix, neither is hiding symptoms only nor is breaking the functionality which shall be implemented.** <br>
-🐛💤: New features sometimes trigger unrelated, hidden bugs which have been sleeping in the code-base for a long time!
+New features sometimes trigger unrelated, hidden bugs which have been sleeping in the code-base for a long time! 🐛💤
 
-1. 📙 or 📝 **Verify the correctness of content** <br> 
+2. 📙 or 📝 **Verify the correctness of content** <br> 
 Check for right classification and axioms (**including spelling and grammar in definitions!**) <br> Pay special attention to the key questions:
 
 | domain expert | ontology expert                                                                                                            |
@@ -105,35 +94,47 @@ Check for right classification and axioms (**including spelling and grammar in d
 Sorted correctly concerning to BFO ❓           | Are class definitions also reflected in their axioms? <br> Do the implementations have hidden interactions in the ontology? |
 
 
-1. 📙 or 📝 **Verify the complettness of content** <br>
+3. 📙 or 📝 **Verify the complettness of content** <br>
 Make sure that nothing is missing (e.g. update of class definition when moving below another parent class). <br>
 There are [implementation specific checklists 📋](https://github.com/OpenEnergyPlatform/ontology/wiki/supplementary-checklists#-for-changing-the-ontology) for guidance.
 
-1. 📙 or 📝 **Verify the localisation of changes** <br>
+4. 📙 or 📝 **Verify the localisation of changes** <br>
 Check that ...
     - changes are placed in the right `oeo`-module
     - 🚧 `import`-modules are not edited (⁉: This policy is currently not enforced, the process is WIP )
 
-1. _opt_ 🔶 or 🐙 or 🤖 _Check rearrangements_ <br>
-Protégé sometimes rearranges things. If that's the case check that nothing changed unintentionally. <br>
+5. _opt_ 🔶 or 🐙 or 🤖 **_Check rearrangements_** <br>
+Protégé sometimes rearranges things within a file. If that's the case check that nothing was lost unintentionally. <br>
 (Compare diffs via git or ROBOT 🤖 🏷TODO/_ADD_MARKDOWN_LINK_ to workflow) 
 
-1. 📙 or 📝 **Check for `term tracker item`** <br>
+6. 📙 or 📝 **Check for `term tracker item`** <br>
 There shall be an annotation
     - for each changed class in the class description
     - for each axiom at its definitions
 
     ⚠: Make sure that the additions don't overwrite older information.
 
-1. 🐙 **Check `CHANGELOG.md`**<br>
+7. 🐙 **Check `CHANGELOG.md`**<br>
 Make sure that changes are noted down 
     - in the **right section** ("added"|"changed"|"deleted")
     - include the **PR-number** <br>
     **AND**
     - have an **spelling identical to their `rdfs:label`** in the ontology
 
+8. 🐙 **Approve, comment or request changes** <br>
+Depending on the previous steps provide your feedback, propose changes and work together with the pull-request author on fixing potential problems.
+<br><br>
+On larger pull-requests a table might come in handy for providing feedback: <br>
+(**Legend:** ✔=sucessfull/existent | ❓=status unclear | ❗=error | ❌=failure/non-existent)
+
+| planned implementation | implementation successful? | term-tracker? | spell-check? | change-log? | comment                        |
+| ---------------------- |:--------------------------:|:-------------:|:------------:|:-----------:| ------------------------------ |
+| add `axiom` to `class` | ❗                          | ✔             | ✔            | ❌           | wrong use of `Object Property` |
+
+9. 🎉 **You finished the review, merge changes now** <br>
+Congratulations the review is finished, proceed with the merging-workflow now. 🏷TODO/_ADD_MARKDOWN_LINK_ to workflow
 
 
 ---
 
-
+This page is based on issue [#1104](https://github.com/OpenEnergyPlatform/ontology/issues/1104)
