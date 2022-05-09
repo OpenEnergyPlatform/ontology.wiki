@@ -7,7 +7,6 @@ This page describes ...
 
 | This workflow is ... |     |
 | -------------------- | --- |
-| ... successor of       |  ❌ |
 | ... predecessor of       |  **[numerical-identifer set-up](https://github.com/OpenEnergyPlatform/ontology/wiki/Numerical-Identifiers)**   |
 
 
@@ -44,7 +43,7 @@ This page describes ...
 
 8. 🐙 **Create a pull-request and wait for acceptance**
 
-9. 🎉 **You obtained your contributor-id, adjust the numerical identifers now** <br> Follow the [next guide](https://github.com/OpenEnergyPlatform/ontology/wiki/Numerical-Identifiers) to adjust your Protege settings to numerical identifers.
+9. **You obtained your contributor-id, adjust the numerical identifers now** <br> Follow the [next guide](https://github.com/OpenEnergyPlatform/ontology/wiki/Numerical-Identifiers) to adjust your Protege settings to numerical identifers.
 
 
 ---
