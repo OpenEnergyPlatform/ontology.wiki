@@ -37,11 +37,11 @@ For detailed description, see [extensive workflow 🔬](https://github.com/OpenE
 
 - [ ] ask for review from dedicated expert
 
-| For changes in ...                                                    | ... there shall be a review by ...               |
+| For changes in ...                                                    | ... there should be a review by ...              |
 | --------------------------------------------------------------------- | ------------------------------------------------ |
-| ontology **content** <br>( `[A__]` / `[__C]`)                         | a **domain expert**                              |
-| ontology **structure**<br/>(`[_B_]` )                                 | an **ontology expert**                           |
-| both, ontology **content** and **structure** <br/>(`[AB_]` / `[_BC]`) | **both, a domain expert and an ontology expert** |
+| ontology **content** <br>( `[A__]` / `[__C]`)                         | the persons involved in discussing the issue     |                                            
+| ontology **structure**<br/>(`[_B_]` )                                 | the persons involved in discussing the issue     |
+| both, ontology **content** and **structure** <br/>(`[AB_]` / `[_BC]`) | the persons involved in discussing the issue     |
 
 ## ... for changing the ontology
 
