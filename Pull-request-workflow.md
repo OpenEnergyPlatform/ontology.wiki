@@ -96,7 +96,7 @@ Sorted correctly concerning to BFO ❓           | Are class definitions also re
 
 3. 📙 or 📝 **Verify the complettness of content** <br>
 Make sure that nothing is missing (e.g. update of class definition when moving below another parent class). <br>
-There are [implementation specific checklists 📋](https://github.com/OpenEnergyPlatform/ontology/wiki/supplementary-checklists#-for-changing-the-ontology) for guidance.
+There are [implementation specific checklists](https://github.com/OpenEnergyPlatform/ontology/wiki/supplementary-checklists#-for-changing-the-ontology) for guidance.
 
 4. 📙 or 📝 **Verify the localisation of changes** <br>
 Check that ...
