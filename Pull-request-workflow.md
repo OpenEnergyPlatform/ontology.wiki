@@ -20,7 +20,7 @@ A pull request requires action from multiple people:
 
 ### Developer-Guide: Create a pull request for your changes
 
-For quick reference, see [condensed checklist ⚗](https://github.com/OpenEnergyPlatform/ontology/wiki/Supplementary-Checklists/#pr-from-developer-perspective)
+For quick reference, see [condensed checklist](https://github.com/OpenEnergyPlatform/ontology/wiki/Supplementary-Checklists/#pr-from-developer-perspective)
 
 ⚠: In case you're not familiar with the pull request (PR) functionality on GitHub, read through the [PR-Guide](https://help.github.com/en/articles/creating-a-pull-request) <br>
 It's also a perfect refresher for your existing knowledge ;) 
@@ -41,7 +41,7 @@ In the middle of the process an additional commit has to be done in order to add
 
 4. 🐙 **Reference related issues** <br>
    Use `closes #IssueNumber` in the title or description to link and **automatically close related issues on merging**. This keeps the issue-section tidy. <br>
-  **Quick-Tip 🔎:** You might also use other [special keywords](https://help.github.com/en/github/managing-your-work-on-github/closing-issues-using-keywords) which suit your style of writing.
+  **Quick-Tip:** You might also use other [special keywords](https://help.github.com/en/github/managing-your-work-on-github/closing-issues-using-keywords) which suit your style of writing.
 
 5. 🐙 Add appropriate labels (See [wiki](https://github.com/OpenEnergyPlatform/ontology/wiki/Usage-of-github-labels) for more information.) <br>
    🏷TODO/_ADD_CONTENT_ : Which labels are added automatically? <br>
@@ -72,18 +72,18 @@ Depending of the kind of change different reviewers have to be adressed.
 
 For **contacting a dedicated team-members**, see the [team-tag section in `README.md`](https://github.com/OpenEnergyPlatform/ontology/blob/dev/README.md#teams) which contains more information about the expertise of different team members.
 
-10. 🐙 **Press "Ready for review"-button 🎉** <br>
+10. 🐙 **Press "Ready for review"-button** <br>
 Once the you are happy with all your changes in your branch, press the "Ready for review" button and assign one or more reviewers.
 
 ### Reviewer-Guide: Check changes introduced by a pull-request
 
-For quick reference, see [condensed checklist ⚗ 🏷TODO/_ADD_LINK_]()
+For quick reference, see [condensed checklist 🏷TODO/_ADD_LINK_]()
 
 1. 🐙 **Check that all CI-tests passed** <br>
 ⚠: Only proceed, if the CI-test have been successful and there are no inconsistencies! <br> In case of inconsistencies, try to find the core problem e.g. ****via Protégé's "Explain"-functionality****. (Otherwise, you might do some things twice)
 <br><br>
 **Make sure that a potential fix, neither is hiding symptoms only nor is breaking the functionality which shall be implemented.** <br>
-New features sometimes trigger unrelated, hidden bugs which have been sleeping in the code-base for a long time! 🐛💤
+New features sometimes trigger unrelated, hidden bugs which have been sleeping in the code-base for a long time!
 
 2. 📙 or 📝 **Verify the correctness of content** <br> 
 Check for right classification and axioms (**including spelling and grammar in definitions!**) <br> Pay special attention to the key questions:
@@ -105,7 +105,7 @@ Check that ...
 
 5. _opt_ 🔶 or 🐙 or 🤖 **_Check rearrangements_** <br>
 Protégé sometimes rearranges things within a file. If that's the case check that nothing was lost unintentionally. <br>
-(Compare diffs via git or ROBOT 🤖 🏷TODO/_ADD_MARKDOWN_LINK_ to workflow) 
+(Compare diffs via git or ROBOT 🏷TODO/_ADD_MARKDOWN_LINK_ to workflow) 
 
 6. 📙 or 📝 **Check for `term tracker item`** <br>
 There shall be an annotation
@@ -131,7 +131,7 @@ On larger pull-requests a table might come in handy for providing feedback: <br>
 | ---------------------- |:--------------------------:|:-------------:|:------------:|:-----------:| ------------------------------ |
 | add `axiom` to `class` | ❗                          | ✔             | ✔            | ❌           | wrong use of `Object Property` |
 
-9. 🎉 **You finished the review, merge changes now** <br>
+9. **You finished the review, merge changes now** <br>
 Congratulations the review is finished, proceed with the merging-workflow now. 🏷TODO/_ADD_MARKDOWN_LINK_ to workflow
 
 
