@@ -36,8 +36,8 @@ In the middle of the process an additional commit has to be done in order to add
     
 2. 🐙 Provide a **meaningful title** (short and imperative)
   
-3. 🐙 **Summarize changes shortly** <br>
-   A summary of the discussions and conclusions from associated issues, makes reviewing easier.
+3. 🐙 **Summarize changes in a self explanatory way** <br>
+   A summary of the discussions and conclusions from associated issues, makes reviewing easier. Ideally, the description provides all necessary information, so that reviewers do not need to read the hole discussion(s) of the associated issue(s).
 
 4. 🐙 **Reference related issues** <br>
    Use `closes #IssueNumber` in the title or description to link and **automatically close related issues on merging**. This keeps the issue-section tidy. <br>
