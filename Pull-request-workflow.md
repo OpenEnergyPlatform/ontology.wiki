@@ -43,24 +43,19 @@ In the middle of the process an additional commit has to be done in order to add
    Use `closes #IssueNumber` in the title or description to link and **automatically close related issues on merging**. This keeps the issue-section tidy. <br>
   **Quick-Tip:** You might also use other [special keywords](https://help.github.com/en/github/managing-your-work-on-github/closing-issues-using-keywords) which suit your style of writing.
 
-5. 🐙 Add appropriate labels (See [wiki](https://github.com/OpenEnergyPlatform/ontology/wiki/Usage-of-github-labels) for more information.) <br>
-   🏷TODO/_ADD_CONTENT_ : Which labels are added automatically? <br>
-🏷TODO/_ADD_CONTENT_ : Save as a draft <br>
-🏷TODO/_ADD_CONTENT_ : You obtained your pr number, add term-tracker
-  
-6. 📝 **Update** `CHANGELOG.md` <br>
+5. 📝 **Update** `CHANGELOG.md` <br>
    Make sure to always reference your PR-number and pay attention to the conventions describe in the `CHANGELOG.md`.
 
-7. 📙 **Include `term-tracker items`** <br>
+6. 📙 **Include `term-tracker items`** <br>
     For details concerning the term-tracker, see [term tracker items](https://github.com/OpenEnergyPlatform/ontology/wiki/term-tracker-item)
 
     - for new classes: add the `term tracker item`
     
     - for updated classes: append your new information as described in [term tracker items](https://github.com/OpenEnergyPlatform/ontology/wiki/term-tracker-item)
 
-8. 🔶 **Stage, commit and push the new changes** originating from including the `term tracker` information.
+7. 🔶 **Stage, commit and push the new changes** originating from including the `term tracker` information.
 
-9. 🐙 **[Ask](https://help.github.com/en/github/managing-your-work-on-github/assigning-issues-and-pull-requests-to-other-github-users) for review** of your PR <br>
+8. 🐙 **[Ask](https://help.github.com/en/github/managing-your-work-on-github/assigning-issues-and-pull-requests-to-other-github-users) for review** of your PR <br>
 Reviews ensure that implementations reflect the aspects agreed on during discusssion. <br>
 Depending of the kind of change different reviewers have to be adressed.
 
