@@ -10,6 +10,7 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 1. Create two pull requests:
     * from **release** branch to **dev** branch
     * from **release** branch to **master** branch
+1. Merge both pull requests at _the same time_.
 1. Draft a new release: https://github.com/OpenEnergyPlatform/ontology/releases/new
 1. Inform @mglauer before actually pressing the release button.
 1. Close the release milestone.
