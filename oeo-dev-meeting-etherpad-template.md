@@ -34,8 +34,5 @@
     * Find Axioms
     * ...
 
-* Collection of tasks:
+**Collection of Tasks:**
     * Add something @A
-
-
-
