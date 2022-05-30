@@ -17,6 +17,7 @@ An important role plays the BFO upper ontology that structures all our classes i
 - **enArgus Ontology:** This ontology defines terms about the energy domain in German language. It can be used as a knowledge source as it is close to our domain, but not imported because it is protected and in German.
 - **Ontology for Dataset Quality Information (daQ):** This ontology describes quality criteria for datasets. The issue ([#16](https://github.com/OpenEnergyPlatform/ontology/issues/16)) got closed until someone has a relevant use case where this ontology would be of help.
 - **Phenotype And Trait Ontology (PATO):** An ontology of phenotypic qualities (properties, attributes or characteristics)
+- **Smart Applications REFerence ontology [(SAREF)](https://saref.etsi.org/core/):** 
 
 ## other ontologies
 - **Urban energy ontology**: [SEMANCO Energy Model](http://semanco-project.eu/ontology.htm) comprising concepts captured from diverse sources  including standards, use cases and activity descriptions and data sources related to the domains of urban planning and energy management. In particular it contains  the terms and attributes that describe regions, cities, neighbourhoods and buildings; energy consumption and CO2 emission indicators, as well as climate and socio-  economic factors that influence energy consumption. The ontology enables semantic tools to access the data stemming from different domains and applications. [discontinued]
