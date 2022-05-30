@@ -19,6 +19,7 @@ An important role plays the BFO upper ontology that structures all our classes i
 - **Phenotype And Trait Ontology (PATO):** An ontology of phenotypic qualities (properties, attributes or characteristics)
 - **Smart Applications REFerence ontology [(SAREF)](https://saref.etsi.org/core/):** 
 - **Ontology for Energy Management Applications (OEMA):** 
+- **[EnergyCIM}(https://github.com/smart-data-models/dataModel.EnergyCIM/):**
 
 ## other ontologies
 - **Urban energy ontology**: [SEMANCO Energy Model](http://semanco-project.eu/ontology.htm) comprising concepts captured from diverse sources  including standards, use cases and activity descriptions and data sources related to the domains of urban planning and energy management. In particular it contains  the terms and attributes that describe regions, cities, neighbourhoods and buildings; energy consumption and CO2 emission indicators, as well as climate and socio-  economic factors that influence energy consumption. The ontology enables semantic tools to access the data stemming from different domains and applications. [discontinued]
