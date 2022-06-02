@@ -6,11 +6,9 @@ Save the respective file there, link it in the list below and commit.
 
 # 2022
 * 2022-05-19 OEO-DEV_37
-    * [2022-05-19_OEO-dev-37](oeo-dev-docs/2022-05-19_OEO-dev-37.pdf) 
+    * [Protocol OEO-DEV_37](oeo-dev-docs/2022-05-19_OEO-dev-37.pdf) 
 * 2022-05-05 OEO-DEV_36
-    * [2022-05-05_OEO-dev-36](oeo-dev-docs/2022-05-05_OEO-dev-36.pdf) 
-* 2022-03-24 OEO-DEV_35
-    * [Protocol OEO-DEV_35](oeo-dev-docs/2022-03-24_OEO-dev-35.pdf) 
+    * [Protocol OEO-DEV_36](oeo-dev-docs/2022-05-05_OEO-dev-36.pdf) 
 * 2022-03-24 OEO-DEV_35
     * [Protocol OEO-DEV_35](oeo-dev-docs/2022-03-24_OEO-dev-35.pdf) 
 * 2022-03-10 OEO-DEV_34
