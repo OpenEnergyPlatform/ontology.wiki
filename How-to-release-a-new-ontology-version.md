@@ -1,6 +1,19 @@
+
 We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching-model/).
 
+# Prior to the release  
+
+
+* About two weeks before release day, review open issues in the corresponding [release milestone](https://github.com/OpenEnergyPlatform/ontology/milestones) and check their status, if necessary, by commenting on the issue. From experience, this notice length is reasonable to check on the issue status, allow for implementation, or assess whether to postpone the issue to the next release milestone (the latter should be avoided if possible).
+
+* About a week before release day, start a new [discussion](https://github.com/orgs/OpenEnergyPlatform/teams/oeo-release-team) to ensure three members from the oeo-release-team have the capacity to complete the release on release day. This includes two team members performing the release and _reviewing the merge from release branch to dev branch_ and another member _reviewing the merge from release branch to master branch._
+
+* About 2-3 days before release day, repeat the issue review to avoid unresolved issues on release day and reconcile in oeo-release-team [discussion](https://github.com/orgs/OpenEnergyPlatform/teams/oeo-release-team) if the release should proceed as planned or postponed.
+
+* On release day, start the release early to ensure sufficient time for reviews and follow the checklist for a 'Normal (scheduled) release' below.
+
 # Normal (scheduled) release
+
 
 1. Make sure that all issues and pull requests that should go into the issue are closed and merged. These issues are usually collected in a [release milestone](https://github.com/OpenEnergyPlatform/ontology/milestones). Also have a look at [stale and merged branches](https://github.com/OpenEnergyPlatform/ontology/branches/stale), to ensure a tidy repository. (Note that we want to keep the two specific branches feature/geo and feature/sector-and-sector-concepts because they contain conceptual work we don't want to lose. [Reasoning](https://raw.githubusercontent.com/wiki/OpenEnergyPlatform/ontology/oeo-dev-docs/2021-03-10_OEO-dev-15.pdf))
 1. Make sure that all automated tests are successful
@@ -10,6 +23,9 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 1. Create two pull requests:
     * from **release** branch to **dev** branch
     * from **release** branch to **master** branch
+1. As part of the review process:
+	* check changelog
+	* reason the ontology in Protégé
 1. Merge both pull requests at _the same time_.
 1. Draft a new release: https://github.com/OpenEnergyPlatform/ontology/releases/new
 1. Inform @mglauer before actually pressing the release button.
