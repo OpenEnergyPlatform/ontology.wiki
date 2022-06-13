@@ -40,6 +40,7 @@ This sections will contain the full workflow in the future
     * [use term tracker items](/OpenEnergyPlatform/ontology/wiki/term-tracker-item)
     * [use the GitHub labels](/OpenEnergyPlatform/ontology/wiki/Usage-of-github-labels)
     * [set up OwlViz for visualisation](/OpenEnergyPlatform/ontology/wiki/OWLViz)
+    * [Manually-merging-terms-from-other-ontologies 🤖](https://github.com/OpenEnergyPlatform/ontology/wiki/Manually-merging-terms-from-other-ontologies)
     * [release a new ontology version](/OpenEnergyPlatform/ontology/wiki/How-to-release-a-new-ontology-version)
       * [translate into turtle RDF](/OpenEnergyPlatform/ontology/wiki/Problems-and-Questions-while-translating-into-turtle-RDF)
   * **Tools and Utilities**
