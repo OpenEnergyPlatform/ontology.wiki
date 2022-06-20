@@ -1,4 +1,4 @@
-Development and especially documentation sometimes require to do reoccuring, tedious tasks. <br>Automation can easen the process by inserting text snippets triggered by keywords.
+Development and especially documentation sometimes require to do recurring, tedious tasks. <br>Automation can easen the process by inserting text snippets triggered by keywords.
 
 ## Example
 
