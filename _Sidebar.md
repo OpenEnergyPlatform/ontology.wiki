@@ -1,4 +1,4 @@
-* [Home](/ontology/wiki)
+* [Home](/OpenEnergyPlatform/ontology/wiki/)
   * [Welcome!](/OpenEnergyPlatform/ontology/wiki/Welcome!-How-to-participate)
   * [Use Cases](/OpenEnergyPlatform/ontology/wiki/use-cases)
     * [Explore definitions](/OpenEnergyPlatform/ontology/wiki/explore-definitions)
