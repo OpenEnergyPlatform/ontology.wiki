@@ -9,7 +9,7 @@ The keyword is `;oeo-tt` in this example.
 
 ## Description
 
-This functionality is based on a so-called **text expander**. There are existing plenty software solutions. <br>
+This functionality is based on a so-called **text expander**. There are plenty software solutions existent. <br>
 A open-source, plattform-independent program is [**Espanso**](https://espanso.org/) by Frederico Terzi which is very easy to configure.
 
 It can either be installed on the system or be run as a portable programm, see https://espanso.org/install/.
@@ -26,7 +26,7 @@ It is recommenable to prefix every keyword with a certain character, so that uni
 
 ### Snippet: `term tracker item`
 
-This snippets save copy-pasting / writing the GitHub-URLs.<br>
+This snippets saves you copy-pasting / writing the GitHub-URLs.<br>
 In the short form you can enter the purpose of your change, the related issue and pr.
 
 ```
