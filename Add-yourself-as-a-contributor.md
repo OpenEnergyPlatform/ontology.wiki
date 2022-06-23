@@ -35,7 +35,9 @@ This page describes ...
      - the **commandline** via `git checkout -b feature-YourIssueNumber-add-new-contributor` <br> **Quick-Tip 🔎:** The naming is consitent with our Git-convention 🏷TODO/ADD_LINK
 
 
-6. 📙 or 📝 **Add yourself as a contributor in the ontology** <br> Create a `dc:contributor`-annotation in the `oeo.omn`-file according to the following pattern: <br> `0000 FirstName LastName (@GitHub-username)` (`0000` is to be replaced by your new user-id!)
+6. 📙 or 📝 **Add yourself as a contributor in the ontology**
+     - Create a `dc:contributor`-annotation in the `oeo.omn`-file according to the following pattern: <br> `0000 FirstName LastName (@GitHub-username)` (`0000` is to be replaced by your new user-id!)
+     - Add yourself in CITATION.cff
 
 7. 🔶 **Stage, commit and push the new changes** (you don't need to add a term-tracker this time) <br> Use either ...
      -  **GitHub-Desktop** <br> or 
