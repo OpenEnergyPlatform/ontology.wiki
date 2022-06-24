@@ -86,7 +86,9 @@ In the following you'll need the PR-number which is shown next to your PR's titl
 
 **Start condition:** All changes originating from documentation are pushed to 🐙
 
-1. 🐙 Make sure that **all CI-unit-tests passed** <br> The CI-tests ensure that there are no fundamental errors within the changes.<br>In case they fail and the error message is cryptic, don't hesitate to ask for help!
+1. 🐙 Make sure that **all CI-unit-tests passed** <br> The CI-tests ensure that there are no fundamental errors within the changes.<br>In case they fail and the error message is cryptic, don't hesitate to ask for help! <br><br>
+⚠: Only proceed, if the CI-test have been successful and there are no inconsistencies! <br> In case of inconsistencies, try to find the core problem e.g. ****via Protégé's "Explain"-functionality****. (Otherwise, you might do some things twice)<br>**Make sure that a potential fix, neither is hiding symptoms only nor is breaking the functionality which shall be implemented.** <br>
+New features sometimes trigger unrelated, hidden bugs which have been sleeping in the code-base for a long time!
 
 2. 🐙 **[Ask](https://help.github.com/en/github/managing-your-work-on-github/assigning-issues-and-pull-requests-to-other-github-users) for review** of your PR by assigning reviewers<br>
 Assign **1-2 participants of the issue-discussion** as reviewers.<br><br>
@@ -101,10 +103,6 @@ This will publish your PR 🎉<br>Make sure to read the rest of this workflow.<b
 For quick reference, see [condensed checklist 🏷TODO/_ADD_LINK_]()
 
 1. 🐙 **Check that all CI-tests passed** <br>
-⚠: Only proceed, if the CI-test have been successful and there are no inconsistencies! <br> In case of inconsistencies, try to find the core problem e.g. ****via Protégé's "Explain"-functionality****. (Otherwise, you might do some things twice)
-<br><br>
-**Make sure that a potential fix, neither is hiding symptoms only nor is breaking the functionality which shall be implemented.** <br>
-New features sometimes trigger unrelated, hidden bugs which have been sleeping in the code-base for a long time!
 
 2. 📙 or 📝 **Verify the correctness of content** <br> 
 Check for right classification and axioms (**including spelling and grammar in definitions!**) <br> Pay special attention to the key questions:
