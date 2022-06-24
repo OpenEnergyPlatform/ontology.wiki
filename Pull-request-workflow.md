@@ -11,64 +11,90 @@ This page describes ...
 | ... predecessor of       |  **merging-workflow** 🏷TODO/_ADD_LINK_   |
 
 
+
+## Important Remarks
+
+⚠: In case you're not familiar with the pull request (PR) functionality on GitHub, read through the general [PR-Guide](https://help.github.com/en/articles/creating-a-pull-request). It's also a perfect refresher for your existing knowledge.
+
+**The OEO-PR-workflow differs from the standard PR-workflow you might know from other projects!**
+
+Be aware that these are the general rules, but exception might apply. 
+In doubt, ask for help from the @oeo-release-team what to do. They're most familar with the process.
+
 ## Workflow
 
 ### Roles
+
 A pull request requires action from multiple people:
-* Developer: One person implementing changes from an issue
-* Reviewer: One or more persons reviewing the changes
+
+- Developer: One person implementing changes from an issue
+- Reviewer: One or more persons reviewing the changes
 
 ### Developer-Guide: Create a pull request for your changes
 
 For quick reference, see [condensed checklist](https://github.com/OpenEnergyPlatform/ontology/wiki/Supplementary-Checklists/#pr-from-developer-perspective)
 
-⚠: In case you're not familiar with the pull request (PR) functionality on GitHub, read through the [PR-Guide](https://help.github.com/en/articles/creating-a-pull-request) <br>
-It's also a perfect refresher for your existing knowledge ;) 
+#### Create draft pull-request
 
-**The OEO-PR-workflow differs from the standard PR-workflow you might know from other projects!** <br>
-In the middle of the process an additional commit has to be done in order to add the `term-tracker`. <br>
+**Start condition:** You've completed your content edits of the ontology.
 
-1. 🐙 Create a **draft pull request**
+1. 🐙 **Push your local git-branch** to the OEO-repository.
   
-    - select **your branch** as `compare`
-    
-    - select `dev` as `base`
-    
-2. 🐙 Provide a **meaningful title** (short and imperative)
+2. 🐙 Create a **draft pull request**
   
-3. 🐙 **Summarize changes in a self explanatory way** <br>
-   A summary of the discussions and conclusions from associated issues, makes reviewing easier. Ideally, the description provides all necessary information, so that reviewers do not need to read the hole discussion(s) of the associated issue(s).
-
-4. 🐙 **Reference related issues** <br>
-   Use `closes #IssueNumber` in the title or description to link and **automatically close related issues on merging**. This keeps the issue-section tidy. <br>
+  - select **your branch** as `compare`
+    
+  - select `dev` as `base`
+    
+3. 🐙 Fill **pull-request template**
+  
+  - **Provide a meaningful title** (short and imperative)
+    
+  - **Summarize changes in a self explanatory way**  
+    A summary of the discussions and conclusions from associated issues, makes reviewing easier. Ideally, the description provides all necessary information, so that reviewers do not need to read the hole discussion(s) of the associated issue(s).
+    
+4. 🐙 **Reference related issues**  
+  Use `closes #IssueNumber` in the title or description to link and **automatically close related issues on merging**. This keeps the issue-section tidy.  
   **Quick-Tip:** You might also use other [special keywords](https://help.github.com/en/github/managing-your-work-on-github/closing-issues-using-keywords) which suit your style of writing.
+  
+5. 🐙 **Assign yourself** as assignee for the PR
+  
 
-5. 📝 **Update** `CHANGELOG.md` <br>
-   Make sure to always reference your PR-number and pay attention to the conventions describe in the `CHANGELOG.md`.
+#### Document your content changes
 
-6. 📙 **Include `term-tracker items`** <br>
+**Start condition:** You've created a draft pull request, so that you can obtain a PR-number.
+
+In the following you'll need the PR-number which is shown next to your PR's title:
+
+![image](https://user-images.githubusercontent.com/101630316/175609066-4a5cdbea-9fe4-472e-89ab-eec07ef19040.png)
+
+1. 📝 **Update** `CHANGELOG.md` <br>
+   Make sure to always reference your **PR-number** and pay attention to the conventions describe in the `CHANGELOG.md`.
+
+2. 📙 **Include `term-tracker items` in ontology** <br>
     For details concerning the term-tracker, see [term tracker items](https://github.com/OpenEnergyPlatform/ontology/wiki/term-tracker-item)
 
-    - for new classes: add the `term tracker item`
+    - **for new classes**: add the `term tracker item`-annotation to class definition
     
-    - for updated classes: append your new information as described in [term tracker items](https://github.com/OpenEnergyPlatform/ontology/wiki/term-tracker-item)
+    - **for updated classes**: append your new information as described in [term tracker items](https://github.com/OpenEnergyPlatform/ontology/wiki/term-tracker-item)
 
-7. 🔶 **Stage, commit and push the new changes** originating from including the `term tracker` information.
+    - **for individual axioms**: Normally attaching annotation directly to axioms is possible, BUT there's a bug currently.<br>Please update the `term tracker item` to the class definition in the mean time. 
 
-8. 🐙 **[Ask](https://help.github.com/en/github/managing-your-work-on-github/assigning-issues-and-pull-requests-to-other-github-users) for review** of your PR <br>
+3. 🔶 **Stage, commit and push the new changes** originating from including the `term tracker` information.
+
+#### Publish your PR
+
+**Start condition:** All changes originating from documentation are pushed to 🐙
+
+1. 🐙 Make sure that **all CI-unit-tests passed** <br> The CI-tests ensure that there are no fundamental errors within the changes.<br>In case they fail and the error message is cryptic, don't hesitate to ask for help!
+
+2. 🐙 **[Ask](https://help.github.com/en/github/managing-your-work-on-github/assigning-issues-and-pull-requests-to-other-github-users) for review** of your PR by assigning reviewers<br>
+Assign **1-2 participants of the issue-discussion** as reviewers.<br><br>
 Reviews ensure that implementations reflect the aspects agreed on during discusssion. <br>
-Depending of the kind of change different reviewers have to be adressed.
+If the review requires **special expertise, contact a dedicated team-members**.<br>See the [team-tag section in `README.md`](https://github.com/OpenEnergyPlatform/ontology/blob/dev/README.md#teams) which contains more information about the expertise of different team members.
 
-| For changes in ...                                                    | ... there shall be a review by ...               |
-| --------------------------------------------------------------------- | ------------------------------------------------ |
-| ontology **content** <br>( `[A__]` / `[__C]`)                         | a **domain expert**                              |
-| ontology **structure**<br/>(`[_B_]` )                                 | an **ontology expert**                           |
-| both, ontology **content** and **structure** <br/>(`[AB_]` / `[_BC]`) | **both, a domain expert and an ontology expert** |
-
-For **contacting a dedicated team-members**, see the [team-tag section in `README.md`](https://github.com/OpenEnergyPlatform/ontology/blob/dev/README.md#teams) which contains more information about the expertise of different team members.
-
-10. 🐙 **Press "Ready for review"-button** <br>
-Once the you are happy with all your changes in your branch, press the "Ready for review" button and assign one or more reviewers.
+3. 🐙 **Press "Ready for review"-button** <br>
+This will publish your PR 🎉<br>Make sure to read the rest of this workflow.<br>**After the review you take responsability for merging your proposed changes.**
 
 ### Reviewer-Guide: Check changes introduced by a pull-request
 
