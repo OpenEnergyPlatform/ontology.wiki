@@ -30,7 +30,7 @@ A pull request requires action from multiple people:
 - Developer: One person implementing changes from an issue
 - Reviewer: One or more persons reviewing the changes
 
-### Developer-Guide: Create a pull request for your changes
+### Developer-Guide pt. I: Create a pull request for your changes
 
 For quick reference, see [condensed checklist](https://github.com/OpenEnergyPlatform/ontology/wiki/Supplementary-Checklists/#pr-from-developer-perspective)
 
@@ -87,8 +87,7 @@ In the following you'll need the PR-number which is shown next to your PR's titl
 **Start condition:** All changes originating from documentation are pushed to 🐙
 
 1. 🐙 Make sure that **all CI-unit-tests passed** <br> The CI-tests ensure that there are no fundamental errors within the changes.<br>In case they fail and the error message is cryptic, don't hesitate to ask for help! <br><br>
-⚠: Only proceed, if the CI-test have been successful and there are no inconsistencies! <br> In case of inconsistencies, try to find the core problem e.g. ****via Protégé's "Explain"-functionality****. (Otherwise, you might do some things twice)<br>**Make sure that a potential fix, neither is hiding symptoms only nor is breaking the functionality which shall be implemented.** <br>
-New features sometimes trigger unrelated, hidden bugs which have been sleeping in the code-base for a long time!
+⚠: Only proceed, if the CI-test have been successful and there are no inconsistencies! <br> In case of inconsistencies, try to find the core problem e.g. ****via Protégé's "Explain"-functionality****. <br>**Make sure that a potential fix, neither is hiding symptoms only nor is breaking the functionality which shall be implemented.**<br>New features sometimes trigger unrelated, hidden bugs which have been sleeping in the code-base for a long time!
 
 2. 🐙 **[Ask](https://help.github.com/en/github/managing-your-work-on-github/assigning-issues-and-pull-requests-to-other-github-users) for review** of your PR by assigning reviewers<br>
 Assign **1-2 participants of the issue-discussion** as reviewers.<br><br>
@@ -102,56 +101,67 @@ This will publish your PR 🎉<br>Make sure to read the rest of this workflow.<b
 
 For quick reference, see [condensed checklist 🏷TODO/_ADD_LINK_]()
 
-1. 🐙 **Check that all CI-tests passed** <br>
+The OEO-development spans multiple areas of expertise (domain knowledge, git functionalities, ontology specifications, etc.).
 
-2. 📙 or 📝 **Verify the correctness of content** <br> 
-Check for right classification and axioms (**including spelling and grammar in definitions!**) <br> Pay special attention to the key questions:
+**Not every reviewer can comment on every aspect of a PR, but every contribution to a review is welcome.** <br>
+So, don't be afraid to add a partial review mentioning that it only spans your field of expertise.
 
-| domain expert | ontology expert                                                                                                            |
-| ------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| 🏷TODO/_ADD_CONTENT_ 
-Sorted correctly concerning to BFO ❓           | Are class definitions also reflected in their axioms? <br> Do the implementations have hidden interactions in the ontology? |
+1. 📙 or 📝 **Review the content of changes**<br>
+Depending on the nature of changes, there are different things to consider.<br>
+Here are some questions to ask yourself when reviewing concerning ...<br>
+      - Are classes and axioms placed correctly in the hierarchy?
+      - Are spelling and grammar of definitions as well as axioms correct?
+      - Are class definitions also reflected in the class axioms?
+      - Are their hidden interactions in the ontology?
+      - Are classes sorted correctly according to the BFO?
+      - Are changes placed in the correct `oeo-module`?
+      - Are all steps of specific changes done?<br>(e.g. update of class definition when moving below another parent class<br>🢂 see [implementation specific checklists](https://github.com/OpenEnergyPlatform/ontology/wiki/supplementary-checklists#-for-changing-the-ontology) for guidance
+      - Are all changes intentional ones? (e.g.Sometimes Protégé rearranges things which goes wrong in rare cases)
+      - Are there only changes that were previously agreed on in the discussion?
 
+2. 📙 or 📝 **Check for `term tracker item`** <br>
+There shall be an annotation for each changed class in the class description<br>⚠: Make sure that the additions don't overwrite older information.
 
-3. 📙 or 📝 **Verify the complettness of content** <br>
-Make sure that nothing is missing (e.g. update of class definition when moving below another parent class). <br>
-There are [implementation specific checklists](https://github.com/OpenEnergyPlatform/ontology/wiki/supplementary-checklists#-for-changing-the-ontology) for guidance.
-
-4. 📙 or 📝 **Verify the localisation of changes** <br>
-Check that ...
-    - changes are placed in the right `oeo`-module
-    - 🚧 `import`-modules are not edited (⁉: This policy is currently not enforced, the process is WIP )
-
-5. _opt_ 🔶 or 🐙 or 🤖 **_Check rearrangements_** <br>
-Protégé sometimes rearranges things within a file. If that's the case check that nothing was lost unintentionally. <br>
-(Compare diffs via git or ROBOT 🏷TODO/_ADD_MARKDOWN_LINK_ to workflow) 
-
-6. 📙 or 📝 **Check for `term tracker item`** <br>
-There shall be an annotation
-    - for each changed class in the class description
-    - for each axiom at its definitions
-
-    ⚠: Make sure that the additions don't overwrite older information.
-
-7. 🐙 **Check `CHANGELOG.md`**<br>
+3. 🐙 **Check `CHANGELOG.md`**<br>
 Make sure that changes are noted down 
     - in the **right section** ("added"|"changed"|"deleted")
     - include the **PR-number** <br>
     **AND**
     - have an **spelling identical to their `rdfs:label`** in the ontology
 
-8. 🐙 **Approve, comment or request changes** <br>
+4. 🐙 **Approve, comment or request changes** <br>
 Depending on the previous steps provide your feedback, propose changes and work together with the pull-request author on fixing potential problems.
+
+    - Small typos might be corrected directly by the reviewer. 
+    - Directly annotating sections/lines keeps the discussion structured.
+    - **Fundamental problems shall not be discussed in the PR.**<br>If things have to be re-thought, push the discussion back to the related 🐙-issue
+
+Remember that every contribution requires effort, so show appreciation for the work done.
+
+### Developer-Guide pt. II: Merge your changes
+
+Remember that also review require effort, so show recognition for the review performed.
+
+1. 🐙 Merge pull request
+
+2. 🐙 Delete branch
+
+3. 🐙 Close issues that have not been part of automation (e.g. Meta-Issues)
+
 <br><br>
-On larger pull-requests a table might come in handy for providing feedback: <br>
+
+
+---
+
+TODO: Discuss which type of review-feedback shall be used mainly.
+![grafik](https://user-images.githubusercontent.com/101630316/176137692-067eeb7f-5504-4b1e-b51f-3a783ab55995.png)
+
+On larger pull-requests a table might come in handy for providing feedback, but using something like this is not mandatory: <br>
 (**Legend:** ✔=sucessfull/existent | ❓=status unclear | ❗=error | ❌=failure/non-existent)
 
 | planned implementation | implementation successful? | term-tracker? | spell-check? | change-log? | comment                        |
 | ---------------------- |:--------------------------:|:-------------:|:------------:|:-----------:| ------------------------------ |
 | add `axiom` to `class` | ❗                          | ✔             | ✔            | ❌           | wrong use of `Object Property` |
-
-9. **You finished the review, merge changes now** <br>
-Congratulations the review is finished, proceed with the merging-workflow now. 🏷TODO/_ADD_MARKDOWN_LINK_ to workflow
 
 
 ---
