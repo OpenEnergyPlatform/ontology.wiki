@@ -9,12 +9,12 @@
 
 **Participants:**
 
-* moderator: 
-* main reporter: 
-* next meeting organiser: 
-* developers with affiliation:
+* Moderator: 
+* Main reporter: 
+* Next meeting organiser: 
+* Developers with affiliation:
     * A (AFF)
-    * B (AFF)
+    * B (BFF)
 
 **Preparation:**
 * Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
@@ -23,16 +23,36 @@
 
 **Agenda:**
 
+_Announcement_
+
+* Events, conferences, next meeting
+
+
+_Organisational_
+
 * Template - Example Topic [Name]
     * https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
     * Note and comment
 
+_Release_
+
+* Release 1.M.P scheduled for 2022-MM-DD
+    * https://github.com/OpenEnergyPlatform/ontology/releases
+    * Release team
+    
+_OEO Clases_
+
 * Template - Ontology Workspace (use for joint development) [NAME]
-    * Issue-Link
+    * Add issue link
     * Collect related terms
-    * Create an aristotelian Definition
-    * Find Axioms
-    * ...
+    * Create an aristotelian definition
+    * Find axioms
+
+_OEKG_
+
+
+_Other Topics_
+
 
 **Collection of Tasks:**
 * Add something @A
