@@ -1,4 +1,5 @@
 **OEO Developer Meeting #XX**
+<br/><br/>
 
 **Pads:**
 * Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-AA
@@ -8,7 +9,6 @@
 **Date:**
 
 **Participants:**
-
 * Moderator: 
 * Main reporter: 
 * Next meeting organiser: 
@@ -19,7 +19,8 @@
 **Preparation:**
 * Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
 * Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
-* Load software (GitHub, git, Protégé)
+* Load software (GitHub, git, Protégé) 
+
 
 **Agenda:**
 
@@ -50,9 +51,8 @@ _OEO Clases_
 
 _OEKG_
 
-
 _Other Topics_
-
+<br/><br/>
 
 **Collection of Tasks:**
 * Add something @A
