@@ -22,6 +22,7 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
     * VERSION file (version number)
     * CITATION.cff (version number and release date)
 1. Change heading of the _unreleased_ section in `CHANGELOG.md` with version number and release date.
+    * If any of the _added_/_changed_/_removed_ sections is empty, remove that section.
 1. Create two pull requests:
     * from **release** branch to **dev** branch
     * from **release** branch to **master** branch
