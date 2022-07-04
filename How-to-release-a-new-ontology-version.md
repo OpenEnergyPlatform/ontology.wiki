@@ -30,12 +30,12 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
     * in protege check manually, if you notice any odd occurences in class tree or object properties (asserted and inferred)
 	* reason the ontology in Protégé
 1. Merge both pull requests at _the same time_.
+1. Close the release milestone.
 1. Draft a new release: https://github.com/OpenEnergyPlatform/ontology/releases/new <br>④ Summarize key changes <br>⑤ Link to heading of current release in `CHANGELOG.md` <br>
 ![grafik](https://user-images.githubusercontent.com/101630316/177121865-0dbba4da-29e3-45f8-94ee-350e7e360355.png)
 
 1. Inform @adelmemariani and @mglauer before actually pressing the release button that a new OEO version is released and that the OEO viewer need to be compiled
 1. Press the release button
-1. Close the release milestone.
 1. After the release, create new _unreleased section_ in the CHANGELOG.md.
 ```
 ## [1.X.X] - 20XX-XX-XX
