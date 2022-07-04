@@ -27,6 +27,7 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
     * from **release** branch to **master** branch
 1. As part of the review process:
 	* check changelog
+        * in protege check manually, if you notice any odd occurences in class tree or object properties (asserted and inferred)
 	* reason the ontology in Protégé
 1. Merge both pull requests at _the same time_.
 1. Draft a new release: https://github.com/OpenEnergyPlatform/ontology/releases/new
