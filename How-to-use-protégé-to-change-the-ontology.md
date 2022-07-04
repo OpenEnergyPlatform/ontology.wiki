@@ -70,3 +70,14 @@ Changing this from _active ontology_ to _subject defining ontology_ saves a lot 
 Another use case are term tracker items: After implementing a feature and opening a PR, you don't have to go through all the modules you worked on again to add term tracker items, but you can do everything from `oeo.omn`.
 
 **It is recommended to always using the option _Add fresh axioms to subject defining ontology_**, since it is what we want to do in the OEO for most cases. The only exception is annotating entities from the external modules (i.e, iao- , ro- and uo-module), where you don't want to change the external module itself, but this case is rather rare.
+
+## Tips for working with Protégé
+
+### Expand the whole treeview automatically
+
+- <kbd>ALT</kbd> + <kbd>CLICK</kbd> **(Windows)**
+- <kbd>OPTION</kbd> + <kbd>CLICK</kbd> **(Mac)**
+
+on top-level node [as described in 🔗](https://mailman.stanford.edu/pipermail/protege-user/2015-January/002002.html)
+
+![grafik](https://user-images.githubusercontent.com/101630316/177110388-5b9f6ba4-3cd3-4e1c-994c-6745ff3fc409.png)
