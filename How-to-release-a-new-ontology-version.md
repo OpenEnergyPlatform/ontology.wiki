@@ -37,7 +37,6 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 
 1. Press the release button
 1. After the release, create new _unreleased section_ in the CHANGELOG.md.
-1. Inform @adelmemariani and @mglauer that a new OEO version is released and that the OEO viewer needs to be compiled
 
 ```
 ## [1.X.X] - 20XX-XX-XX
@@ -47,6 +46,8 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 ### Removed
 
 ```
+
+1. Inform @adelmemariani and @mglauer that a new OEO version is released and that the OEO viewer needs to be compiled
 
 # Hotfix release
 
