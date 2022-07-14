@@ -6,7 +6,7 @@ Save the respective file there, link it in the list below and commit.
 
 # 2022
 * 2022-06-30 OEO-DEV_40
-    * [Protocol OEO-DEV 40](oeo-dev-docs/2022-06-30_What_is_sustainable.pdf)
+    * [Protocol OEO-DEV 40](oeo-dev-docs/2022-06-16-OEO-dev-40.pdf)
     * [Presentation: What is sustainable?](oeo-dev-docs/2022-06-30_What_is_sustainable.pdf)
 * 2022-06-16 OEO-DEV_39
     * [Protocol OEO-DEV 39](oeo-dev-docs/2022-06-16-OEO-dev-39.pdf)
