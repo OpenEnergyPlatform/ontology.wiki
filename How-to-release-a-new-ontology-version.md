@@ -47,7 +47,7 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 
 ```
 
-1. Inform @adelmemariani and @mglauer that a new OEO version is released and that the OEO viewer needs to be compiled
+13. Inform @adelmemariani and @mglauer that a new OEO version is released and that the OEO viewer needs to be compiled
 
 # Hotfix release
 
