@@ -5,13 +5,6 @@ This page describes ...
 - how to **create a PR** (developer-guide)
 - how to **review a PR** (reviewer-guide)
 
-| This workflow is ... |     |
-| -------------------- | --- |
-| ... successor of       |  **implementation-workflow**  🏷TODO/_ADD_LINK_ |
-| ... predecessor of       |  **merging-workflow** 🏷TODO/_ADD_LINK_   |
-
-
-
 ## Important Remarks
 
 ⚠: In case you're not familiar with the pull request (PR) functionality on GitHub, read through the general [PR-Guide](https://help.github.com/en/articles/creating-a-pull-request). It's also a perfect refresher for your existing knowledge.
@@ -136,7 +129,11 @@ Depending on the previous steps provide your feedback, propose changes and work 
     - Directly annotating sections/lines keeps the discussion structured.
     - **Fundamental problems shall not be discussed in the PR.**<br>If things have to be re-thought, push the discussion back to the related 🐙-issue
 
-Remember that every contribution requires effort, so show appreciation for the work done.
+You may use the commenting functionality:
+![grafik](https://user-images.githubusercontent.com/101630316/176137692-067eeb7f-5504-4b1e-b51f-3a783ab55995.png)
+
+
+**Remember that every contribution requires effort, so show appreciation for the work done.**
 
 ### Developer-Guide pt. II: Merge your changes
 
@@ -147,21 +144,6 @@ Remember that also review require effort, so show recognition for the review per
 2. 🐙 Delete branch
 
 3. 🐙 Close issues that have not been part of automation (e.g. Meta-Issues)
-
-<br><br>
-
-
----
-
-TODO: Discuss which type of review-feedback shall be used mainly.
-![grafik](https://user-images.githubusercontent.com/101630316/176137692-067eeb7f-5504-4b1e-b51f-3a783ab55995.png)
-
-On larger pull-requests a table might come in handy for providing feedback, but using something like this is not mandatory: <br>
-(**Legend:** ✔=sucessfull/existent | ❓=status unclear | ❗=error | ❌=failure/non-existent)
-
-| planned implementation | implementation successful? | term-tracker? | spell-check? | change-log? | comment                        |
-| ---------------------- |:--------------------------:|:-------------:|:------------:|:-----------:| ------------------------------ |
-| add `axiom` to `class` | ❗                          | ✔             | ✔            | ❌           | wrong use of `Object Property` |
 
 
 ---
