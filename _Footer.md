@@ -1,7 +1,5 @@
 **You already know what to do?** Perfect, make sure that you miss no step by using [**checklists**](https://github.com/OpenEnergyPlatform/ontology/wiki/supplementary-checklists)
 
-| Symbols used in the wiki                                                 | Types of ontology changes                                                                                                                   | Editor notes in the wiki                                                                                                                                                                                                                                                                                                    |
-| ------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 🐙➔ github<br/>🔶➔ git<br/>📙➔ protégé<br/>📝➔ text editor<br/>🤖➔ robot | `[A]`/`[A__]` = new term<br/>`[B]`/`[_B_]` = restructure<br/>`[C]`/`[__C]` = definition update<br/>(Combinations are possible e.g. `[_BC]`) | (Used for monitoring TODOs, can be ignored by the end-user.)<br/>🏷➔ TODO in wiki-content<br/>🚧➔ wiki-page undergoing changes currently |
+Symbols used in this wiki:
 
-⚠ This footer is WIP 🚧!
+🐙➔ github | 🔶➔ git | 📙➔ protégé | 📝➔ text editor | 🤖➔ robot 
