@@ -67,7 +67,8 @@ Tools to improve the discussion:
 * Sort and clean up the shared notes
 * Remove unnecessary personal information and comments
 * Export a PDF version of the Etherpad and rename file _YYYY-MM-DD_oeo-dev-[##].pdf_
-    * Copy the text to a new [yopad](https://yopad.eu/p/OEO-DEV), it is able to export as PDF
+    * Option 1: Export .html -> open with browser and "print PDF"
+    * Option 2: Copy the text to a new [yopad](https://yopad.eu/p/OEO-DEV), it is able to export as PDF
 * Add the [file to the wiki](https://stackoverflow.com/questions/10045517/embedding-images-inside-a-github-wiki-gollum-repository/12453272#12453272)
     * Clone the wiki `git clone https://github.com/OpenEnergyPlatform/ontology.wiki.git`
     * Add the PDF to the local folder of the OEO Wiki _oeo-dev-docs_
