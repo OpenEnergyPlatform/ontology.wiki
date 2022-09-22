@@ -5,6 +5,14 @@ Clone the OEO wiki. There is a folder called _oeo-dev-docs_.
 Save the respective file there, link it in the list below and commit.
 
 # 2022
+* 2022-09-22 OEO-DEV_44
+    * [Protocol OEO-DEV 44](oeo-dev-docs/2022-09-22_OEO-dev-44.pdf)
+* 2022-09-08 OEO-DEV_43
+    * [Protocol OEO-DEV 43](oeo-dev-docs/2022-09-08_OEO-dev-43.pdf)
+* 2022-08-25 OEO-DEV_42
+    * [Protocol OEO-DEV 42](oeo-dev-docs/2022-08-25_OEO-dev-42.pdf)
+* 2022-07-14 OEO-DEV_41
+    * [Protocol OEO-DEV 41](oeo-dev-docs/2022-07-14_OEO-dev-41.pdf)
 * 2022-06-30 OEO-DEV_40
     * [Protocol OEO-DEV 40](oeo-dev-docs/2022-06-30_OEO-dev-40.pdf)
     * [Presentation: What is sustainable?](oeo-dev-docs/2022-06-30_What_is_sustainable.pdf)
