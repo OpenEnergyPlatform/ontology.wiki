@@ -8,7 +8,7 @@ An important role plays the BFO upper ontology that structures all our classes i
 - **OBO Metadata Ontology (OMO):** An ontology that incorporates the metadata (e.g. annotation property types) that was previously included in the IAO. It gets imported directly and not through a module.
 
 ## ontologies used in parallel
-- **GAZ:** This ontology provides a lot of geographic locations like different states, federal states and regions. It is a large ontology and doesn't use BFO. Because of it's size we decided to not import this ontology, but use it as another namespace when using the OEO, if the classes of GAZ are needed.
+- **[GAZ](https://www.ebi.ac.uk/ols/ontologies/gaz):** This ontology provides a lot of geographic locations like different states, federal states and regions. It is a large ontology and doesn't use BFO. Because of it's size we decided to not import this ontology, but use it as another namespace when using the OEO, if the classes of GAZ are needed.
 
 ## ontologies in discussion 
 - **Financial Industry Business Ontology (FIBO):** This ontology provides an extensive amount of classes to describe economic terms. It does not use the BFO and has more terms than we need, so we are currently working on creating an excel sheet with the needed classes, definitions and potential OEO superclasses (see issue #476).
