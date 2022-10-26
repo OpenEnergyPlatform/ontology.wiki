@@ -42,7 +42,7 @@ This page describes ...
 
 6. 📙 or 📝 **Add yourself as a contributor in the ontology**
      - Create a `dc:contributor`-annotation in the `oeo.omn`-file according to the following pattern: <br> `0000 FirstName LastName (@GitHub-username)` (`0000` is to be replaced by your new user-id!)
-     - Add yourself in CITATION.cff
+     - Add yourself in CITATION.cff using a text editor.
 
 7. 🔶 **Stage, commit and push the new changes** (you don't need to add a term-tracker this time) <br> Use either ...
      -  **GitHub-Desktop** <br> or 
