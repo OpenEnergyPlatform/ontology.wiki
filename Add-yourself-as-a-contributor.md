@@ -5,7 +5,7 @@ This page describes ...
 - how get access rights to **the repository**
 - how add yourself as contributor to **the ontology** <br> This is necessary for the [numerical identifers](https://github.com/OpenEnergyPlatform/ontology/wiki/Numerical-Identifiers) used in the ontology.
 
-Please note: The following steps are designed not only to add yourself as a contributor but in same time represent your very first material contribution to the ontology itself. Going through the process and finishing it successfully ensures you, that you can contribute to the OpenEnergyOntology in a proper way.   
+Please note: The following steps are designed not only to add yourself as a contributor but in same time represent your very first material contribution to the ontology itself. Going through the process and finishing it successfully ensures you, that you can contribute to the OEO in a proper way.   
 
 | This workflow is ... |     |
 | -------------------- | --- |
