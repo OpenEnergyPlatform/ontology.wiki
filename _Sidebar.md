@@ -52,4 +52,3 @@ This sections will contain the full workflow in the future
     * [Developer meetings and notes](/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings)
     * [OEO Steering Committee](/OpenEnergyPlatform/ontology/wiki/OEO-Steering-Committee)
     * [Outreach](/OpenEnergyPlatform/ontology/wiki/Outreach)
-    * [Existing Terms and Definitions](/OpenEnergyPlatform/ontology/wiki/glossary)
