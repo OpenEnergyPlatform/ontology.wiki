@@ -35,9 +35,9 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 1. Close the release milestone.
 1. Draft a new release: https://github.com/OpenEnergyPlatform/ontology/releases/new <br>④ Summarize key changes <br>⑤ Link to heading of current release in `CHANGELOG.md` <br>
 ![grafik](https://user-images.githubusercontent.com/101630316/177121865-0dbba4da-29e3-45f8-94ee-350e7e360355.png)
-
-1. Press the release button
-1. After the release, create new _unreleased section_ in the CHANGELOG.md.
+1. Check the box `Set as the latest release`
+1. Press the green `Publish release` button (not: `Save draft`)
+1. After the release - on the `dev` branch -, create new _unreleased section_ in the CHANGELOG.md.
 
 ```
 ## [1.X.X] - 20XX-XX-XX
