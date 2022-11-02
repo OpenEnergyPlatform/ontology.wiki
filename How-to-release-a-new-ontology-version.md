@@ -52,6 +52,8 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 
 13. Inform @adelmemariani and @mglauer that a new OEO version is released and that the OEO viewer needs to be compiled
 
+_**End of release process**_
+
 # Hotfix release
 
 Same workflow as above, but branch from **master** branch instead of **dev** branch.
