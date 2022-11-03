@@ -18,6 +18,7 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 1. Make sure that all issues and pull requests that should go into the issue are closed and merged. These issues are usually collected in a [release milestone](https://github.com/OpenEnergyPlatform/ontology/milestones). Also have a look at [stale and merged branches](https://github.com/OpenEnergyPlatform/ontology/branches/stale), to ensure a tidy repository. (Note that we want to keep the two specific branches feature/geo and feature/sector-and-sector-concepts because they contain conceptual work we don't want to lose. [Reasoning](https://raw.githubusercontent.com/wiki/OpenEnergyPlatform/ontology/oeo-dev-docs/2021-03-10_OEO-dev-15.pdf))
 
 1. Create a **release** branch from **dev** branch: `git checkout -b releases-v1.2.3`
+    * run `git pull` on `dev` branch before branching off on your local computer, so that the latest changes are included in the release branch
 1. Update version information in
     * VERSION file (version number)
     * CITATION.cff (version number and release date)
