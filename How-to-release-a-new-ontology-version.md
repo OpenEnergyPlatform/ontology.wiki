@@ -20,7 +20,7 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 1. Create a **release** branch from **dev** branch
     * run `git pull` on **dev** branch before branching off on your local computer, so that the latest changes are included in the release branch
     * run `git checkout -b releases-v1.2.3` to create and switch to the release branch
-    * run `git push --set-upstream origin release-v0.11.7` to push branch to GitHub
+    * run `git push --set-upstream origin release-v1.2.3` to push branch to GitHub
 1. Update version information in
     * VERSION file (version number)
     * CITATION.cff (version number and release date)
