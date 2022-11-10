@@ -122,7 +122,11 @@ Make sure that changes are noted down
     **AND**
     - have an **spelling identical to their `rdfs:label`** in the ontology
 
-4. 🐙 **Approve, comment or request changes** <br>
+4. 📙 If there are changes **in more than one** of the oeo-modules (i.e. *.omn files), please check in Protégé for each module, if there are "runaway" classes. A "runaway" is a class that shows up in the module only with its identifier and looks like this:<br>
+![grafik](https://user-images.githubusercontent.com/36884905/200314656-52db7ce5-dcd4-46b6-904f-f8b85affb12f.png)<br>
+If so, ask the developer to move the affected class to the oeo-shared module. Please note, that moving one class can lead to new "runaway" classes, so sometimes a couple of classes need to be moved.
+
+5. 🐙 **Approve, comment or request changes** <br>
 Depending on the previous steps provide your feedback, propose changes and work together with the pull-request author on fixing potential problems.
 
     - Small typos might be corrected directly by the reviewer. 
