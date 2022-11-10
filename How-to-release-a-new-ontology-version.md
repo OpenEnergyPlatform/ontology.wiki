@@ -31,9 +31,10 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
     * from **release** branch to **master** branch
 1. Make sure that all automated tests are successful
 1. As part of the review process:
-	* check changelog
+    * check changelog
     * in protege check manually, if you notice any odd occurences in class tree or object properties (asserted and inferred)
-	* reason the ontology in Protégé
+    * reason the ontology in Protégé
+    * carefully check all oeo-modules check if there are "runaway" classes or object properties (see also step 4 of the [review workflow](https://github.com/OpenEnergyPlatform/ontology/wiki/Pull-request-workflow))
 1. Merge both pull requests at _the same time_.
 1. Close the release milestone.
 1. Draft a new release: https://github.com/OpenEnergyPlatform/ontology/releases/new <br>④ Summarize key changes <br>⑤ Link to heading of current release in `CHANGELOG.md` <br>
