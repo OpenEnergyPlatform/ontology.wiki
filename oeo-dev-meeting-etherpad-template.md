@@ -41,12 +41,12 @@ _Release_
     * https://github.com/OpenEnergyPlatform/ontology/releases
     * Release team
     
-_OEO Clases_
+_OEO Classes_
 
 * Template - Ontology Workspace (use for joint development) [NAME]
     * Add issue link
     * Collect related terms
-    * Create an aristotelian definition
+    * Create an Aristotelian definition
     * Find axioms
 
 _OEKG_
