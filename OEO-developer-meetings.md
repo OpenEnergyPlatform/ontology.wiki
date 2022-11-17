@@ -5,6 +5,8 @@ Clone the OEO wiki. There is a folder called _oeo-dev-docs_.
 Save the respective file there, link it in the list below and commit.
 
 # 2022
+* 2022-11-03 OEO-DEV_47
+    * [Protocol OEO-DEV 47](oeo-dev-docs/2022-11-03_OEO-dev-47.pdf)
 * 2022-10-06 OEO-DEV_46
     * [Protocol OEO-DEV 46](oeo-dev-docs/2022-10-21_OEO-dev-46.pdf)
     * [Presentation: Energy storage in the OEO](oeo-dev-docs/2022-10-21_Energy_storage_in_the_OEO.pdf)
