@@ -1,4 +1,4 @@
-# Planing an organising OEO-DEV-meetings
+# Planing and organising OEO-DEV-meetings
 
 ## Regular Meetings
 
