@@ -33,7 +33,7 @@ java -jar build/hermit.jar file://{REPLACE WITH THE FULL PATH TO YOUR DIRECTORY}
 3. Next we are going to test the ontology against the [OWL 2 profiles](https://www.w3.org/TR/owl2-profiles/). We are testing against Full and DL. The report `merged-validation.txt` will contain information on axioms that are incopatible with the given profile.
 
 ```bash
-java -jar build/robot.jar validate-profile --input build/oeo/{replace with version in VERSION}/oeo-full.owl --profile Full--output merged-validation.txt
+java -jar build/robot.jar validate-profile --input build/oeo/{replace with version in VERSION}/oeo-full.owl --profile Full --output merged-validation.txt
 ```
 4. If all the test before passed you can do more detailed evaluations. Namely test the competency questions. To do so you can also use HermiT. You can do this for each question using the command below. If you want to test them in batch you can follow the instructions of the next section.
 
