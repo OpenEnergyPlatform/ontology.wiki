@@ -48,7 +48,7 @@ Make sure first that you followed the setup steps in the last section and that t
 1. Once python is installed, install the requirements from `src/scripts/requirements.txt`
 
 ```bash
-pip install .r src/scripts/requirements.txt
+pip install -r src/scripts/requirements.txt
 ```
 
 2. Now you should be able to call pytest to check all the tests, run simply:
