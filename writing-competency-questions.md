@@ -1,6 +1,6 @@
 # Competency questions  
 
-<span style="color:orange">**THIS PAGE IS WORK IN PROGRESS**</span>
+**THIS PAGE IS WORK IN PROGRESS**
 
 The value of an ontology is carried by its axioms. They concretize its terms, definitions and relationships. So, in order to objectively assert the quality of an ontology, a systematic and objective assessment of the existence (completeness) and consistency (soundness) of these axioms is necessary. Competency Questions(CQ) offer a framework to define the requirements of an ontology **AND** the means of evaluating them against these requirements. Through this guide we will learn how to write a CQ that is useful for the quality assessment of the OEO.
 
