@@ -15,6 +15,8 @@ The first appearance of a competency question should be as a natural language qu
 
 ### 2. Identify existing ontology entities
 
+From now on your CQ implementation can go three ways. Either the terms are already completely in the ontology, they are not there or they are only partially defined. Depending on what is the case you will need to use place-holders to define your new terms before implementing them.
+
 ### 3a. Concretize the question in OWL
 
 ### 3b. Write the question in OWL with place holders
