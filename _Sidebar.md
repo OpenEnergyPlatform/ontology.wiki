@@ -35,6 +35,7 @@ This sections will contain the full workflow in the future
   * [Tutorials](/OpenEnergyPlatform/ontology/wiki/Tutorials): How to...
     * [use Protégé to change the ontology](/OpenEnergyPlatform/ontology/wiki/How-to-use-prot%C3%A9g%C3%A9-to-change-the-ontology)
     * [test the ontology](/OpenEnergyPlatform/ontology/wiki/ontology-test-guide)
+    * [write competency questions](/OpenEnergyPlatform/ontology/wiki/writing-competency-questions)
     * [choose a class type](/OpenEnergyPlatform/ontology/wiki/Class-types)
     * [deal with ambiguous terms](/OpenEnergyPlatform/ontology/wiki/Handling-ambiguous-terms)
     * [use term tracker items](/OpenEnergyPlatform/ontology/wiki/term-tracker-item)
