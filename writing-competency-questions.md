@@ -11,7 +11,7 @@ In our context we will separate the competency questions in two kinds: **Complet
 ## Steps to write a competency question
 
 ### 1. Natural language question
-The first appearance of a competency question should be as a natural language query and encompass the requirement of the ontology one wants to challenge. For example _"Is natural gas a renewable fuel?"_ should have an answer within the ontology as it queries an axiom likely to be part of its requirements. This initial question does not imply any kind of [ontological commitment](https://plato.stanford.edu/entries/ontological-commitment/) <sup>2</sup>. This means that if we ask _"Does a combined cycle gas turbine consume Hydrogen?"_ does not mean that the ontology needs to have the concept for `consumes` in the first place, there is probably a different property that has the same meaning, but this should not stop you from asking the question.
+The first appearance of a competency question should be as a natural language query and encompass the requirement of the ontology one wants to challenge. For example _"Is natural gas a renewable fuel?"_ should have an answer within the ontology as it queries an axiom likely to be part of its requirements. This initial question does not imply any kind of [ontological commitment](https://plato.stanford.edu/entries/ontological-commitment/) <sup>2</sup>. This means that if we ask _"Does a combined cycle gas turbine consume Hydrogen?"_ does not mean that the ontology needs to have the concept or property for `consume` in the first place, there is probably a different property that has the same meaning, but this should not stop you from asking the question.
 
 ### 2. Identify existing ontology entities
 
