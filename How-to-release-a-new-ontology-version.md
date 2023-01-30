@@ -58,6 +58,27 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 
 _**End of release process**_
 
+## Checklist template
+This is a checklist for the release that can be used e.g. in the thread of the release oeo-release-team.
+```
+1. [ ] All issues closed and all pull requests merged that are part of the release milestone.
+2. [ ] Branch `releases-v1.2.3` from `dev`.
+3. [ ] Update version information and release date in VERSION file and CITATION.cff.
+4. [ ] Change *unreleased* heading in CHANGELOG.md.
+5. [ ] Create two pull requests.
+6. [ ] Automated tests are successful.
+7. [ ] PR reviews.
+8. [ ] Merge both PRs.
+9. [ ] Close release milestone.
+10. [ ] Draft release.
+11. [ ] *Set as the latest release*.
+12. [ ] Press *Publish release* button.
+13. [ ] Create new *unreleased* section in CHANGELOG.md.
+14. [ ] Inform @adelmemariani and @mglauer.
+
+[Detailled release workflow](https://github.com/OpenEnergyPlatform/ontology/wiki/How-to-release-a-new-ontology-version)
+```
+
 # Hotfix release
 
 Same workflow as above, but branch from **master** branch instead of **dev** branch.
