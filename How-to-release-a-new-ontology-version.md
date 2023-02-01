@@ -27,8 +27,8 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 1. Change heading of the _unreleased_ section in `CHANGELOG.md` with version number and release date.
     * If any of the _added_/_changed_/_removed_ sections is empty, remove that section.
 1. Create two pull requests:
-    * from **release** branch to **dev** branch
-    * from **release** branch to **master** branch
+    * from **release** branch to **dev** branch, named: "Releases v1.2.3 to dev branch"
+    * from **release** branch to **master** branch, named: "Release v1.2.3 to master branch"
 1. Make sure that all automated tests are successful
 1. As part of the review process:
     * check changelog
