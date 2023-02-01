@@ -31,7 +31,7 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
     * from **release** branch to **master** branch, named: "Release v1.2.3 to master branch"
 1. Make sure that all automated tests are successful
 1. As part of the review process:
-    * check changelog
+    * check changelog, e.g. for typos, unnecessary spaces, if PR numbers are in order
     * in protege check manually, if you notice any odd occurences in class tree or object properties (asserted and inferred)
     * reason the ontology in Protégé
     * carefully check all oeo-modules check if there are "runaway" classes or object properties (see also step 4 of the [review workflow](https://github.com/OpenEnergyPlatform/ontology/wiki/Pull-request-workflow#reviewer-guide-check-changes-introduced-by-a-pull-request))
