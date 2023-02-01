@@ -66,7 +66,7 @@ Protegé allows you to choose between the following two options:
 
 This setting can be found under File->Preferences->General->Axioms
 
-Changing this from _active ontology_ to _subject defining ontology_ saves a lot of time. Choosing the option _Add fresh axioms to subject defining ontology_ you only habe to open `oeo.omn`, which imports all other modules, and it is possible to add all axioms there. Protegé then sorted them into the correct module automatically.
+Changing this from _active ontology_ to _subject defining ontology_ saves a lot of time. Choosing the option _Add fresh axioms to subject defining ontology_ you only have to open `oeo.omn`, which imports all other modules, and it is possible to add all axioms there. Protegé then sorted them into the correct module automatically.
 Another use case are term tracker items: After implementing a feature and opening a PR, you don't have to go through all the modules you worked on again to add term tracker items, but you can do everything from `oeo.omn`.
 
 **It is recommended to always using the option _Add fresh axioms to subject defining ontology_**, since it is what we want to do in the OEO for most cases. The only exception is annotating entities from the external modules (i.e, iao- , ro- and uo-module), where you don't want to change the external module itself, but this case is rather rare.
