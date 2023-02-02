@@ -3,7 +3,7 @@
 If you want to participate in the development process, but don't know how to start, this article is for you!
 
 ## Get to know our project
-First of all, you can download our ontology and click through it a bit (e.g. with [Protégé](https://github.com/OpenEnergyPlatform/ontology/wiki/How-to-use-prot%C3%A9g%C3%A9-to-change-the-ontology)) to get an overview of what it is about. 
+First of all, you can [download](https://openenergy-platform.org/ontology/oeo/) our ontology and click through it a bit (e.g. with [Protégé](https://github.com/OpenEnergyPlatform/ontology/wiki/How-to-use-prot%C3%A9g%C3%A9-to-change-the-ontology)) to get an overview of what it is about. 
 
 Our scientific paper with an introduction of the OEO _"Introducing the Open Energy Ontology: Enhancing Data Interpretation and Interfacing in Energy Systems Analysis"_ you can find [here](https://doi.org/10.1016/j.egyai.2021.100074).
 
@@ -27,7 +27,7 @@ For the general implementation workflow see our [CONTRIBUTING.md](https://github
   -  Arp, Smith and Spear (2015) Building Ontologies with Basic Formal Ontology 
   -  Keet (2018), Introduction to Ontology Engineering 
 - The classic Manchester [tutorial](http://owl.cs.manchester.ac.uk/publications/talks-and-tutorials/protg-owl-tutorial/
-) on OWL and Protege
+) on OWL and Protégé
 - BFO and ontologies [tutorial](https://www.youtube.com/watch?v=p0buEjR3t8A&list=PLyngZgIl3WTg5f36E7r3W5px_58OOWE5I) by Barry Smith
 - [Further tutorials](https://github.com/OpenEnergyPlatform/ontology/wiki/Tutorials) in this wiki
 - OEO [paper](https://doi.org/10.1016/j.egyai.2021.100074) "Introducing the Open Energy Ontology: Enhancing Data Interpretation and Interfacing in Energy Systems Analysis" 
