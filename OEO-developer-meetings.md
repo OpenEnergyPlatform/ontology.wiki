@@ -10,11 +10,11 @@ Save the respective file there, link it in the list below and commit.
 * 2023-01-26 OEO-DEV_52
     * [Protocol OEO-DEV 52](oeo-dev-docs/2023-01-26-OEO-dev-52.pdf)
 * 2022-01-12 OEO-DEV_51
-    * [Protocol OEO-DEV 51](oeo-dev-docs/2023-01-12-OEO-dev-51.pdf)
+    * [Protocol OEO-DEV 51](oeo-dev-docs/2023-01-12_OEO-dev-51.pdf)
 
 # 2022
 * 2022-12-15 OEO-DEV_50
-    * [Protocol OEO-DEV 50](oeo-dev-docs/2022-12-15-OEO-dev-50.pdf)
+    * [Protocol OEO-DEV 50](oeo-dev-docs/2022-12-15_OEO-dev-50.pdf)
 * 2022-12-01 OEO-DEV_49
     * [Protocol OEO-DEV 49](oeo-dev-docs/2022-12-01-OEO-dev-49.pdf)
 * 2022-11-17 OEO-DEV_48
