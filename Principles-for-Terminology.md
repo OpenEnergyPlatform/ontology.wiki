@@ -29,4 +29,4 @@ A more extensive explanation on mass nouns in the OEO can be found [here](https:
 General terms are universals and defined classes. Particulars, which are instances of universals, are to be avoided. 
 
 ### 9. Use British English.
-For terms that have different spellings in British and American English, such as "organisation" / "organization", use the British variant as the label and add the American variant as an `IAO: alternative term`. See also [this issue](https://github.com/OpenEnergyPlatform/ontology/issues/771).
+For terms that have different spellings in British and American English, such as "organisation" / "organization", use the British variant as the label and add the American variant as an `IAO: alternative label`. See also [this issue](https://github.com/OpenEnergyPlatform/ontology/issues/771).
