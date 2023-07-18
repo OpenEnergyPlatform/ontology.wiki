@@ -12,6 +12,8 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 
 * On release day, start the release early to ensure sufficient time for reviews and follow the checklist for a 'Normal (scheduled) release' below.
 
+* The scheduled releases are always in the first week of months March, May, July, October, December.
+
 # Normal (scheduled) release
 
 
