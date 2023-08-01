@@ -56,8 +56,23 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 ### Removed
 
 ```
+14. Add the build files to the release. Go to Actions and click on the OEO CI pipeline of this release tag (you need to wait for the pipelines to finish):
+![grafik](https://github.com/OpenEnergyPlatform/ontology/assets/86229326/1a70864b-6752-4741-b878-1cd764dec79d)
 
-13. Inform @adelmemariani and @mglauer that a new OEO version is released and that the OEO viewer needs to be compiled
+And download the "build files":
+
+![grafik](https://github.com/OpenEnergyPlatform/ontology/assets/86229326/e8e83e39-9038-4f7b-b014-6195743f19d6)
+
+Now go to the Actions but instead to the "Post Release Scipts" and download the file "existing-terms-and-definitions" :
+
+![grafik](https://github.com/OpenEnergyPlatform/ontology/assets/86229326/7f0fca12-b9b9-45cb-adb1-3eac6efdae50)
+
+Now edit the release you just made and attach both files "existing-terms-and-definitions.zip" and "build-files.zip" to the release artifacts
+
+![grafik](https://github.com/OpenEnergyPlatform/ontology/assets/86229326/b123d46a-1b0d-47a8-bb11-cbcf17a4ea02)
+
+
+15. Inform @adelmemariani and @mglauer that a new OEO version is released and that the OEO viewer needs to be compiled
 
 _**End of release process**_
 
@@ -77,7 +92,8 @@ This is a checklist for the release that can be used e.g. in the thread of the r
 11. [ ] *Set as the latest release*.
 12. [ ] Press *Publish release* button.
 13. [ ] Create new *unreleased* section in CHANGELOG.md.
-14. [ ] Inform @adelmemariani and @mglauer.
+14. [ ] Add build files to the release page.
+15. [ ] Inform @adelmemariani and @mglauer.
 
 [Detailled release workflow](https://github.com/OpenEnergyPlatform/ontology/wiki/How-to-release-a-new-ontology-version)
 ```
