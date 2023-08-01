@@ -6,7 +6,7 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 
 * About two weeks before release day, review open issues in the corresponding [release milestone](https://github.com/OpenEnergyPlatform/ontology/milestones) and check their status, if necessary, by commenting on the issue. From experience, this notice length is reasonable to check on the issue status, allow for implementation, or assess whether to postpone the issue to the next release milestone (the latter should be avoided if possible).
 
-* About a week before release day, start a new [discussion](https://github.com/orgs/OpenEnergyPlatform/teams/oeo-release-team) to ensure three members from the oeo-release-team have the capacity to complete the release on release day. This includes two team members performing the release and _reviewing the merge from release branch to dev branch_ and another member _reviewing the merge from release branch to master branch._
+* About a week before release day, start a new [discussion](https://github.com/OpenEnergyPlatform/ontology/discussions) to ensure three members from the oeo-release-team have the capacity to complete the release on release day. This includes two team members performing the release and _reviewing the merge from release branch to dev branch_ and another member _reviewing the merge from release branch to master branch._
 
 * About 2-3 days before release day, repeat the issue review to avoid unresolved issues on release day and reconcile in oeo-release-team [discussion](https://github.com/orgs/OpenEnergyPlatform/teams/oeo-release-team) if the release should proceed as planned or postponed.
 
