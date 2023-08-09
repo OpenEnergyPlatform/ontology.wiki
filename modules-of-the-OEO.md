@@ -21,7 +21,7 @@ The following modules can be found in `src\ontology\imports\`
 
 ⚠: Modules whichs name contains "extracted" are already based on the new structure, which supports autogeneration of these modules from their respective source ontology.
 
-* **iao-module.owl:** a subset of the information artifact ontology containing classes to describe information artifacts
+* **iao-extracted.owl:** a subset of the information artifact ontology containing classes to describe information artifacts
 * **ro-extracted.owl:** a subset of the relationship ontology containing relations relevant for the OEO
 * **uo-module.owl:** the unit ontology containing classes to describe units  
 
