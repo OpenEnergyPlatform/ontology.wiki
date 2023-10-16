@@ -37,6 +37,7 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
     * in protege check manually, if you notice any odd occurences in class tree or object properties (asserted and inferred)
     * reason the ontology in Protégé
     * carefully check all oeo-modules check if there are "runaway" classes or object properties (see also step 4 of the [review workflow](https://github.com/OpenEnergyPlatform/ontology/wiki/Pull-request-workflow#reviewer-guide-check-changes-introduced-by-a-pull-request))
+    * validate that all the new labels an definitions have their respective language labels. i.e. @en for english. Regular expressions can be used to find all cases where this should be checked. Example rdfs:label\s*"(.*)"
 1. Merge both pull requests at _the same time_.
 1. Close the release milestone.
 1. Open new release milestone. 
