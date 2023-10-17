@@ -9,6 +9,7 @@ The following modules can be found in `src\ontology\edits\`
 - **oeo-physical:** covers all those aspects of the world that are relevant for the energy systems domain, including physical entities such as generators, power lines, technologies, hardware, portions of matter; attributes of those, such as the energy they carry or release, whether they can be a pollutant, or their origins; representational transformations into maps and measures, such as coordinates, units, quantities; and the processes that modify the physical entities, such as energy production.
 - **oeo-social:** covers entities that relate to people and the social, organisational and economic environment in which energy is produced and consumed, including sector, organisation, and various roles.
 - **oeo-shared:** covers entities and relations needed in all of the modules above to prevent them getting implemented multiple times.
+- **oeo-shared-axioms:** contains only axioms across modules
 
 In addition to the newly developed modules, there is a dedicated module only for customizations of terms from existing ontologies:
 - **oeo-import-edits**: covers custom axioms and relations customizing any of the "imports"-modules
@@ -24,6 +25,9 @@ The following modules can be found in `src\ontology\imports\`
 * **iao-extracted.owl:** a subset of the information artifact ontology containing classes to describe information artifacts
 * **ro-extracted.owl:** a subset of the relationship ontology containing relations relevant for the OEO
 * **uo-module.owl:** the unit ontology containing classes to describe units  
+
+To understand how Edits and Imports modules are structured, there is a structure diagram:
+![275459325-1c6eb63d-287a-45b5-a107-839c8c09bfe0](https://github.com/OpenEnergyPlatform/ontology/assets/135724657/83372979-452a-4970-bd6b-c94ced869b2c)
 
 ### Architecture of "imports" generation and usage
 
