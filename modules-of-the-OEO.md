@@ -17,7 +17,7 @@ The following modules can be found in `src\ontology\edits\`
 - **oeo-shared-axioms:** contains only axioms across modules.
 - **oeo-sectors:** contains both sector classes and sector individuals.
 
-The modules oeo-shared-axioms and ooo-sectors were introduced with release 2.0.0.
+The modules oeo-shared-axioms and oeo-sectors were introduced with release 2.0.0.
 
 In addition to the newly developed modules, there is a dedicated module only for customizations of terms from existing ontologies:
 - **oeo-import-edits**: covers custom axioms and relations customizing any of the "imports"-modules
