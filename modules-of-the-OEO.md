@@ -1,4 +1,9 @@
-The main file oeo.omn of the OEO imports several modules. These imports are specified in the `catalog.xml`-files. Upon editing the module structure this file has to be edited, too. Imports are separated into "edits" and "imports":
+The main file oeo.omn of the OEO imports several modules. These imports are specified in the `catalog.xml`-files. Upon editing the module structure this file has to be edited, too. 
+
+There is a structure diagram, which depicts the import (represented by arrows) and file hierarchy from external imports (right hand side) to the full oeo.omn file (left hand side).
+![275459325-1c6eb63d-287a-45b5-a107-839c8c09bfe0](https://github.com/OpenEnergyPlatform/ontology/assets/135724657/83372979-452a-4970-bd6b-c94ced869b2c)
+
+Imports are separated into "edits" and "imports":
 
 ## Edits Modules
 These modules are the primary editable files in which the OEO is developed. They contain OEO-specific classes.
@@ -9,7 +14,10 @@ The following modules can be found in `src\ontology\edits\`
 - **oeo-physical:** covers all those aspects of the world that are relevant for the energy systems domain, including physical entities such as generators, power lines, technologies, hardware, portions of matter; attributes of those, such as the energy they carry or release, whether they can be a pollutant, or their origins; representational transformations into maps and measures, such as coordinates, units, quantities; and the processes that modify the physical entities, such as energy production.
 - **oeo-social:** covers entities that relate to people and the social, organisational and economic environment in which energy is produced and consumed, including sector, organisation, and various roles.
 - **oeo-shared:** covers entities and relations needed in all of the modules above to prevent them getting implemented multiple times.
-- **oeo-shared-axioms:** contains only axioms across modules
+- **oeo-shared-axioms:** contains only axioms across modules.
+- **oeo-sectors:** contains both sector classes and sector individuals.
+
+The modules oeo-shared-axioms and ooo-sectors were introduced with release 2.0.0.
 
 In addition to the newly developed modules, there is a dedicated module only for customizations of terms from existing ontologies:
 - **oeo-import-edits**: covers custom axioms and relations customizing any of the "imports"-modules
@@ -26,8 +34,6 @@ The following modules can be found in `src\ontology\imports\`
 * **ro-extracted.owl:** a subset of the relationship ontology containing relations relevant for the OEO
 * **uo-module.owl:** the unit ontology containing classes to describe units  
 
-To understand how Edits and Imports modules are structured, there is a structure diagram:
-![275459325-1c6eb63d-287a-45b5-a107-839c8c09bfe0](https://github.com/OpenEnergyPlatform/ontology/assets/135724657/83372979-452a-4970-bd6b-c94ced869b2c)
 
 ### Architecture of "imports" generation and usage
 
