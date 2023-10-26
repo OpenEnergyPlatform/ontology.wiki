@@ -30,7 +30,8 @@ The following modules can be found in `src\ontology\imports\`
 
 * **iao-extracted.owl:** a subset of the information artifact ontology containing classes to describe information artifacts
 * **ro-extracted.owl:** a subset of the relationship ontology containing relations relevant for the OEO
-* **uo-module.owl:** the unit ontology containing classes to describe units  
+* **uo-extracted.owl:** the unit ontology containing classes to describe units  
+* **omo-extracted.owl:** the open metadata ontology 
 
 
 ### Architecture of "imports" generation and usage
