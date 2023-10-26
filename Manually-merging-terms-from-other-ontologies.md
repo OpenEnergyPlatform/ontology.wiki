@@ -17,14 +17,14 @@ curl -L http://purl.obolibrary.org/obo/ro.owl > ro.owl
 2. Extract term via ROBOT without hierarchy (see ROBOT documentation for extraction including hierarchy): 
 
 ```
-robot merge --input ro.owl extract --method MIREOT --lower-term http://purl.obolibrary.org/obo/BFO_0000054 --upper-term owl:topObjectProperty --intermediates none --output ro-extract.owl
+robot merge --input ro.owl extract --method MIREOT --lower-term http://purl.obolibrary.org/obo/BFO_0000054 --upper-term owl:topObjectProperty --intermediates none --output ro-extract-manually.owl
 ```
 
 3. Merge the term into the required module: 
 
 ```
-robot merge --input ro-module.owl --input ro-extract.owl --output ro-module.owl
+robot merge --input ro-extracted.owl --input ro-extract-manually.owl --output ro-extracted.owl
 ```
 
-4. Delete `ro.owl` and `ro-extract.owl`
+4. Delete `ro.owl` and `ro-extract-manually.owl`
 
