@@ -50,7 +50,7 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 
 
 ```
-## [1.X.X] - 20XX-XX-XX
+## [2.X.X] - 20XX-XX-XX
 
 ### Added
 ### Changed
