@@ -1,26 +1,24 @@
-The main file oeo.omn of the OEO imports several modules. These imports are specified in the `catalog.xml`-files. Upon editing the module structure this file has to be edited, too. 
+The OEO is developed and maintained in a modular structure. The main file of the OEO, oeo.omn, imports the several module files. 
+These imports are specified in the `catalog.xml`-files. Upon editing the module structure this file has to be edited, too. 
 
-There is a structure diagram, which depicts the import (represented by arrows) and file hierarchy from external imports (right hand side) to the full oeo.omn file (left hand side).
+The structure diagram depicts the imports (represented by arrows) and file hierarchy: starting from external imports (right hand side) to the domain specific proper oeo modules (centre) to the creation of the complete oeo.omn and full oeo.omn file (left hand side).
 ![275459325-1c6eb63d-287a-45b5-a107-839c8c09bfe0](https://github.com/OpenEnergyPlatform/ontology/assets/135724657/83372979-452a-4970-bd6b-c94ced869b2c)
 
-Imports are separated into "edits" and "imports":
+## Proper OEO modules 
+These modules are the primary editable files in which the OEO is developed. The following modules can be found in `src\ontology\edits\`
 
-## Edits Modules
-These modules are the primary editable files in which the OEO is developed. They contain OEO-specific classes.
-
-The following modules can be found in `src\ontology\edits\`
-
+1. On the one hand, there are the content-related, i.e. domain specific, module files, which contain proper OEO classes.
 - **oeo-model:** covers entities for models, assumptions, parameters, data, software and all the processes that transform these, including model execution and data transformation.
 - **oeo-physical:** covers all those aspects of the world that are relevant for the energy systems domain, including physical entities such as generators, power lines, technologies, hardware, portions of matter; attributes of those, such as the energy they carry or release, whether they can be a pollutant, or their origins; representational transformations into maps and measures, such as coordinates, units, quantities; and the processes that modify the physical entities, such as energy production.
 - **oeo-social:** covers entities that relate to people and the social, organisational and economic environment in which energy is produced and consumed, including sector, organisation, and various roles.
-- **oeo-shared:** covers entities and relations needed in all of the modules above to prevent them getting implemented multiple times.
-- **oeo-shared-axioms:** contains only axioms across modules.
-- **oeo-sectors:** contains both sector classes and sector individuals.
+- **oeo-sectors:** contains both sector and sector division classes and individuals.
+- **oeo-shared:** covers entities and relations needed in all of the modules mentioned above, to prevent them getting implemented multiple times. It is impored by oeo-model, oeo-social, oeo-physical and oeo-sector.
+- **oeo-shared-axioms:** contains only axioms that are implemented across modules. It imports the above menttioned modules.
 
 The modules oeo-shared-axioms and oeo-sectors were introduced with release 2.0.0.
 
-In addition to the newly developed modules, there is a dedicated module only for customizations of terms from existing ontologies:
-- **oeo-import-edits**: covers custom axioms and relations customizing any of the "imports"-modules
+2. In addition to the newly developed modules, there is a dedicated module only for customizations of terms from existing ontologies:
+- **oeo-import-edits**: covers custom axioms and annotations customizing any of the "imports"-modules
 
 ## Imports Modules
 These modules are external ontologies or subsets of external ontologies imported in the OEO to improve compatibility with other ontologies and to not "re-invent the wheel". For more information concerning the details of each source ontology, see [this wiki article](use-of-external-ontologies).
