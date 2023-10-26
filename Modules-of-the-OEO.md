@@ -7,7 +7,7 @@ The structure diagram depicts the imports (represented by arrows) and file hiera
 ## Proper OEO modules 
 These modules are the primary editable files in which the OEO is developed. The following modules can be found in `src\ontology\edits\`
 
-1. On the one hand, there are the content-related, i.e. domain specific, module files, which contain proper OEO classes.
+On the one hand, there are the content-related, i.e. domain specific, module files, which contain proper OEO classes.
 - **oeo-model:** covers entities for models, assumptions, parameters, data, software and all the processes that transform these, including model execution and data transformation.
 - **oeo-physical:** covers all those aspects of the world that are relevant for the energy systems domain, including physical entities such as generators, power lines, technologies, hardware, portions of matter; attributes of those, such as the energy they carry or release, whether they can be a pollutant, or their origins; representational transformations into maps and measures, such as coordinates, units, quantities; and the processes that modify the physical entities, such as energy production.
 - **oeo-social:** covers entities that relate to people and the social, organisational and economic environment in which energy is produced and consumed, including sector, organisation, and various roles.
@@ -17,7 +17,7 @@ These modules are the primary editable files in which the OEO is developed. The 
 
 The modules oeo-shared-axioms and oeo-sectors were introduced with release 2.0.0.
 
-2. In addition to the newly developed modules, there is a dedicated module only for customizations of terms from existing ontologies:
+In addition to the newly developed modules, there is a dedicated module only for customizations of terms from existing ontologies:
 - **oeo-import-edits**: covers custom axioms and annotations customizing any of the "imports"-modules
 
 ## Imports Modules
