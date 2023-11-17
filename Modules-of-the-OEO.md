@@ -32,6 +32,7 @@ The following modules can be found in `src\ontology\imports\`
 * **ro-extracted.owl:** a subset of the relationship ontology containing relations relevant for the OEO
 * **uo-extracted.owl:** the unit ontology containing classes to describe units  
 * **omo-extracted.owl:** the open metadata ontology 
+    * related issues: https://github.com/OpenEnergyPlatform/ontology/issues/409
 
 
 ### Architecture of "imports" generation and usage
