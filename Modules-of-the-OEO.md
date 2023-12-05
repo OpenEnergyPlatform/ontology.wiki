@@ -31,8 +31,9 @@ The following modules can be found in `src\ontology\imports\`
 * **iao-extracted.owl:** a subset of the information artifact ontology containing classes to describe information artifacts
 * **ro-extracted.owl:** a subset of the relationship ontology containing relations relevant for the OEO
 * **uo-extracted.owl:** the unit ontology containing classes to describe units  
-* **omo-extracted.owl:** the open metadata ontology 
+* ~**omo-extracted.owl:** the open metadata ontology~ 
     * related issues: https://github.com/OpenEnergyPlatform/ontology/issues/409
+    * import was deleted with release 2.1.0 to avoid duplicate entities, since omo is imported into IAO
 
 
 ### Architecture of "imports" generation and usage
