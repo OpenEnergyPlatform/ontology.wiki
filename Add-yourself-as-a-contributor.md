@@ -12,7 +12,12 @@ Please note: The following steps are designed not only to add yourself as a cont
 | ... predecessor of       |  **[numerical-identifer set-up](https://github.com/OpenEnergyPlatform/ontology/wiki/Numerical-Identifiers)**   |
 
 
+***
+
+**Note: Before starting the workflow below, please take a close look at the [OEA ontology course](https://openenergyplatform.github.io/academy/courses/05_ontology/) and introduce yourself in an oeo-dev meeting.**
+
 ## Workflow
+
 
 1. 🐙 Become a member of the GitHub-Teams
 
