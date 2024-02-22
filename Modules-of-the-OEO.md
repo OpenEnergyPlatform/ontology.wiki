@@ -2,7 +2,7 @@ The OEO is developed and maintained in a modular structure. The main file of the
 These imports are specified in the `catalog.xml`-files. Upon editing the module structure this file has to be edited, too. 
 
 The structure diagram depicts the imports (represented by arrows) and file hierarchy: starting from external imports (right hand side) to the domain specific proper oeo modules (centre) to the creation of the complete oeo.omn and full oeo.omn file (left hand side).
-![275459325-1c6eb63d-287a-45b5-a107-839c8c09bfe0](https://github.com/OpenEnergyPlatform/ontology/assets/135724657/83372979-452a-4970-bd6b-c94ced869b2c)
+![grafik](https://github.com/OpenEnergyPlatform/ontology/assets/38690039/cba18a78-0e22-44d9-a44c-cdced4309093))
 
 ## Proper OEO modules 
 These modules are the primary editable files in which the OEO is developed. The following modules can be found in `src\ontology\edits\`
