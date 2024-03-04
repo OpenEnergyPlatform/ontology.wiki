@@ -45,7 +45,7 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 ![release_final](https://user-images.githubusercontent.com/54852694/199493951-82827c30-5efc-4687-900f-f9b20db0ec36.png)
 1. Check the box `Set as the latest release`
 1. Press the green `Publish release` button
-1. After the release - on the `dev` branch -, create new _unreleased section_ in the CHANGELOG.md.
+1. After the release - on the `dev` branch -, create new _unreleased section_ in the CHANGELOG.md. This should be done with first contextual PR on dev and not a designated PR to just add _unreleased section_.
 
 
 
