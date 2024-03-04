@@ -28,16 +28,16 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
     * CITATION.cff (version number and release date)
 1. Change heading of the _unreleased_ section in `CHANGELOG.md` with version number and release date.
     * If any of the _added_/_changed_/_removed_ sections is empty, remove that section.
-1. Create two pull requests:
-    * from **release** branch to **dev** branch, named: "Release v1.2.3 to dev branch"
-    * from **release** branch to **master** branch, named: "Release v1.2.3 to master branch"
-1. Make sure that all automated tests are successful
 1. As part of the review process:
     * check changelog, e.g. for typos, unnecessary spaces, if PR numbers are in order
     * in protege check manually, if you notice any odd occurences in class tree or object properties (asserted and inferred)
     * reason the ontology in Protégé
     * carefully check all oeo-modules check if there are "runaway" classes or object properties (see also step 4 of the [review workflow](https://github.com/OpenEnergyPlatform/ontology/wiki/Pull-request-workflow#reviewer-guide-check-changes-introduced-by-a-pull-request))
     * validate that all the new labels an definitions have their respective language labels. i.e. @en for english. Regular expressions can be used to find all cases where this should be checked. Example: replace `rdfs:label\s*"(.*)"` with `rdfs:label "($1)@en`.
+1. Create two pull requests:
+    * from **release** branch to **dev** branch, named: "Release v1.2.3 to dev branch"
+    * from **release** branch to **master** branch, named: "Release v1.2.3 to master branch"
+1. Make sure that all automated tests are successful
 1. Merge both pull requests at _the same time_.
 1. Close the release milestone.
 1. Open new release milestone. 
