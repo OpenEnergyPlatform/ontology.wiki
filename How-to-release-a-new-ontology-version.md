@@ -38,7 +38,7 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
     * from **release** branch to **dev** branch, named: "Release v1.2.3 to dev branch"
     * from **release** branch to **master** branch, named: "Release v1.2.3 to master branch"
 1. Make sure that all automated tests are successful
-1. Merge both pull requests at _the same time_.
+1. Merge both pull requests at _the same time_. Do not delete release branch for documentation purposes.
 1. Close the release milestone.
 1. Open new release milestone. 
 1. Draft a new release: https://github.com/OpenEnergyPlatform/ontology/releases/new <br>④ Summarize key changes <br>⑤ Link to heading of current release in `CHANGELOG.md` <br>
