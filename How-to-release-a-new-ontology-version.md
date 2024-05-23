@@ -73,7 +73,7 @@ Now edit the release you just made and attach both files "existing-terms-and-def
 ![grafik](https://github.com/OpenEnergyPlatform/ontology/assets/86229326/b123d46a-1b0d-47a8-bb11-cbcf17a4ea02)
 
 
-15. Inform @adelmemariani and @mglauer that a new OEO version is released and that the OEO viewer needs to be compiled
+15. Inform @adelmemariani and @jh-rli that a new OEO version is released and that the OEO viewer needs to be compiled
 
 _**End of release process**_
 
@@ -94,7 +94,7 @@ This is a checklist for the release that can be used e.g. in the thread of the r
 12. [ ] Press *Publish release* button.
 13. [ ] Create new *unreleased* section in CHANGELOG.md.
 14. [ ] Add build files to the release page.
-15. [ ] Inform @adelmemariani and @mglauer.
+15. [ ] Inform @adelmemariani and @jh-rli.
 
 [Detailled release workflow](https://github.com/OpenEnergyPlatform/ontology/wiki/How-to-release-a-new-ontology-version)
 ```
