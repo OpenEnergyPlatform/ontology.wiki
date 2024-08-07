@@ -5,6 +5,7 @@
 * Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-AA
 * Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-BB
 * Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-CC
+* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
 
 **Date:**
 
