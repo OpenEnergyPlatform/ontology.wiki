@@ -1,6 +1,6 @@
 Welcome to the ontology wiki!
 
-# [How to participate](/OpenEnergyPlatform/ontology/wiki/Welcome!-How-to-participate)
+# [Welcome! How to participate](/OpenEnergyPlatform/ontology/wiki/Welcome!-How-to-participate)
 
 # [Use Cases](Use-Cases)
 
@@ -13,20 +13,21 @@ Based on the book _Building Ontologies with Basic Formal Ontology_ by Robert Arp
 A description of the modules, classes and structures the OEO is built of.
 
 # [Tutorials](Tutorials)
-
 Tutorials on how to set up Protégé, test the ontology, use OwlViz and more.
+
+## [Setup your work environment and get involved](/OpenEnergyPlatform/ontology/wiki/Setup-your-work-environment-and-get-involved.md)
 
 ## [Handling Protégé](Protégé)
 [Protégé](https://en.wikipedia.org/wiki/Prot%C3%A9g%C3%A9_(software)) is a free, open source ontology editor and a knowledge management system. Protégé provides a graphic user interface to define ontologies.
 
-### [How to change settings to numerical identifiers](Numerical-Identifiers)
+## [How to change settings to numerical identifiers](Numerical-Identifiers)
 We just changed to numerical identifiers, please change your protégé settings accordingly.
 
-# [Workflow](Workflow)
+# [Get to know the workflow](/OpenEnergyPlatform/ontology/wiki/Workflow)
 
-The oeo workflow
+# [Tools and Utilities](/OpenEnergyPlatform/ontology/wiki/Tools-and-Utilities.md)
 
-# Community
+# [Community](/OpenEnergyPlatform/ontology/wiki/Community.md)
 
 ## [Documentation of OEO-dev-meetings](https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings)
 The documentation can be found here.
