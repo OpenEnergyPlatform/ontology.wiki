@@ -15,6 +15,6 @@
 ## [...translate into turtle RDF](/OpenEnergyPlatform/ontology/wiki/Problems-and-Questions-while-translating-into-turtle-RDF)
 
 ## [...setup your work environment and get involved](/OpenEnergyPlatform/ontology/wiki/Setup-your-work-environment-and-get-involved.md)
-### [...set up Protégé (External Link)](https://protege.stanford.edu/)
-### [...add yourself as a contributor](https://github.com/OpenEnergyPlatform/ontology/wiki/Add-yourself-as-a-contributor)
-### [...change settings to numeric identifiers](https://github.com/OpenEnergyPlatform/ontology/wiki/Numerical-Identifiers)
+* ### [...set up Protégé (External Link)](https://protege.stanford.edu/)
+* ### [...add yourself as a contributor](https://github.com/OpenEnergyPlatform/ontology/wiki/Add-yourself-as-a-contributor)
+* ### [...change settings to numeric identifiers](https://github.com/OpenEnergyPlatform/ontology/wiki/Numerical-Identifiers)
