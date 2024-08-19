@@ -35,7 +35,7 @@
     * [...manually merge terms from other ontologies 🤖](https://github.com/OpenEnergyPlatform/ontology/wiki/Manually-merging-terms-from-other-ontologies)
     * [...release a new ontology version](/OpenEnergyPlatform/ontology/wiki/How-to-release-a-new-ontology-version)
     * [...translate into turtle RDF](/OpenEnergyPlatform/ontology/wiki/Problems-and-Questions-while-translating-into-turtle-RDF)
-    * [Setup your work environment and get involved](/OpenEnergyPlatform/ontology/wiki/Setup-your-work-environment-and-get-involved.md)
+    * [Setup your work environment and get involved](/OpenEnergyPlatform/ontology/wiki/Setup-your-work-environment-and-get-involved)
       * [Install Protégé (external link)](https://protege.stanford.edu/)
       * [Add yourself as a contributor](https://github.com/OpenEnergyPlatform/ontology/wiki/Add-yourself-as-a-contributor)
       * [change settings to numeric identifiers](/OpenEnergyPlatform/ontology/wiki/Numerical-Identifiers)
