@@ -3,6 +3,8 @@
 * https://github.com/protegeproject/owlviz
 * https://graphviz.gitlab.io/download/
 
+These websites will inform you on what OWLViz is used for and how to install it.
+
 ## Installation:
 * https://protegewiki.stanford.edu/wiki/OWLViz#Installation
 
