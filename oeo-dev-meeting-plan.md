@@ -56,10 +56,10 @@ Last specific github issues can be discussed.
 Issues discussed here should have had an unsuccessful compromise meeting before.
 All sides that took part in the compromise meeting can now present their solutions again.
 Tools to improve the discussion:
-- whiteboard apps (e.g. [Miro](https://miro.com))
-- break-out groups
-- define concepts first without labels (use X, Y... instead)
-- vote to reach a solution
+- Whiteboard apps (e.g. [Miro](https://miro.com))
+- Break-out groups
+- Define concepts first without labels (use X, Y... instead)
+- Vote to reach a solution
 
 
 ## Aftermath
