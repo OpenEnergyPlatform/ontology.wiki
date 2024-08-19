@@ -7,7 +7,7 @@ First of all, you can [download](https://openenergy-platform.org/ontology/oeo/) 
 
 Our scientific paper with an introduction of the OEO _"Introducing the Open Energy Ontology: Enhancing Data Interpretation and Interfacing in Energy Systems Analysis"_ you can find [here](https://doi.org/10.1016/j.egyai.2021.100074).
 
-Documents about the structure of our ontology, its modules, and the underlying bfo ontology can be found [here](https://github.com/OpenEnergyPlatform/ontology/wiki/Structure-of-the-OEO).
+Documents about the structure of our ontology, its modules, and the underlying BFO ontology can be found [here](https://github.com/OpenEnergyPlatform/ontology/wiki/Structure-of-the-OEO).
 
 ## Contribute as an ontology or domain expert
 We're always looking for people or project teams who want to get involved and extend the team!
@@ -30,7 +30,7 @@ For the general implementation workflow see our [CONTRIBUTING.md](https://github
 ) on OWL and Protégé
 - BFO and ontologies [tutorial](https://www.youtube.com/watch?v=p0buEjR3t8A&list=PLyngZgIl3WTg5f36E7r3W5px_58OOWE5I) by Barry Smith
 - [Further tutorials](https://github.com/OpenEnergyPlatform/ontology/wiki/Tutorials) in this wiki
-- OEO [paper](https://doi.org/10.1016/j.egyai.2021.100074) "Introducing the Open Energy Ontology: Enhancing Data Interpretation and Interfacing in Energy Systems Analysis" 
+- [OEO paper](https://doi.org/10.1016/j.egyai.2021.100074) "Introducing the Open Energy Ontology: Enhancing Data Interpretation and Interfacing in Energy Systems Analysis" 
 
 ## Prerequisits
 Become a member of the [Open Energy Family Organisation](https://github.com/orgs/OpenEnergyPlatform/people).
