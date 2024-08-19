@@ -27,6 +27,10 @@ A pull request requires action from multiple people:
 
 For quick reference, see [condensed checklist](https://github.com/OpenEnergyPlatform/ontology/wiki/Supplementary-Checklists/#pr-from-developer-perspective)
 
+#### On the naming of branches
+
+Please check  out [CONTRIBUTING.md](https://github.com/OpenEnergyPlatform/ontology/blob/dev/CONTRIBUTING.md#conventions-for-git-and-github) for naming conventions.
+
 #### Create draft pull-request
 
 **Start condition:** You've completed your content edits of the ontology.
@@ -62,7 +66,7 @@ In the following you'll need the PR-number which is shown next to your PR's titl
 ![image](https://user-images.githubusercontent.com/101630316/175609066-4a5cdbea-9fe4-472e-89ab-eec07ef19040.png)
 
 1. 📝 **Update** `CHANGELOG.md` <br>
-   Make sure to always reference your **PR-number** and pay attention to the conventions describe in the `CHANGELOG.md`.
+   Make sure to always reference your **PR-number** and pay attention to the conventions described in the `CHANGELOG.md`.
 
 2. 📙 **Include `term-tracker items` in ontology** <br>
     For details concerning the term-tracker, see [term tracker items](https://github.com/OpenEnergyPlatform/ontology/wiki/term-tracker-item)
@@ -88,7 +92,21 @@ Reviews ensure that implementations reflect the aspects agreed on during discuss
 If the review requires **special expertise, contact a dedicated team-members**.<br>See the [team-tag section in `README.md`](https://github.com/OpenEnergyPlatform/ontology/blob/dev/README.md#teams) which contains more information about the expertise of different team members.
 
 3. 🐙 **Press "Ready for review"-button** <br>
-This will publish your PR 🎉<br>Make sure to read the rest of this workflow.<br>**After the review you take responsability for merging your proposed changes.**
+This will publish your PR. 🎉
+
+4. **After the review you take responsability for merging your proposed changes. Read Developer-Guide pt. II for instructions**
+
+
+### Developer-Guide pt. II: Merge your changes
+
+Remember that also review require effort, so show recognition for the review performed.
+
+1. 🐙 Merge pull request
+
+2. 🐙 Delete branch
+
+3. 🐙 Close issues that have not been part of automation (e.g. Meta-Issues)
+
 
 ### Reviewer-Guide: Check changes introduced by a pull-request
 
@@ -138,17 +156,6 @@ You may use the commenting functionality:
 
 
 **Remember that every contribution requires effort, so show appreciation for the work done.**
-
-### Developer-Guide pt. II: Merge your changes
-
-Remember that also review require effort, so show recognition for the review performed.
-
-1. 🐙 Merge pull request
-
-2. 🐙 Delete branch
-
-3. 🐙 Close issues that have not been part of automation (e.g. Meta-Issues)
-
 
 ---
 
