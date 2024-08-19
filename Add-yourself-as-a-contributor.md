@@ -61,7 +61,7 @@ Please note: The following steps are designed not only to add yourself as a cont
 
 10. 🐙 **Delete branch**
 
-11.**You obtained your contributor-id, adjust the numerical identifiers now** <br> Follow the [next guide](https://github.com/OpenEnergyPlatform/ontology/wiki/Numerical-Identifiers) to adjust your Protege settings to numerical identifiers.
+11. **You obtained your contributor-id, adjust the numerical identifiers now** <br> Follow the [next guide](https://github.com/OpenEnergyPlatform/ontology/wiki/Numerical-Identifiers) to adjust your Protege settings to numerical identifiers.
 
 
 ---
