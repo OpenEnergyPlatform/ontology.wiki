@@ -5,6 +5,16 @@ Clone the OEO wiki. There is a folder called _oeo-dev-docs_.
 Save the respective file there, link it in the list below and commit.
 
 # 2024
+* 2024-09-05 OEO-DEV 86
+  * [Protocol OEO-DEV_86](oeo-dev-docs/2024-09-05_oeo-dev-86.pdf)
+* 2024-08-22 OEO-DEV 85
+  * [Protocol OEO-DEV_85](oeo-dev-docs/2024-08-22_oeo-dev-85.pdf)
+* 2024-08-08 OEO-DEV 84
+  * [Protocol OEO-DEV_84](oeo-dev-docs/2024-08-08_oeo-dev-84.pdf)
+* 2024-07-25 OEO-DEV 83
+  * [Protocol OEO-DEV_83](oeo-dev-docs/2024-07-25_oeo-dev-83.pdf)
+* 2024-06-27/28 OEO-DEV 82
+  * [Protocol OEO-DEV_82](oeo-dev-docs/2024-06-27/28_oeo-dev-82.pdf)
 * 2024-06-13 OEO-DEV 81
   * [Protocol OEO-DEV_81](oeo-dev-docs/2024-06-13_oeo-dev-81.pdf)
 * 2024-05-30 OEO-DEV 80
