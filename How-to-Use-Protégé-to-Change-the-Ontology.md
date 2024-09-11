@@ -44,9 +44,9 @@ Relations say sth about how the class is related to other classes. They are writ
 
 ### Add Annotation to a Class
 Annotations say something about the class itself. They contain additional information in natural language, like definitions and term trackers.
-1. open Entities tab
-2. select the class
-3. click the plus next to "Annotations" in the Annotations window 
+1. Open Entities tab
+2. Select the class
+3. Click the plus next to "Annotations" in the Annotations window 
 
 ![annotations window](https://user-images.githubusercontent.com/36884905/85980620-0f157280-b9e3-11ea-93e7-303deb4e7d7c.png)
 
