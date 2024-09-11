@@ -12,5 +12,5 @@ Occurents are entities that occur, happen, unfold or develop in time. E.g. the p
 
 Description of [subclasses](https://github.com/OpenEnergyPlatform/ontology/wiki/BFO:-Occurent).
 
-# Video introduction
+# Video Introduction
 Two part video introduction into the BFO on YouTube: [Part 1](https://www.youtube.com/watch?v=iTNQYyh88-Y) and [Part 2](https://www.youtube.com/watch?v=IMCBON2me3Y).
