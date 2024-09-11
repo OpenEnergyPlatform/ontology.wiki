@@ -23,7 +23,7 @@ They are structured in three parts:  OEO_[yyyy][xxxx]
 - [yyyy] identifies the user who added the classes. Each user gets a unique ID (list below). Entities with the ID 0000 were created before the change to alphanumeric identifiers was made. 
 - [xxxx] identifies the specific class added by the user. This enables every user to create 10000 entities before having to get a new ID. IDs are assigned chronologically to each entity, starting with 0000. 
 
-# How to change your settings
+# How to Change your Settings
 Every user has to set his protégé user settings according to the structure of the identifiers used in the OEO.  
 
 This is done by opening the "oeo.omn" file in Protégé and clicking on `File -> Preferences -> new entities`. 
