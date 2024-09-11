@@ -8,7 +8,7 @@ https://protege.stanford.edu/products.php#desktop-protege
 
 # Preferences
 
-## Change font size
+## Change Font Size
 
 [File] -> [Preferences...] -> [Renderer] -> [Font]
 
