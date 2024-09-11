@@ -14,7 +14,7 @@
 ## [...Release a New Ontology Version](https://github.com/OpenEnergyPlatform/ontology/wiki/How-to-release-a-new-ontology-version)
 ## [...Translate Into Turtle RDF](/OpenEnergyPlatform/ontology/wiki/Problems-and-Questions-while-translating-into-turtle-RDF)
 
-## [...Setup your Work Environment and Get Involved](/OpenEnergyPlatform/ontology/wiki/Setup-your-work-environment-and-get-involved.md)
+## [...Setup your Work Environment and Get Involved](/OpenEnergyPlatform/ontology/wiki/Setup-your-work-environment-and-get-involved)
 * ### [...Set up Protégé (External Link)](https://protege.stanford.edu/)
 * ### [...Add Yourself as a Contributor](https://github.com/OpenEnergyPlatform/ontology/wiki/Add-yourself-as-a-contributor)
 * ### [...Change Settings to Numeric Identifiers](https://github.com/OpenEnergyPlatform/ontology/wiki/Numerical-Identifiers)
