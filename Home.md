@@ -15,7 +15,7 @@ A description of the modules, classes and structures the OEO is built of.
 # [Tutorials](Tutorials)
 Tutorials on how to set up Protégé, test the ontology, use OwlViz and more.
 
-## [Setup your Work Environment and Get Involved](/OpenEnergyPlatform/ontology/wiki/Setup-your-work-environment-and-get-involved.md)
+## [Setup your Work Environment and Get Involved](/OpenEnergyPlatform/ontology/wiki/Setup-your-work-environment-and-get-involved)
 
 ## [Handling Protégé](Protégé)
 [Protégé](https://en.wikipedia.org/wiki/Prot%C3%A9g%C3%A9_(software)) is a free, open source ontology editor and a knowledge management system. Protégé provides a graphic user interface to define ontologies.
