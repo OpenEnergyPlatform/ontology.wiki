@@ -4,7 +4,7 @@ These imports are specified in the `catalog.xml`-files. Upon editing the module 
 The structure diagram depicts the imports (represented by arrows) and file hierarchy: starting from external imports (right hand side) to the domain specific proper oeo modules (centre) to the creation of the complete oeo.omn and full oeo.omn file (left hand side).
 ![grafik](https://github.com/OpenEnergyPlatform/ontology/assets/38690039/cba18a78-0e22-44d9-a44c-cdced4309093))
 
-## Proper OEO modules 
+## Proper OEO Modules 
 These modules are the primary editable files in which the OEO is developed. The following modules can be found in `src\ontology\edits\`
 
 On the one hand, there are the content-related, i.e. domain specific, module files, which contain proper OEO classes.
@@ -36,7 +36,7 @@ The following modules can be found in `src\ontology\imports\`
     * import was deleted with release 2.1.0 to avoid duplicate entities, since omo is imported into IAO
 
 
-### Architecture of "imports" generation and usage
+### Architecture of "Imports" Generation and Usage
 
 The key-element of the architecture is a _divide-and-conquer_-approach which separates the axioms related to customization from the source ontologies original content. This concept relies on the fact that only IRIs are referenced between the modules. This means that the labels, definitions, etc. within the module can change while the interconnecting axioms remain intact, even during regeneration e.g. when pulling a new version of the source ontology.
 
@@ -75,7 +75,7 @@ The ROBOT-script for generating the `-extracted.owl`-file can be found in `src\s
 
 All commands of the task can be run at once or either be run manually from the command-line.
 
-### Adding terms to "import"-module
+### Adding Terms to "Import"-Module
 
 In case a new term shall be added, do NOT copy the RDF manually into the module-file.
 Add the terms IRI simply either to …
@@ -84,7 +84,7 @@ Add the terms IRI simply either to …
 
 … and run the extraction-script.
 
-### Moving terms to the `oeo-import-edits.owl`
+### Moving Terms to the `oeo-import-edits.owl`
 
 Sometimes axioms or terms are placed wrongly due to user errors, as the read-only nature of the "import"-modules is not enforced, yet.<br>
 
