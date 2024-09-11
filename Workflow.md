@@ -1,8 +1,8 @@
-# [Github discussion workflow](Discussion-workflow)
+# [Github Discussion Workflow](Discussion-workflow)
 
-# [Meeting workflow](https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-plan)
+# [Meeting Workflow](https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-plan)
 
-# [Pull request workflow](https://github.com/OpenEnergyPlatform/ontology/wiki/pull-request-workflow)
+# [Pull Request Workflow](https://github.com/OpenEnergyPlatform/ontology/wiki/pull-request-workflow)
 
 # [Contributing](https://github.com/OpenEnergyPlatform/ontology/blob/dev/CONTRIBUTING.md) 
 Links to Contributing.md
