@@ -1,7 +1,7 @@
 
 We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching-model/).
 
-# Prior to the release  
+# Prior to the Release  
 
 
 * About two weeks before release day, review open issues in the corresponding [release milestone](https://github.com/OpenEnergyPlatform/ontology/milestones) and check their status, if necessary, by commenting on the issue. From experience, this notice length is reasonable to check on the issue status, allow for implementation, or assess whether to postpone the issue to the next release milestone (the latter should be avoided if possible).
@@ -14,7 +14,7 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 
 * The scheduled releases are always in the first week of months March, May, July, October, December.
 
-# Normal (scheduled) release
+# Normal (Scheduled) Release
 
 
 1. Make sure that all issues and pull requests that should go into the issue are closed and merged. These issues are usually collected in a [release milestone](https://github.com/OpenEnergyPlatform/ontology/milestones). Also have a look at [stale and merged branches](https://github.com/OpenEnergyPlatform/ontology/branches/stale), to ensure a tidy repository. (Note that we want to keep the two specific branches feature/geo and feature/sector-and-sector-concepts because they contain conceptual work we don't want to lose. [Reasoning](https://raw.githubusercontent.com/wiki/OpenEnergyPlatform/ontology/oeo-dev-docs/2021-03-10_OEO-dev-15.pdf))
@@ -77,7 +77,7 @@ Now edit the release you just made and attach both files "existing-terms-and-def
 
 _**End of release process**_
 
-## Checklist template
+## Checklist Template
 This is a checklist for the release that can be used e.g. in the thread of the release oeo-release-team.
 ```
 1. [ ] All issues closed and all pull requests merged that are part of the release milestone.
@@ -99,6 +99,6 @@ This is a checklist for the release that can be used e.g. in the thread of the r
 [Detailled release workflow](https://github.com/OpenEnergyPlatform/ontology/wiki/How-to-release-a-new-ontology-version)
 ```
 
-# Hotfix release
+# Hotfix Release
 
 Same workflow as above, but branch from **master** branch instead of **dev** branch.
