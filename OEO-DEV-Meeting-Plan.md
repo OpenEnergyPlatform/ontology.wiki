@@ -1,4 +1,4 @@
-# Planing and organising OEO-DEV-meetings
+# Planing and Organising OEO-DEV-Meetings
 
 ## Regular Meetings
 
@@ -14,7 +14,7 @@ Add the correct version number: _https://etherpad.wikimedia.org/p/oeo-dev-[#]_
 [oeo-dev-meeting-etherpad-template](oeo-dev-meeting-etherpad-template)
 
 
-## Additional Meeting: Create an appointment poll
+## Additional Meeting: Create an Appointment Poll
 
 1. Use the [_TU Dresden dudle_](https://dudle.inf.tu-dresden.de/)
 
@@ -31,13 +31,13 @@ Add the correct version number: _https://etherpad.wikimedia.org/p/oeo-dev-[#]_
 * Subject matter: [OEO-DEV] OEO Developer Meeting #[#]
 
 
-## During the dev meeting
+## During the Dev Meeting
 
 * Have fun and be productive
 * Include everyone and be respectful
 * The meeting should follow this structure:
 
-### 1. Assign jobs
+### 1. Assign Jobs
 * Moderator
 * Protocol 
   * make sure everything import is written down in the etherpad, upload protocol afterwards (see aftermath)
@@ -47,11 +47,11 @@ Add the correct version number: _https://etherpad.wikimedia.org/p/oeo-dev-[#]_
   * create an etherpad for the next dev meeting
   * select issues for the next dev meeting ([How can I identify good issues?](https://github.com/OpenEnergyPlatform/ontology/discussions/707))
 
-### 2. Discuss general issues
+### 2. Discuss General Issues
 Next all general issues should be discussed.
 This could be paper submissions, ontology usage, releases...
 
-### 3. Discuss github issues
+### 3. Discuss Github Issues
 Last specific github issues can be discussed.
 Issues discussed here should have had an unsuccessful compromise meeting before.
 All sides that took part in the compromise meeting can now present their solutions again.
