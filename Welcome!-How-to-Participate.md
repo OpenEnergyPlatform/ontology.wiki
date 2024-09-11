@@ -37,9 +37,9 @@ Become a member of the [Open Energy Family Organisation](https://github.com/orgs
 
 ## Finding Issues to Contribute
 If you want to participate, first find issues that you think you can help solving. Some ways to do that are:
-- simply scroll through the [Issues page](https://github.com/OpenEnergyPlatform/ontology/issues) and see if you find something that interests you
-- use our [Issues Project](https://github.com/OpenEnergyPlatform/ontology/projects/3) to find all our issues sorted into...
+- Simply scroll through the [Issues page](https://github.com/OpenEnergyPlatform/ontology/issues) and see if you find something that interests you
+- Use our [Issues Project](https://github.com/OpenEnergyPlatform/ontology/projects/3) to find all our issues sorted into...
    -  "To Do's": issues that were not discussed yet, or were only discussed a little
    - "In discussion": issues that are under discussion right now, for which solutions are being proposed and discussed, and help is always needed
-   - further categories for issues that are getting implemented, reviewed or are done
-- on the [Issues page](https://github.com/OpenEnergyPlatform/ontology/issues) you have a variety of options to filter the issues by the next milestone, most commented or least updated issues
+   - Further categories for issues that are getting implemented, reviewed or are done
+- On the [Issues page](https://github.com/OpenEnergyPlatform/ontology/issues) you have a variety of options to filter the issues by the next milestone, most commented or least updated issues
