@@ -1,6 +1,6 @@
 When an issue is discussed and a conclusion reached, it's time for the implementation. Follow the [CONTRIBUTING.md](https://github.com/OpenEnergyPlatform/ontology/blob/dev/CONTRIBUTING.md) to get git set up to implement the changes. This article expands on step 3, implementing the changes.
 
-## 1. Choose the right ontology module file
+## 1. Choose the Right Ontology Module File
 The OEO is structured in several modules with different scopes. If you just change existing classes, find out in which module they are created (please don't confuse with files were they were just imported) and change them there. In most cases please don't make the changes in the oeo.omn file. Most classes there were created in another module and just imported here. 
 
 If you add new classes add them in the file that's most appropriate for your topic:
@@ -15,34 +15,34 @@ Please don't hesitate to ask in your issue where to implement your changes.
 ![ontology modules](https://raw.githubusercontent.com/OpenEnergyPlatform/ontology/6d39716f2809d65a7fd5b3a1e75fbea4f76da5fe/figures/OEOModuleVis.svg)
 _Ontology structure at time of release 1.0.0_
 
-## 2. Open ontology files
+## 2. Open Ontology Files
 There are at least three ways to open your chosen file in protégé:
 - double click it in the file explorer of your system. If protégé doesn't open by default, right click on it and chose protégé under "open with"
 - open protégé. In the menu click file -> open
 - if you already have one module open you can quickly switch to another at the top of the program window
 ![module switch menu](https://user-images.githubusercontent.com/36884905/85980527-dfff0100-b9e2-11ea-8c8c-b6242e2b65f8.png)
 
-## 3. Implement your changes
+## 3. Implement your Changes
 This section lists common changes to make to the ontology:
 
-### Add classes
+### Add Classes
 Please make sure you set your protégé preferences to [numeric identifiers](https://github.com/OpenEnergyPlatform/ontology/wiki/Numerical-Identifiers)!
-1. open Entities tab
-2. select parent class
+1. Open Entities tab
+2. Select parent class
 3. Click the yellow icon on the left to add a new class as subclass 
 
 ![add subclass](https://user-images.githubusercontent.com/56925445/86027976-9d184a00-ba31-11ea-8a76-c9ec60d89233.png)
 
-### Add relation to a class
+### Add Relation to a Class
 Relations say sth about how the class is related to other classes. They are written in a formal language
-1. open Entities tab
-2. select the class
-3. click the plus next to "SubClass Of" (or the appropriate field) in the Description window 
+1. Open Entities tab
+2. Select the class
+3. Click the plus next to "SubClass Of" (or the appropriate field) in the Description window 
 
 ![description window](https://user-images.githubusercontent.com/36884905/85980682-26546000-b9e3-11ea-96a3-0200de9c028a.png)
 
 
-### Add annotation to a class
+### Add Annotation to a Class
 Annotations say something about the class itself. They contain additional information in natural language, like definitions and term trackers.
 1. open Entities tab
 2. select the class
@@ -59,7 +59,7 @@ issue: https://github.com/OpenEnergyPlatform/ontology/issues/123
 pull request: https://github.com/OpenEnergyPlatform/ontology/pull/456
 ```
 
-## Protégé settings for adding to imported ontologies
+## Protégé Settings for Adding to Imported Ontologies
 Protégé allows you to choose between the following two options:
 - Add fresh axioms to active ontology
 - Add fresh axioms to subject defining ontology
@@ -71,9 +71,9 @@ Another use case are term tracker items: After implementing a feature and openin
 
 **It is recommended to always using the option _Add fresh axioms to subject defining ontology_**, since it is what we want to do in the OEO for most cases. The only exception is annotating entities from the external modules (i.e, iao- , ro- and uo-module), where you don't want to change the external module itself, but this case is rather rare.
 
-## Tips for working with Protégé
+## Tips for Working with Protégé
 
-### Expand the whole treeview automatically
+### Expand the Whole Tree View Automatically
 
 - <kbd>ALT</kbd> + <kbd>CLICK</kbd> **(Windows)**
 - <kbd>OPTION</kbd> + <kbd>CLICK</kbd> **(Mac)**
