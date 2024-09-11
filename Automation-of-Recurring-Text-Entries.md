@@ -16,7 +16,7 @@ It can either be installed on the system or be run as a portable programm, see h
 
 The text snippets are triggered by matching keywords which are specified in a file called `base.yml`. <br>This file is located in the match-directory of the program's directory: `%YourInstallationDirectory%\Espanso\.espanso\match\base.yml`
 
-## Templates for this project
+## Templates for this Project
 
 For this project you can use the matches. Simply copy and paste these into your `match\base.yml`-file.
 
