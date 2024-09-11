@@ -1,4 +1,4 @@
-# **How to test for inconsistent ontologies and unsatisfiable classes**
+# **How to Test for Inconsistent Ontologies and Unsatisfiable Classes**
 
 ## Using Protégé
 
@@ -11,7 +11,7 @@
 Useful when fixing:
 - Synchronise reasoner with menu Reasoner-> Synchronise reasoner instead of stopping and starting again
 
-## Using the command line interface
+## Using the Command Line Interface
 
 0. If your folder structure does not contain a build folder make one.
 
@@ -41,7 +41,7 @@ java -jar build/robot.jar validate-profile --input build/oeo/{replace with versi
 java -jar build/hermit.jar --premise file://{REPLACE WITH THE FULL PATH TO YOUR DIRECTORY}/build/oeo/{replace with version in VERSION}/oeo-full.owl --conclusion=file:///{REPLACE WITH THE FULL PATH TO YOUR DIRECTORY}/tests/competency_questions/{replace with competency question omn file}
 ```
 
-## Testing competency questions in batches
+## Testing Competency Questions in Batches
 
 Make sure first that you followed the setup steps in the last section and that the built ontology is in the respective `build/oeo/{replace with version in VERSION}/` folder. To use the test infrastructure you will need python in your system, it is recommended that you create a virtual environment with conda, virtualvenv or similar tools. Any version after 3.7 should work properly, if not let us know. 
 
