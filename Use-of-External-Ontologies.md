@@ -7,10 +7,10 @@ An important role plays the BFO upper ontology that structures all our classes i
 - **Unit Ontology (UO):** This ontology describes units. It does not use the BFO so we decided to classify the unit class and it's subclasses as generically dependent continuants. It gets imported through the UO-module.
 - **OBO Metadata Ontology (OMO):** An ontology that incorporates the metadata (e.g. annotation property types) that was previously included in the IAO. It gets imported directly and not through a module.
 
-## ontologies used in parallel
+## Ontologies Used in Parallel
 - **[GAZ](https://www.ebi.ac.uk/ols/ontologies/gaz):** This ontology provides a lot of geographic locations like different states, federal states and regions. It is a large ontology and doesn't use BFO. Because of it's size we decided to not import this ontology, but use it as another namespace when using the OEO, if the classes of GAZ are needed.
 
-## ontologies in discussion 
+## Ontologies in Discussion 
 - **Financial Industry Business Ontology (FIBO):** This ontology provides an extensive amount of classes to describe economic terms. It does not use the BFO and has more terms than we need, so we are currently working on creating an excel sheet with the needed classes, definitions and potential OEO superclasses (see issue #476).
 - **[Environment Ontology (ENVO)](http://www.obofoundry.org/ontology/envo.html):** EnvO is a community ontology for the concise, controlled description of environments.
 - **Modern Science Ontology (ModSci):** This ontology describes the modern sciences and related terms. It does not implement BFO and is currently discussed ([#194](https://github.com/OpenEnergyPlatform/ontology/issues/194)).
@@ -21,7 +21,7 @@ An important role plays the BFO upper ontology that structures all our classes i
 - **Ontology for Energy Management Applications (OEMA):** 
 - **[EnergyCIM](https://github.com/smart-data-models/dataModel.EnergyCIM/):**
 
-## other ontologies
+## Other Ontologies
 - **Urban energy ontology**: [SEMANCO Energy Model (Link no longer available)](http://semanco-project.eu/ontology.htm) comprising concepts captured from diverse sources  including standards, use cases and activity descriptions and data sources related to the domains of urban planning and energy management. In particular it contains  the terms and attributes that describe regions, cities, neighbourhoods and buildings; energy consumption and CO2 emission indicators, as well as climate and socio-  economic factors that influence energy consumption. The ontology enables semantic tools to access the data stemming from different domains and applications. [discontinued]
 - **Renewable energy ontology**: In this paper, we argued that using ontologies may form a useful tool to find the best renewable energy provider. The contribution of this paper is to develop ontology concepts for measuring such "goodness". Common and frequent concepts from five popular and trusted online renewable energy providers were extracted, refined, and then checked against nine other online providers. [10.1109/IT-DREPS.2013.6588171](https://www.researchgate.net/publication/261170128_Renewable_energy_ontology) [discontinued]
 - **[Energy resource ontology](https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/)** Institute of Computer Engineering TU Wien
