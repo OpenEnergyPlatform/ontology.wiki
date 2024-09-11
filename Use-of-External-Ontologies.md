@@ -1,7 +1,7 @@
 The OEO re-uses other ontologies to support compatibility between different ontologies as well as to avoid "re-inventing the wheel". External ontologies can either be used in parallel to the OEO, get imported or be in the phase of discussion if and how we want to use them.
 An important role plays the BFO upper ontology that structures all our classes into a bigger world view. External ontologies that also use BFO can be imported as-is. All others have to be looked at to decide which superclasses of the BFO are the best fit for the classes that get imported.
 
-## imported ontologies
+## Imported Ontologies
 - **Information Artifact Ontology (IAO):** This ontology provides classes to describe information artefacts as well as useful annotation properties. It does not use BFO and got classified by us as generically dependent continuant classes. It gets imported through the IAO-module.
 - **Relationship Ontology (RO):** This ontology provides useful annotations. A subset of it got imported into the OEO though the RO-module.
 - **Unit Ontology (UO):** This ontology describes units. It does not use the BFO so we decided to classify the unit class and it's subclasses as generically dependent continuants. It gets imported through the UO-module.
