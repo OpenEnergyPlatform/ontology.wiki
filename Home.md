@@ -29,7 +29,7 @@ We just changed to numerical identifiers, please change your protégé settings 
 
 # [Community](/OpenEnergyPlatform/ontology/wiki/Community.md)
 
-## [Documentation of OEO-dev-meetings](https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings)
+## [Documentation of OEO-DEV-Meetings](https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings)
 The documentation can be found here.
 
 ## [OEO Steering Committee](https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-Steering-Committee)
