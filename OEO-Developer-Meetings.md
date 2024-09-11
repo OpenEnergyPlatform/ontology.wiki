@@ -1,6 +1,6 @@
 [Documentation and templates for developer meetings](oeo-dev-meeting-plan)
 
-# How to add files here:
+# How to Add Files Here:
 Clone the OEO wiki. There is a folder called _oeo-dev-docs_.
 Save the respective file there, link it in the list below and commit.
 
@@ -203,7 +203,7 @@ Save the respective file there, link it in the list below and commit.
    * [Presentation: Recent Work](https://github.com/OpenEnergyPlatform/ontology/files/5073723/20200813_recent.work.pdf)
    * [Presentation: Object Attribute](https://github.com/OpenEnergyPlatform/ontology/files/5073724/20200813_oeo_object_attribute.pdf)
    
-# Early OEO meetings
+# Early OEO Meetings
 Before OEO DEV meetings, there were other meetings with different names
 * 2020-02-26/27: Onto-Hack
   * [Protocol](oeo-dev-docs/2020_02_2627_Onto-Hack.pdf)
