@@ -1,7 +1,7 @@
-### 1. Provide all (nonroot) terms with definitions! 
+### 1. Provide all (Nonroot) Terms with Definitions! 
 Always provide all (nonroot) terms with definitions. 
 
-### 2. Use Aristotelian definitions. 
+### 2. Use Aristotelian Definitions. 
 An Aristotelian definition is built like that: 
 
 **'S' is a 'G' that 'Ds'**,
@@ -12,5 +12,5 @@ For example a definition for _wind turbine_ which may be an immediate child of _
 'A _wind energy converting unit_ (**'S'**) is a _power generating unit_ (**'G'**) that _uses wind energy_ (**'D'**).'
 
 
-### 3. Use simple terms.
+### 3. Use Simple Terms.
 Use simpler terms than the term you are defining. This improves the intelligibility of the definition. 
