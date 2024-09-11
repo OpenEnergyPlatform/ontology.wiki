@@ -23,7 +23,7 @@ A pull request requires action from multiple people:
 - Developer: One person implementing changes from an issue
 - Reviewer: One or more persons reviewing the changes
 
-### Developer-Guide pt. I: Create a pull request for your changes
+### Developer-Guide pt. I: Create a Pull Request for your Changes
 
 For quick reference, see [condensed checklist](https://github.com/OpenEnergyPlatform/ontology/wiki/Supplementary-Checklists/#pr-from-developer-perspective)
 
@@ -97,7 +97,7 @@ This will publish your PR. 🎉
 4. **After the review you take responsability for merging your proposed changes. Read Developer-Guide pt. II for instructions**
 
 
-### Developer-Guide pt. II: Merge your changes
+### Developer-Guide pt. II: Merge your Changes
 
 Remember that also review require effort, so show recognition for the review performed.
 
@@ -108,7 +108,7 @@ Remember that also review require effort, so show recognition for the review per
 3. 🐙 Close issues that have not been part of automation (e.g. Meta-Issues)
 
 
-### Reviewer-Guide: Check changes introduced by a pull-request
+### Reviewer-Guide: Check Changes Introduced by a Pull-Request
 
 For quick reference, see [condensed checklist 🏷TODO/_ADD_LINK_]()
 
