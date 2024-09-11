@@ -25,9 +25,9 @@ We just changed to numerical identifiers, please change your protégé settings 
 
 # [Get to Know the Workflow](/OpenEnergyPlatform/ontology/wiki/Workflow)
 
-# [Tools and Utilities](/OpenEnergyPlatform/ontology/wiki/Tools-and-Utilities.md)
+# [Tools and Utilities](/OpenEnergyPlatform/ontology/wiki/Tools-and-Utilities)
 
-# [Community](/OpenEnergyPlatform/ontology/wiki/Community.md)
+# [Community](/OpenEnergyPlatform/ontology/wiki/Community)
 
 ## [Documentation of OEO-DEV-Meetings](https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings)
 The documentation can be found here.
