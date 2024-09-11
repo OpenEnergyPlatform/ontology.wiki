@@ -16,5 +16,3 @@ R.C. Jackson, J.P. Balhoff, E. Douglass, N.L. Harris, C.J. Mungall, and J.A. Ove
 ## Usage Information
 
 Links to the different usage scenarios are linked here:
-
-- 
