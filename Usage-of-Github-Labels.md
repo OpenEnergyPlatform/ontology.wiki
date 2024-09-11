@@ -1,6 +1,6 @@
 The OEO uses different github labels to structure and annotate their issues.
 
-# When to add which label?
+# When to Add Which Label?
 If your issue is about the organisation of the project/ repository add label "organisation".
 If your issue is about the ontology itself add at least one of the following categories:
 - issue type: "[A] new term", "[B] restructure", "[C] definition update"
