@@ -1,4 +1,4 @@
-### Principle of single inheritance
+### Principle of Single Inheritance
 Strive to build the ontology monohierarchically, i.e. each term has at most one parent. 
 
 Bad example: 
@@ -18,5 +18,5 @@ Good example:
          biologicalMotherRole    adoptedMotherRole
 
 
-### Equivalent classes
+### Equivalent Classes
 More than one hierarchy can be implemented using equivalent classes. See [Explanation on mass nouns](/OpenEnergyPlatform/ontology/wiki/Explanation-on-mass-nouns) for an example.
