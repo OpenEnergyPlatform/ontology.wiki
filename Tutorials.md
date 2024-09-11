@@ -1,5 +1,5 @@
 # How to...
-## [...get Involved (First Steps)](Welcome!-How-to-participate)
+## [...Get Involved (First Steps)](Welcome!-How-to-participate)
 ## [...Contribute](https://github.com/OpenEnergyPlatform/ontology/blob/dev/CONTRIBUTING.md)
 ## [...Use Protégé to Change the Ontology](How-to-use-protégé-to-change-the-ontology)
 ## [...Test the Ontology](https://github.com/OpenEnergyPlatform/ontology/wiki/ontology-test-guide)
