@@ -6,7 +6,7 @@
 ## [...Write Competency Questions](/OpenEnergyPlatform/ontology/wiki/writing-competency-questions)
 ## [...Choose a Class Type](https://github.com/OpenEnergyPlatform/ontology/wiki/Class-types)
 ## [...Deal with Ambiguous Terms](Handling-ambiguous-terms)
-## [...Use Term Tracker Items](https://github.com/OpenEnergyPlatform/ontology/wiki/term-tracker-item)
+## [...Use Term Tracker Annotations](https://github.com/OpenEnergyPlatform/ontology/wiki/Term-Tracker-Annotation)
 ## [...Use the GitHub Labels](/OpenEnergyPlatform/ontology/wiki/Usage-of-github-labels)
 ## [...Set up OwlViz](https://github.com/OpenEnergyPlatform/ontology/wiki/OWLViz) 
 ## [...Use Automation of Recurring Text Entries](/OpenEnergyPlatform/ontology/wiki/Automation-of-recurring-text-entries)
