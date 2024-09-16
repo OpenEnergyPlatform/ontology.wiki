@@ -1,11 +1,11 @@
-The term tracker item is an annotation to link a class in the ontology to the corresponding issue and pull request.
+The term tracker annotation is an annotation to link a class in the ontology to the corresponding issue and pull request.
 
-![example image of a term tracker item](https://user-images.githubusercontent.com/56925445/78230560-c88ea580-74d1-11ea-921c-a9606c69563f.png)
+![example image of a term tracker annotation](https://github.com/user-attachments/assets/70b0a061-f852-4567-9e1f-146f6fc04ed4)
 
 To add the annotation in protege:
 1. Select the class in the class hierarchy window.
 2. Click the plus sign next to "Annotation" in the annotations window where definitions etc are added.
-3. Choose "term tracker item" in the list of annotations on the left side of the opened window (should be all the way down the list)
+3. Choose "term tracker annotation" in the list of annotations on the left side of the opened window (subclass of editors note)
 4. Write the annotation. It's structured like this:
 ```
      issue: https://github.com/OpenEnergyPlatform/ontology/issues/227  
