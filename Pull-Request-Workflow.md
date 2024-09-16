@@ -68,14 +68,14 @@ In the following you'll need the PR-number which is shown next to your PR's titl
 1. 📝 **Update** `CHANGELOG.md` <br>
    Make sure to always reference your **PR-number** and pay attention to the conventions described in the `CHANGELOG.md`.
 
-2. 📙 **Include `term-tracker items` in ontology** <br>
-    For details concerning the term-tracker, see [term tracker items](https://github.com/OpenEnergyPlatform/ontology/wiki/term-tracker-item)
+2. 📙 **Include `term-tracker annotation` in ontology** <br>
+    For details concerning the term-tracker, see [term tracker annotation](https://github.com/OpenEnergyPlatform/ontology/wiki/Term-Tracker-Annotation)
 
-    - **for new classes**: add the `term tracker item`-annotation to class definition
+    - **for new classes**: add the `term tracker annotation` to class definition
     
-    - **for updated classes**: append your new information as described in [term tracker items](https://github.com/OpenEnergyPlatform/ontology/wiki/term-tracker-item)
+    - **for updated classes**: append your new information as described in [term tracker annotation](https://github.com/OpenEnergyPlatform/ontology/wiki/Term-Tracker-Annotation)
 
-    - **for individual axioms**: Normally attaching annotation directly to axioms is possible, BUT there's a bug currently.<br>Please update the `term tracker item` to the class definition in the mean time. 
+    - **for individual axioms**: Normally attaching annotation directly to axioms is possible, BUT there's a bug currently.<br>Please update the `term tracker annotation` to the class definition in the mean time. 
 
 3. 🔶 **Stage, commit and push the new changes** originating from including the `term tracker` information.
 
@@ -130,7 +130,7 @@ Here are some questions to ask yourself when reviewing concerning ...<br>
       - Are all changes intentional ones? (e.g.Sometimes Protégé rearranges things which goes wrong in rare cases)
       - Are there only changes that were previously agreed on in the discussion?
 
-2. 📙 or 📝 **Check for `term tracker item`** <br>
+2. 📙 or 📝 **Check for `term tracker annotation`** <br>
 There shall be an annotation for each changed class in the class description<br>⚠: Make sure that the additions don't overwrite older information.
 
 3. 🐙 **Check `CHANGELOG.md`**<br>
