@@ -14,7 +14,7 @@ Save the respective file there, link it in the list below and commit.
 * 2024-07-25 OEO-DEV 83
   * [Protocol OEO-DEV_83](oeo-dev-docs/2024-07-25_oeo-dev-83.pdf)
 * 2024-06-27/28 OEO-DEV 82
-  * [Protocol OEO-DEV_82](oeo-dev-docs/2024-06-27/28_oeo-dev-82.pdf)
+  * [Protocol OEO-DEV_82](oeo-dev-docs/2024-06-27_28_oeo-dev-82.pdf)
 * 2024-06-13 OEO-DEV 81
   * [Protocol OEO-DEV_81](oeo-dev-docs/2024-06-13_oeo-dev-81.pdf)
 * 2024-05-30 OEO-DEV 80
@@ -28,7 +28,7 @@ Save the respective file there, link it in the list below and commit.
 * 2024-03-21 OEO-DEV 76
   * [Protocol OEO-DEV_76](oeo-dev-docs/2024-03-21_oeo-dev-76.pdf)
 * 2024-02-22/23 OEO-DEV 75
-  * [Protocol OEO-DEV_75](oeo-dev-docs/2024-02-22/23_oeo-dev-75.pdf)
+  * [Protocol OEO-DEV_75](oeo-dev-docs/2024-02-22_23_oeo-dev-75.pdf)
 * 2024-02-08 OEO-DEV 74
   * [Protocol OEO-DEV_74](oeo-dev-docs/2024-02-08_oeo-dev-74.pdf)
 * 2024-01-25 OEO-DEV 73
@@ -50,7 +50,7 @@ Save the respective file there, link it in the list below and commit.
 * 2023-09-21 OEO-DEV 66
   * [Protocol OEO-DEV_66](oeo-dev-docs/2023-09-21_oeo-dev-66.pdf)
 * 2023-09-11/12 OEO-DEV 65
-  * [Protocol OEO-DEV_65](oeo-dev-docs/2023-09-11/12_oeo-dev-65.pdf)
+  * [Protocol OEO-DEV_65](oeo-dev-docs/2023-09-11_12_oeo-dev-65.pdf)
 * 2023-08-24 OEO-DEV 64
   * [Protocol OEO-DEV_64](oeo-dev-docs/2023-08-24_oeo-dev-64.pdf)
 * 2023-08-10 OEO-DEV 63
