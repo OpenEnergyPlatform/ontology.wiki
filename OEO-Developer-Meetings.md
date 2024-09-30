@@ -50,7 +50,7 @@ Save the respective file there, link it in the list below and commit.
 * 2023-09-21 OEO-DEV 66
   * [Protocol OEO-DEV_66](oeo-dev-docs/2023-09-21_oeo-dev-66.pdf)
 * 2023-09-11/12 OEO-DEV 65
-  * [Protocol OEO-DEV_65](oeo-dev-docs/2023-09-11_12_oeo-dev-65)
+  * [Protocol OEO-DEV_65](oeo-dev-docs/2023-09-11_12_oeo-dev-65.pdf)
 * 2023-08-24 OEO-DEV 64
   * [Protocol OEO-DEV_64](oeo-dev-docs/2023-08-24_oeo-dev-64.pdf)
 * 2023-08-10 OEO-DEV 63
