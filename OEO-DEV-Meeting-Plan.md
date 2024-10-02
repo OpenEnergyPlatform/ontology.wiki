@@ -2,7 +2,7 @@
 
 ## Regular Meetings
 
-* Everyone is invited to attend the meetings. To gain access use the [OEP contact form](https://openenergyplatform.org/contact/)
+* Everyone is invited to attend the meetings. To gain access use the [OEP contact form](https://openenergyplatform.org/contact/).
 * **Thursdays (even weeks)**
 
 ## Create an Etherpad
