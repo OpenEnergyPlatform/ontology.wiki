@@ -29,7 +29,7 @@ For quick reference, see [condensed checklist](https://github.com/OpenEnergyPlat
 
 #### On the naming of branches
 
-Please check  out [CONTRIBUTING.md](https://github.com/OpenEnergyPlatform/ontology/blob/dev/CONTRIBUTING.md#conventions-for-git-and-github) for naming conventions.
+Please check  out [CONTRIBUTING.md](https://github.com/OpenEnergyPlatform/ontology/blob/dev/CONTRIBUTING.md#conventions-for-git-and-github) for naming conventions and good [Git commit messages](https://cbea.ms/git-commit/).
 
 #### Create draft pull-request
 
