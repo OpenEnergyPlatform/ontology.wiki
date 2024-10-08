@@ -2,7 +2,7 @@ Development and especially documentation sometimes require to do recurring, tedi
 
 ## Example
 
-Inserting the URLs for the `term tracker item` is a good example. <br>
+Inserting the URLs for the `term tracker annotation` is a good example. <br>
 The keyword is `;oeo-tta` in this example. So whenever you type the keyword it will be replaced by a text you defined beforehand.
 
 
