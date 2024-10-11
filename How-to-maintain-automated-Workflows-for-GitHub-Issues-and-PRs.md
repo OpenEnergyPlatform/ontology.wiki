@@ -1,4 +1,3 @@
-# How to maintain automated Workflows for GitHub Issues and PRs
 This page is directed at persons trying to maintain the [IssueProject.yml](https://github.com/OpenEnergyPlatform/ontology/blob/dev/.github/workflows/IssueProject.yml) and/or [InDiscussionProject.yml](https://github.com/OpenEnergyPlatform/ontology/blob/dev/.github/workflows/InDiscussionProject.yml) workflow files responsible for automatically adding and moving issues and pull requests in the [Issues project](https://github.com/orgs/OpenEnergyPlatform/projects/45).
 
 ## Authentication
