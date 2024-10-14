@@ -1,4 +1,4 @@
-In order to reuse terms already defined in other ontologies these are imported into the import-modules. This is usually done automaticaaly.
+In order to reuse terms already defined in other ontologies these are imported into the import-modules. This is usually done automatically.
 
 In case a manual import has to be done, this can be done via ROBOT:
 
