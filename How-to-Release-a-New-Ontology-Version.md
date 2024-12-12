@@ -41,12 +41,17 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 1. Merge both pull requests at _the same time_. Do not delete release branch for documentation purposes.
 1. Close the release milestone.
 1. Open new release milestone. 
-1. Draft a new release: https://github.com/OpenEnergyPlatform/ontology/releases/new <br>④ Summarize key changes <br>⑤ Link to heading of current release in `CHANGELOG.md` <br>
-![release_final](https://user-images.githubusercontent.com/54852694/199493951-82827c30-5efc-4687-900f-f9b20db0ec36.png)
-1. Check the box `Set as the latest release`
-1. Press the green `Publish release` button
-1. After the release - on the `dev` branch -, create new _unreleased section_ in the CHANGELOG.md. This should be done with first contextual PR on dev and not a designated PR to just add _unreleased section_.
+1. Draft a new release: https://github.com/OpenEnergyPlatform/ontology/releases/new. Ideally use a draft or set as a pre-release for now. <br>④ Summarize key changes <br>⑤ Link to heading of current release in `CHANGELOG.md` <br>
+1. After saving the draft or publishing the pre-release wait for the workflow to complete. 
+* The status of the run can always be found here: https://github.com/OpenEnergyPlatform/ontology/actions/workflows/PostReleaseScripts.yml
+* This should take around 10 minutes
+13. Review the workflow files and check whether they have the correct file structure
+14. Update the release status: This should be the box `Set as the latest release`
+15. Press the green `Publish release` button
 
+![release_final](https://user-images.githubusercontent.com/54852694/199493951-82827c30-5efc-4687-900f-f9b20db0ec36.png)
+
+16. After the release - on the `dev` branch -, create new _unreleased section_ in the CHANGELOG.md. This should be done with first contextual PR on dev and not a designated PR to just add _unreleased section_.
 
 
 ```
@@ -57,7 +62,7 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 ### Removed
 
 ```
-14. Add the build files to the release. Go to Actions and click on the OEO CI pipeline of this release tag (you need to wait for the pipelines to finish):
+17. Add the build files to the release. Go to Actions and click on the OEO CI pipeline of this release tag (you need to wait for the pipelines to finish):
 ![grafik](https://github.com/OpenEnergyPlatform/ontology/assets/86229326/1a70864b-6752-4741-b878-1cd764dec79d)
 
 And download the "build files":
@@ -73,7 +78,7 @@ Now edit the release you just made and attach both files "existing-terms-and-def
 ![grafik](https://github.com/OpenEnergyPlatform/ontology/assets/86229326/b123d46a-1b0d-47a8-bb11-cbcf17a4ea02)
 
 
-15. Inform @adelmemariani and @jh-rli that a new OEO version is released and that the OEO viewer needs to be compiled
+18. Inform @adelmemariani and @jh-rli that a new OEO version is released and that the OEO viewer needs to be compiled
 
 _**End of release process**_
 
