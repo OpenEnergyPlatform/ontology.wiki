@@ -43,8 +43,8 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 1. Open new release milestone. 
 1. Create a new release: https://github.com/OpenEnergyPlatform/ontology/releases/new. Ideally, use a draft release or set as a pre-release for now. <br>④ Summarize key changes <br>⑤ Link to heading of current release in `CHANGELOG.md` <br>
 1. After saving the draft or publishing the pre-release wait for the workflow to complete. Once completed, the release artifacts (`build-files.zip` and `existing-terms-and-definitions.zip`) will be automatically attached to the release.
-* The status of the run can always be found here: https://github.com/OpenEnergyPlatform/ontology/actions/workflows/PostReleaseScripts.yml with the name of the run being the release version.
-* This should take around 10 minutes to finish.
+    * The status of the run can always be found here: https://github.com/OpenEnergyPlatform/ontology/actions/workflows/PostReleaseScripts.yml with the name matching the name of the release you choose.
+    * This should take around 10 minutes to finish.
 13. Review the workflow files and check whether they have the correct file structure
 14. Update the release status: This should be the box `Set as the latest release`
 15. Press the green `Publish release` button
