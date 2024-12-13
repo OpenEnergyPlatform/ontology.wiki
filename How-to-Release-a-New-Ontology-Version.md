@@ -41,10 +41,10 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 1. Merge both pull requests at _the same time_. Do not delete release branch for documentation purposes.
 1. Close the release milestone.
 1. Open new release milestone. 
-1. Draft a new release: https://github.com/OpenEnergyPlatform/ontology/releases/new. Ideally use a draft or set as a pre-release for now. <br>④ Summarize key changes <br>⑤ Link to heading of current release in `CHANGELOG.md` <br>
-1. After saving the draft or publishing the pre-release wait for the workflow to complete. 
-* The status of the run can always be found here: https://github.com/OpenEnergyPlatform/ontology/actions/workflows/PostReleaseScripts.yml
-* This should take around 10 minutes
+1. Create a new release: https://github.com/OpenEnergyPlatform/ontology/releases/new. Ideally, use a draft release or set as a pre-release for now. <br>④ Summarize key changes <br>⑤ Link to heading of current release in `CHANGELOG.md` <br>
+1. After saving the draft or publishing the pre-release wait for the workflow to complete. Once completed, the release artifacts (`build-files.zip` and `existing-terms-and-definitions.zip`) will be automatically attached to the release.
+* The status of the run can always be found here: https://github.com/OpenEnergyPlatform/ontology/actions/workflows/PostReleaseScripts.yml with the name of the run being the release version.
+* This should take around 10 minutes to finish.
 13. Review the workflow files and check whether they have the correct file structure
 14. Update the release status: This should be the box `Set as the latest release`
 15. Press the green `Publish release` button
@@ -62,23 +62,7 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 ### Removed
 
 ```
-17. Add the build files to the release. Go to Actions and click on the OEO CI pipeline of this release tag (you need to wait for the pipelines to finish):
-![grafik](https://github.com/OpenEnergyPlatform/ontology/assets/86229326/1a70864b-6752-4741-b878-1cd764dec79d)
-
-And download the "build files":
-
-![grafik](https://github.com/OpenEnergyPlatform/ontology/assets/86229326/e8e83e39-9038-4f7b-b014-6195743f19d6)
-
-Now go to the Actions but instead to the "Post Release Scipts" and download the file "existing-terms-and-definitions" :
-
-![grafik](https://github.com/OpenEnergyPlatform/ontology/assets/86229326/7f0fca12-b9b9-45cb-adb1-3eac6efdae50)
-
-Now edit the release you just made and attach both files "existing-terms-and-definitions.zip" and "build-files.zip" to the release artifacts
-
-![grafik](https://github.com/OpenEnergyPlatform/ontology/assets/86229326/b123d46a-1b0d-47a8-bb11-cbcf17a4ea02)
-
-
-18. Inform @adelmemariani and @jh-rli that a new OEO version is released and that the OEO viewer needs to be compiled
+17. Inform @adelmemariani and @jh-rli that a new OEO version is released and that the OEO viewer needs to be compiled
 
 _**End of release process**_
 
