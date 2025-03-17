@@ -14,7 +14,7 @@
     * [Class Types](/OpenEnergyPlatform/ontology/wiki/Class-types)
     * [BFO Upper Ontology Classes](/OpenEnergyPlatform/ontology/wiki/BFO-Upper-Ontology-Classes)
       * [BFO: Continuant](/OpenEnergyPlatform/ontology/wiki/BFO-Continuant)
-      * [BFO: Occurent](/OpenEnergyPlatform/ontology/wiki/BFO-Occurent)
+      * [BFO: Occurent](https://github.com/OpenEnergyPlatform/ontology/wiki/BFO-Occurrent)
     * [Use of External Ontologies](/OpenEnergyPlatform/ontology/wiki/Use-of-external-ontologies)
     * [Namespaces Used by DCAT-AP](/OpenEnergyPlatform/ontology/wiki/Namespaces-used-by-DCAT-AP)
     * [Explanation on Mass Nouns](/OpenEnergyPlatform/ontology/wiki/Explanation-on-mass-nouns)
