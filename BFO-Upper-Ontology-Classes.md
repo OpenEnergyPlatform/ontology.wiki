@@ -5,7 +5,7 @@ The great two super classes are *BFO: Continuant* and *BFO: Occurent*.
 # [BFO: Continuant](https://github.com/OpenEnergyPlatform/ontology/wiki/BFO-Continuant)
 Continuants continue to exist though time , they may loose or gain parts, BUT at each point in time at which they exist, they exist completely. E.g. a Person, the role "Agent", Energy
 
-# [BFO: Occurent](https://github.com/OpenEnergyPlatform/ontology/wiki/BFO-Occurent)
+# [BFO: Occurent](https://github.com/OpenEnergyPlatform/ontology/wiki/BFO-Occurrent)
 Occurents are entities that occur, happen, unfold or develop in time. E.g. the process of EnergyProduction, a Transformation
 
 # Video Introduction
