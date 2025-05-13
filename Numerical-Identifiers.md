@@ -49,4 +49,5 @@ check `"Remember last ID between Protégé sessions"`
 
 then click "OK"
 
-![](https://user-images.githubusercontent.com/56925445/79339344-086d7800-7f29-11ea-804f-1b4e2df3e6d5.png)
+![](https://github.com/user-attachments/assets/b75b30f3-0a2b-46de-bef6-69dc275b1af5)
+
