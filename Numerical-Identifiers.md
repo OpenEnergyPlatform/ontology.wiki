@@ -31,7 +31,7 @@ This is done by opening the "oeo.omn" file in Protégé and clicking on `File ->
 Then the following settings are selected:
 
 `Entity IRI:`  
-- `Specific IRI:` http://openenergy-platform.org/ontology/oeo/
+- `Specific IRI:` https://openenergyplatform.org/ontology/oeo/
 - `/`
 - `Auto-generated ID`
 
