@@ -79,11 +79,12 @@ This is a checklist for the release that can be used e.g. in the thread of the r
 8. [ ] Merge both PRs.
 9. [ ] Close release milestone.
 10. [ ] Draft release.
-11. [ ] *Set as the latest release*.
+11. [ ] *Set as pre-release*.
 12. [ ] Press *Publish release* button.
+14. [ ] Wait for workflows to complete and check automatically added release assets (build files etc)
+12. [ ] Once successful: *Set as the latest release*
 13. [ ] Create new *unreleased* section in CHANGELOG.md.
-14. [ ] Add build files to the release page.
-15. [ ] Inform @adelmemariani and @jh-rli.
+15. [ ] Inform @jh-rli.
 
 [Detailled release workflow](https://github.com/OpenEnergyPlatform/ontology/wiki/How-to-release-a-new-ontology-version)
 ```
