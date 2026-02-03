@@ -38,7 +38,7 @@ _Organisational_
 
 _Release_
 
-* Release 2.M.P scheduled for 2024-MM-DD
+* Release 2.M.P scheduled for 2026-MM-DD
     * https://github.com/OpenEnergyPlatform/ontology/releases
     * Release team
     
