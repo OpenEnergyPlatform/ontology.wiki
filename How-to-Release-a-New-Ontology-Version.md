@@ -26,6 +26,7 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 1. Update version information in
     * VERSION file (version number)
     * CITATION.cff (version number and release date)
+    * oeo.omn (version number)
 1. Change heading of the _unreleased_ section in `CHANGELOG.md` with version number and release date.
     * If any of the _added_/_changed_/_removed_ sections is empty, remove that section.
 1. As part of the review process:
