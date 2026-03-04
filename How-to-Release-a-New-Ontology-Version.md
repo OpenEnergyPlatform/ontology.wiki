@@ -72,7 +72,7 @@ This is a checklist for the release that can be used e.g. in the thread of the r
 ```
 1. [ ] All issues closed and all pull requests merged that are part of the release milestone.
 2. [ ] Branch `releases-v1.2.3` from `dev`.
-3. [ ] Update version information and release date in VERSION file and CITATION.cff.
+3. [ ] Update version information and release date in VERSION file, CITATION.cff and oeo.omn.
 4. [ ] Change *unreleased* heading in CHANGELOG.md.
 5. [ ] Create two pull requests.
 6. [ ] Automated tests are successful.
