@@ -74,7 +74,7 @@ This is a checklist for the release that can be used e.g. in the thread of the r
 2. [ ] Branch `releases-v1.2.3` from `dev`.
 3. [ ] Update version information and release date in VERSION file, CITATION.cff and oeo.omn.
 4. [ ] Change *unreleased* heading in CHANGELOG.md.
-5. [ ] Create two pull requests.
+5. [ ] Create two pull requests (release to master and to dev).
 6. [ ] Automated tests are successful.
 7. [ ] PR reviews.
 8. [ ] Merge both PRs.
