@@ -63,7 +63,7 @@ We use the [Driessen workflow](https://nvie.com/posts/a-successful-git-branching
 ### Removed
 
 ```
-17. Inform @adelmemariani and @jh-rli that a new OEO version is released and that the OEO viewer needs to be compiled
+17. Inform @jh-rli and TIB that a new OEO version is released and that the OEO viewer needs to be compiled and the Terminology Servers has to be updated.
 
 _**End of release process**_
 
@@ -85,7 +85,7 @@ This is a checklist for the release that can be used e.g. in the thread of the r
 14. [ ] Wait for workflows to complete and check automatically added release assets (build files etc)
 12. [ ] Once successful: *Set as the latest release*
 13. [ ] Create new *unreleased* section in CHANGELOG.md.
-15. [ ] Inform @jh-rli.
+15. [ ] Inform @jh-rli and TIB.
 
 [Detailled release workflow](https://github.com/OpenEnergyPlatform/ontology/wiki/How-to-release-a-new-ontology-version)
 ```
