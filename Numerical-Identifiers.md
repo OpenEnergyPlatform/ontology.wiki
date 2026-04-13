@@ -24,6 +24,25 @@ They are structured in three parts:  OEO_[yyyy][xxxx]
 - [xxxx] identifies the specific class added by the user. This enables every user to create 10000 entities before having to get a new ID. IDs are assigned chronologically to each entity, starting with 0000. 
 
 # How to Change your Settings
+Every active developer who works with OEO and Protégé needs an entry in the oeo-idranges.owl file. Every entry in this file is structured like this:
+
+    Datatype: idrange:[some number]
+
+        Annotations: 
+            allocatedto: "[user name]"
+    
+        EquivalentTo: 
+            xsd:integer[>= lower limit, <= upper limit]
+
+Steps:
+- choose the next free number of id ranges
+- add your user name (either full name or name of your PC)
+- set the id range limits for new(!) users:
+    - lower limit: your identifier [yyyy] (see above) times 10000. E.g. if your id is "0014", your lower limit shoud be 140000.
+    - upper limit: your identifier [yyyy] times 10000 plus 9999. E.g. if your id is "0014", your lower limit shoud be 149999.
+
+----------- old version below --------------
+
 Every user has to set his protégé user settings according to the structure of the identifiers used in the OEO.  
 
 This is done by opening the "oeo.omn" file in Protégé and clicking on `File -> Preferences -> new entities`. 
