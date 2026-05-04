@@ -14,6 +14,8 @@ The current method of authentication is GitHub Personal Access Tokens, their dra
 
 2. Store this token in this organization as a secret [here](https://github.com/organizations/OpenEnergyPlatform/settings/secrets)
     - This link might redirect you to a 404 page depending on your access in the organization. At least an `admin` access is required.
+    - If the token is created to replace an expired token, you can edit the secret and add the new token as new value.
+    - Else: create a new secret. 
     1. Set the name. This can then be accessed using e.g. `secrets.MY_PERSONAL_ACCESS_TOKEN`
     2. For the large `Value` field, insert the token previously copied in 1.3.
     3. Depending on the repositories the token will be used in, under `Repository access` its use can be limited to said repositories.
