@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>oeo-dev-112</title>
+<meta name="generator" content="Etherpad"/>
+<meta name="author" content="Etherpad"/>
+<meta name="changedby" content="Etherpad"/>
+<meta charset="utf-8"/>
+<style>
+ol {
+  counter-reset: item;
+}
+
+ol > li {
+  counter-increment: item;
+}
+
+ol ol > li {
+  display: block;
+}
+
+ol > li {
+  display: block;
+}
+
+ol > li:before {
+  content: counters(item, ".") ". ";
+}
+
+ol ol > li:before {
+  content: counters(item, ".") ". ";
+  margin-left: -20px;
+}
+
+ul.indent {
+  list-style-type: none;
+}
+
+
+</style>
+</head>
+<body>
+OEO Developer Meeting #112<br><br>Pads:<br><ul class="bullet"><li>Notes from last meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;111" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-111</a></li><li>Pad to this meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;112" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-112</a></li><li>Pad for next meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;113" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-113</a></li><li>Pad template: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;oeo&#x2d;dev&#x2d;meeting&#x2d;etherpad&#x2d;template" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;oeo-dev-meeting-etherpad-template</a></ul>Date: 2025-12-05<br>Participants:<br><ul class="bullet"><li>Moderator:</li><li>Main reporter:</li><li>Next meeting organiser:</li><li>Developers with affiliation:<ul class="bullet"><li>Uwe (KIT)</li><li>MS (UOS)</li><li>Bj&#246;rn (UOS)</li><li>Amanda (OFFIS)</li><li>Jan (OFFIS)</li><li>Ludwig (RLI)</ul></li></ul>Preparation:<br><ul class="bullet"><li>Read last protocol: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO&#x2d;developer&#x2d;meetings" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO-developer-meetings</a></li><li>Check issues for next release: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;milestones" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;milestones</a></li><li>Load software (GitHub, git, Prot&#233;g&#233;)</ul>Agenda:<br><em>Announcement</em><br><ul class="bullet"><li>CEPO ist im production online!<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ClimateEnergyPolicyOntology" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ClimateEnergyPolicyOntology</a></ul></li></ul><br><em>Release</em><br><ul class="bullet"><li>Release 2.10.0 scheduled for 2025-12-10<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;discussions&#x2F;2131" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;discussions&#x2F;2131</a></li><li>Release team: CHK, LH, MS<ul class="bullet"><li>OTO und CEPO</ul><li>Open PRs:<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;pull&#x2F;2158" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;pull&#x2F;2158</a> &#10004;&#65039;</li><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;pull&#x2F;2120" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;pull&#x2F;2120</a>&#10004;&#65039;</ul></li></ul></li></ul><br><em>OEO Classes</em><br><ul class="bullet"><li>oeo.owl release artifact<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2150" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2150</a><ul class="bullet"><li>Add oeo-full.owl seperatly to release artifact&#10004;&#65039;</ul></li></ul></li></ul><br><ul class="bullet"><li>add dcterm:creator annotation<ul class="bullet"><li>for displaying at TS: <a href="https&#x3a;&#x2F;&#x2F;terminology&#x2e;tib&#x2e;eu&#x2F;ts&#x2F;ontologies&#x2F;oeo&#x3f;lang&#x3d;en" rel="noreferrer noopener">https:&#x2F;&#x2F;terminology.tib.eu&#x2F;ts&#x2F;ontologies&#x2F;oeo?lang=en</a><ul class="bullet"><li>OEO Developer <s>Group&nbsp; </s>Team &lt;<a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;blob&#x2F;master&#x2F;CITATION&#x2e;cff" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;blob&#x2F;master&#x2F;CITATION.cff</a>&gt;</li><li>Todo: Roman nach Format fragen und dann in oeo.omn -- am besten noch vor dem Release</li><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;1571" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;1571</a><ul class="bullet"><li>solved by #2178&#10004;&#65039;</ul></li></ul></li></ul></li></ul><br><ul class="bullet"><li>substation &#x2F; switchyard [AW]<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;1975" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;1975</a></li><li>we have electricity grid</li><li>we have energy distribution function and energy transmission function</li><li>ideas:<ul class="bullet"><li>distribution grid = electricity grid and has energy distribution function</li><li>transmission grid = electricity grid and has energy transmission function</li><li>transmission substation = substation connected to transmission grid</li><li>distribution substation = substation that connects transmission grid to distribution grid</ul><li>todos:<ul class="bullet"><li>define substation, switchyard as subclass&#x2F;alternative label&#x2F;something else?</li><li>define disctribution and transmission grid</li><li>then plan next steps, e.g. another meeting</ul></li></ul></li></ul><br><ul class="bullet"><li>long term scenario ontology [FP]<ul class="bullet"><li>Infrastructure #2151<ul class="bullet"><li>add examples</li><li>import infrastructure and infrastructure role from CCO</ul></li></ul></li></ul><br><ul class="bullet"><li><ul class="bullet"><li>overhead line #2154 (continue next meeting)<ul class="bullet"><li>we have to redefine powerline: see energy transfer function</li><li>is there a label we can use that&#x27;s more specific for transportation&#x2F;vehicle power, versus distribution grid lines? In English, both are &quot;overhead line&quot; or &quot;conductor&quot; with the use case&#x2F;context telling you whether it&#x27;s for power distribution or for transportation. Different terms in German?</ul></li></ul></li></ul><br><ul class="bullet"><li><ul class="bullet"><li>AC power line (next meeting)<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2163" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2163</a></li><li>overhead line</ul></li></ul></li></ul><br><ul class="bullet"><li>heating &#x2F; cooling degree days [MS] (next meeting)<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;1397" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;1397</a></ul></li></ul><br><br><em>OEKG</em><br><em>Other Topics</em><br><br>Collection of Tasks:<br><ul class="bullet"><li>Update the build file to get oeo-full.owl seperatly&nbsp; @BG</li><li>Create isse for OEO Creator in TIB TS @LH<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;1571" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;1571</a></li><li>Update send to TIB using the contact form</ul></li></ul>
+</body>
+</html>

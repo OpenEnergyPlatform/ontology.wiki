@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>oeo-dev-119</title>
+<meta name="generator" content="Etherpad"/>
+<meta name="author" content="Etherpad"/>
+<meta name="changedby" content="Etherpad"/>
+<meta charset="utf-8"/>
+<style>
+ol {
+  counter-reset: item;
+}
+
+ol > li {
+  counter-increment: item;
+}
+
+ol ol > li {
+  display: block;
+}
+
+ol > li {
+  display: block;
+}
+
+ol > li:before {
+  content: counters(item, ".") ". ";
+}
+
+ol ol > li:before {
+  content: counters(item, ".") ". ";
+  margin-left: -20px;
+}
+
+ul.indent {
+  list-style-type: none;
+}
+
+
+</style>
+</head>
+<body>
+OEO Developer Meeting #119<br><br>Pads:<br><ul class="bullet"><li>Notes from last meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;118" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-118</a></li><li>Pad to this meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;119" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-119</a></li><li>Pad for next meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;120" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-120</a></li><li>Pad template: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;oeo&#x2d;dev&#x2d;meeting&#x2d;etherpad&#x2d;template" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;oeo-dev-meeting-etherpad-template</a></ul>Date: <strong>2026-04-10</strong><br>Participants:<br><ul class="bullet"><li>Moderator: Mirjam</li><li>Main reporter: Ludwig</li><li>Next meeting organiser: Ludwig</li><li>Developers with affiliation:<ul class="bullet"><li>Mirjam (UOS)</li><li>Eugenio (DLR-VE)</li><li>Jan (OFFIS)</li><li>Amanda (OFFIS)</li><li>Ahlem Rhayem (DLR-DW)</li><li>Bj&#246;rn (UOS)</li><li>Uwe (KIT)</li><li>Ludwig (RLI)</ul></li></ul>Preparation:<br><ul class="bullet"><li>Read last protocol: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO&#x2d;developer&#x2d;meetings" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO-developer-meetings</a></li><li>Check issues for next release: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;milestones" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;milestones</a></li><li>Load software (GitHub, git, Prot&#233;g&#233;)</ul>Agenda:<br><em>Announcement</em><br><br><em>Organisational</em><br><ul class="bullet"><li>add ID ranges [MS]<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2223" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2223</a></li><li>add an entry to the wiki</ul><li>OEMetadata Feature [LH]<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;oemetadata&#x2F;issues&#x2F;302" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;oemetadata&#x2F;issues&#x2F;302</a></li><li>Will be part in the next version, implemented in OEP this summer</ul><li>Implement SPARQL Quality Control from ENERO Foundry Principles [LH]<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2214" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2214</a></li><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;blob&#x2F;dev&#x2F;&#x2e;github&#x2F;workflows&#x2F;automated&#x2d;testing&#x2e;yml" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;blob&#x2F;dev&#x2F;.github&#x2F;workflows&#x2F;automated-testing.yml</a></ul></li></ul><br><em>Release</em><br><ul class="bullet"><li>Release 2.11.0 on TIB TS:&nbsp;<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;terminology&#x2e;tib&#x2e;eu&#x2F;ts&#x2F;ontologies&#x2F;oeo" rel="noreferrer noopener">https:&#x2F;&#x2F;terminology.tib.eu&#x2F;ts&#x2F;ontologies&#x2F;oeo</a></li><li>shows now oeo-closure<ul class="bullet"><li>no indication of asserted parent class</li><li>individuals have complete hierarchy as type; result: all instances appear under &quot;entity&quot; etc.</li><li>not a satisfying solution!</ul><li>make some changes in the makefile to seelct which axioms are inferred (e.g. only non-trivial ones) - have a meeting before the next release (during the release)<ul class="bullet"><li>exclude class assertions for individuals (<a href="https&#x3a;&#x2F;&#x2F;robot&#x2e;obolibrary&#x2e;org&#x2F;reason&#x23;generated&#x2d;axioms" rel="noreferrer noopener">https:&#x2F;&#x2F;robot.obolibrary.org&#x2F;reason#generated-axioms</a>, <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;blob&#x2F;f1cad4e36d622f933dd63f42bed10ed3730a68c3&#x2F;Makefile&#x23;L112" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;blob&#x2F;f1cad4e36d622f933dd63f42bed10ed3730a68c3&#x2F;Makefile#L112</a>)</li><li>robot reduce command (<a href="https&#x3a;&#x2F;&#x2F;robot&#x2e;obolibrary&#x2e;org&#x2F;reduce" rel="noreferrer noopener">https:&#x2F;&#x2F;robot.obolibrary.org&#x2F;reduce</a>)</ul></li></ul><li>Next Release beginning of May<ul class="bullet"><li>team: EA, BG, MS, JS</ul></li></ul><br><em>OEO Classes</em><br><ul class="bullet"><li>Hardware<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2196" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2196</a></li><li>are cco:material artifact and oeo:artificial object really skos:exact match?&nbsp;<ul class="bullet"><li>cco:material artifact is subclass of bfo:material entity</li><li>oeo:artificial object is subclass of bfo:object, which is subclass of bfo:material entity</li><li>Why is cco:material artifact not subclass of bfo:object? Discussion in CCO: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;CommonCoreOntology&#x2F;CommonCoreOntologies&#x2F;issues&#x2F;120" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;CommonCoreOntology&#x2F;CommonCoreOntologies&#x2F;issues&#x2F;120</a></li><li>example living room</ul></li></ul><li>ProcessChain &#183; Issue #2203 &#183; OpenEnergyPlatform&#x2F;ontology</li><li>Image Data Format &#183; Issue #2205 &#183; OpenEnergyPlatform&#x2F;ontology</li><li>Add sub-classes of Data Set &#183; Issue #2206 &#183; OpenEnergyPlatform&#x2F;ontology<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2206" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2206</a></li><li>@LH: create a new issue for &quot;data set&quot;</li><li>Background for issue: data management plan</li><li>Domain data set: does that make sense? Many data sets comprise more than one topic, edga cases, etc<ul class="bullet"><li>is that a problem? is not a problem! and is ok if your classification is needed for the sake of your project</ul><li>Classification in project makes sense, however not necessarily with OEO (not an actual use case)</ul><li>Infrastructure<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2151" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2151</a></ul></li></ul><br>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>oeo-dev-122</title>
+<meta name="generator" content="Etherpad"/>
+<meta name="author" content="Etherpad"/>
+<meta name="changedby" content="Etherpad"/>
+<meta charset="utf-8"/>
+<style>
+ol {
+  counter-reset: item;
+}
+
+ol > li {
+  counter-increment: item;
+}
+
+ol ol > li {
+  display: block;
+}
+
+ol > li {
+  display: block;
+}
+
+ol > li:before {
+  content: counters(item, ".") ". ";
+}
+
+ol ol > li:before {
+  content: counters(item, ".") ". ";
+  margin-left: -20px;
+}
+
+ul.indent {
+  list-style-type: none;
+}
+
+
+</style>
+</head>
+<body>
+OEO Developer Meeting #122<br><br>Pads:<br><ul class="bullet"><li>Notes from last meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;121" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-121</a></li><li>Pad to this meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;122" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-122</a></li><li>Pad for next meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;123" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-123</a></li><li>Pad template: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;oeo&#x2d;dev&#x2d;meeting&#x2d;etherpad&#x2d;template" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;oeo-dev-meeting-etherpad-template</a></ul>Date:&nbsp;<br>Participants:<br><ul class="bullet"><li>Moderator:&nbsp;</li><li>Main reporter:</li><li>Next meeting organiser:</li><li>Developers with affiliation:<ul class="bullet"><li>Ludwig (RLI)</li><li>Norman (RLI)</li><li>Bj&#246;rn (UOS)</li><li>Eugenio(DLR)</li><li>Jan (OFFIS)</li><li>Ahlem Rhayem (DLR)</li><li>Mirjam (UOS)</li><li>Cannot attend because I have one day off this Friday (Uwe - KIT)</li><li>Amanda (OFFIS)</ul></li></ul>Preparation:<br><ul class="bullet"><li>Read last protocol: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO&#x2d;developer&#x2d;meetings" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO-developer-meetings</a></li><li>Check issues for next release: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;milestones" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;milestones</a></li><li>Load software (GitHub, git, Prot&#233;g&#233;)</ul>Agenda:<br><em>Announcement</em><br>- Etherpads saven! [BG]<br><ul class="indent"><li>1. exporting them from etherpad</li><li>2. upload to wiki</ul><br><em>Organisational</em><br><ul class="bullet"><li>OEO-DEV-Live Nov 2026</ul><ul class="indent"><li><a href="https&#x3a;&#x2F;&#x2F;nuudel&#x2e;digitalcourage&#x2e;de&#x2F;PJvDBOeE4myrlokN" rel="noreferrer noopener">https:&#x2F;&#x2F;nuudel.digitalcourage.de&#x2F;PJvDBOeE4myrlokN</a></ul><ul class="bullet"><li><ul class="bullet"><li>ask SOFI @LH</li><li>16.&#x2F;17.11.2026&nbsp;</ul><li>idea for next year: having a &quot;oeo-dev retreat&quot; in Spring 2027<ul class="bullet"><li>Lunch-to-Lunch, two nights</li><li>End of february, 5-10 people</li><li>discuss in detail in June</ul></li></ul><br><em>Release</em><br><ul class="bullet"><li>New release 2.12.0 out!</li><li>Next release planned for july.<ul class="bullet"><li>Ahlems issues</li><li>Has energy participant #2190 follow up<ul class="bullet"><li>open ToDos from #120? (<a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;120" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-120</a>)</ul><li>1-2 co-sim issues</li><li>? issues from Finn ?</ul></li></ul><br><em>OEO Classes</em><br><ul class="bullet"><li>Has energy participant #2190 follow up</li><li>Economic Sector &#183; Issue #2202 &#183; OpenEnergyPlatform&#x2F;ontology<ul class="bullet"><li>KI Summary: According to the IPCC, economic sectors are categorised as key areas of economic activity (such as Energy, Industry, Agriculture, Forestry and Other Land Use, Transport, and Buildings) that contribute significantly to global greenhouse gas (GHG) emissions and are central to climate change mitigation and adaptation efforts</li><li>decision:&nbsp;<ul class="bullet"><li>Economic sector division &quot;classical brakedown of economic activity&quot; &#x2F; GEMET</li><li>3 sectors: primary, secondary, tertiary</ul><li>alignment with subsectors or children of the existing sectors in OEO --&gt; do more research for the alignment</ul><li>Image Data Format &#183; Issue #2205 &#183; OpenEnergyPlatform&#x2F;ontology<ul class="bullet"><li>decision: add formats as individuals for data format, but leave classification about files&#x2F;formats etc out</ul><li>Add sub-classes of Data Set &#183; Issue #2206 &#183; OpenEnergyPlatform&#x2F;ontology<ul class="bullet"><li>close issue?</ul><li>ProcessChain &#183; Issue #2203 &#183; OpenEnergyPlatform&#x2F;ontology</li><li>open ToDos from #120? (<a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;120" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-120</a>)<ul class="bullet"><li>Relation between Artificial Object and energy<ul class="bullet"><li>Similar issue: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;CommonCoreOntology&#x2F;CommonCoreOntologies&#x2F;discussions&#x2F;752" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;CommonCoreOntology&#x2F;CommonCoreOntologies&#x2F;discussions&#x2F;752</a>&nbsp;</ul><li>transfer open todos into new issue</ul></li></ul><br><em>Other Topics</em><br>
+</body>
+</html>

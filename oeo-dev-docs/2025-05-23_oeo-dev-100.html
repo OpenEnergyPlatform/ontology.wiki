@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>oeo-dev-100</title>
+<meta name="generator" content="Etherpad"/>
+<meta name="author" content="Etherpad"/>
+<meta name="changedby" content="Etherpad"/>
+<meta charset="utf-8"/>
+<style>
+ol {
+  counter-reset: item;
+}
+
+ol > li {
+  counter-increment: item;
+}
+
+ol ol > li {
+  display: block;
+}
+
+ol > li {
+  display: block;
+}
+
+ol > li:before {
+  content: counters(item, ".") ". ";
+}
+
+ol ol > li:before {
+  content: counters(item, ".") ". ";
+  margin-left: -20px;
+}
+
+ul.indent {
+  list-style-type: none;
+}
+
+
+</style>
+</head>
+<body>
+OEO Developer Meeting #100<br><br>Pads:<br><ul class="bullet"><li>Notes from last meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;99" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-99</a></li><li>Pad to this meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;100" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-100</a></li><li>Pad for next meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;101" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-101</a></li><li>Pad template: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;oeo&#x2d;dev&#x2d;meeting&#x2d;etherpad&#x2d;template" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;oeo-dev-meeting-etherpad-template</a></ul>Date: 2025-05-23<br>Participants:<br><ul class="bullet"><li>Moderator: MS</li><li>Main reporter:</li><li>Next meeting organiser:</li><li>Developers with affiliation:<ul class="bullet"><li>Ludwig (RLI)</li><li>Amanda (OFFIS)</li><li>Jan S&#246;ren (OFFIS)</li><li>Anis (KIT&#x2F;HMC)</li><li>Eugenio (DLR)</ul></li></ul>Preparation:<br><ul class="bullet"><li>Read last protocol: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO&#x2d;developer&#x2d;meetings" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO-developer-meetings</a></li><li>Check issues for next release: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;milestones" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;milestones</a></li><li>Load software (GitHub, git, Prot&#233;g&#233;)</ul>Agenda:<br><em>Announcement</em><br><ul class="bullet"><li>100th oeo-dev meeting!<ul class="bullet"><li>History of oeo-dev-meetings: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO&#x2d;developer&#x2d;meetings" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO-developer-meetings</a></li><li><a href="https&#x3a;&#x2F;&#x2F;www&#x2e;linkedin&#x2e;com&#x2F;posts&#x2F;reiner&#x2d;lemoine&#x2d;institut&#x2d;ggmbh&#x5f;daten&#x2d;energieforschung&#x2d;ontologie&#x2d;activity&#x2d;7326576866079744001&#x2d;jH&#x5f;x&#x3f;rcm&#x3d;ACoAADI5YlABnH4yYKwPtcrWDr0prjOaMaywDuA" rel="noreferrer noopener">https:&#x2F;&#x2F;www.linkedin.com&#x2F;posts&#x2F;reiner-lemoine-institut-ggmbh_daten-energieforschung-ontologie-activity-7326576866079744001-jH_x?rcm=ACoAADI5YlABnH4yYKwPtcrWDr0prjOaMaywDuA</a></li><li><a href="https&#x3a;&#x2F;&#x2F;mastodon&#x2e;social&#x2F;&#x40;RL&#x5f;Institut&#x40;wisskomm&#x2e;social&#x2F;114477793509152481" rel="noreferrer noopener">https:&#x2F;&#x2F;mastodon.social&#x2F;@RL_Institut@wisskomm.social&#x2F;114477793509152481</a></ul><li>In 2 weeks &quot;happy 5th birthday OEO&quot; 11.6.25</ul><em>Organisational</em><br><ul class="bullet"><li>Planning next oeo-dev meeting in presence, maybe together with OEO FOundry workshop<ul class="bullet"><li>27.10, 28.10 in Oldenburg, ~10 participants</li><li>one day for OEO Foundry meeting, one day for oeo-dev meeting</li><li>Location: OFFIS, Room U64 (Escherweg 2, 26121 Oldenburg)</ul><li>Umbau der IRIs auf <a href="https&#x3a;&#x2F;&#x2F;openenergyplatform&#x2e;org" rel="noreferrer noopener">https:&#x2F;&#x2F;openenergyplatform.org</a> abgeschlossen<ul class="bullet"><li>geht mit dem n&#228;chsten Release in den main branch</li><li>haben alle ihre protege settings angepasst?</li><li>CI check, um ggf alte IRIs zu detektieren?<ul class="bullet"><li>ja w&#228;re gut. EA versucht es mit SPRQL und Robot, sonst CoH,&nbsp;</ul></li></ul><li>LH: oeo user meeting am 13.06.<ul class="bullet"><li>Einladung am 26.5 rausschicken</ul><li>use case doku in einem der n&#228;chsten meetings</ul><em>Release</em><br><ul class="bullet"><li>Release 2.8.0 scheduled for 2025-05-28<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;releases" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;releases</a></li><li>who can support&#x2F;review? CoH, AK</ul></li></ul><em>OEO Classes</em><br><ul class="bullet"><li>How FAIR is OEO? [MS]<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2062" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2062</a></li><li>F1 ist erf&#252;llt (LH)<ul class="bullet"><li>globally unique: ja!</li><li>persistent? funktioniert, solange die Community besteht, eigene Workflows</ul><li>F2: &quot;rich metadata&quot; auf oeo metadaten beziehen, nicht auf oemetadata, dann erf&#252;llt</li><li>F4: ja<ul class="bullet"><li>fairsharing</li><li>tib terminology services</li><li><a href="https&#x3a;&#x2F;&#x2F;lov&#x2e;linkeddata&#x2e;es&#x2F;dataset&#x2F;lov" rel="noreferrer noopener">https:&#x2F;&#x2F;lov.linkeddata.es&#x2F;dataset&#x2F;lov</a> ?? nicht verlinkt @LH</li><li>...</ul><li>A2: erf&#252;llt, da termtracker, issues etc bestehen bleiben, auch wenn ein Teil (zb Klasse) der OEO gel&#246;scht wird</li><li>I2: ja (teilweise): BFO und andere meta-meta-daten werden genutzt</li><li>R1: ist datenspezifisch, aber passt auch auf OEO&#x2F;ontologien</li><li>OEO ist mehr als FAIR und open, dazu: collaborativ, teaching materials<ul class="bullet"><li>R1.3: BFO, owl</ul></li></ul><li>oeo-co-sim [JS,?]<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2071" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2071</a></li><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2072" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2072</a></li><li>JS will create meta issue to give an overview (maybe with screenshot of or link to conceptboard, which is used for discussion in NFDI4Energy)</li><li>simulation model as numerical computer model can be used for oeo-co-sim</li><li>design patterns? (simulation model was modeled as sub-class of simulation component - how to implement with the already existing simulation model class?)</li><li>in n&#228;chten meetings weiter verfolgen</ul><li>fossil fuels [EA, MS] --&gt; next meeting<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;1958" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;1958</a></li><li>can we solve some of the open questions?</ul></li></ul><br><em>OEKG</em><br><em>Other Topics</em><br><br>Collection of Tasks:<br><ul class="bullet"><li>Add something @A</ul>
+</body>
+</html>

@@ -1,0 +1,39 @@
+OEO Developer Meeting #108
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-107
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-108
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-109
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 2025-10-24
+Participants:
+	* Moderator:
+	* Main reporter:
+	* Next meeting organiser:
+	* Developers with affiliation:
+		* A (AFF)
+		* B (BFF)
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Announcement
+	* Events, conferences, next meeting
+Organisational
+	* 
+Release
+	* Release 2.M.P scheduled for 2024-MM-DD
+		* https://github.com/OpenEnergyPlatform/ontology/releases
+		* Release team
+OEO Classes
+	* Template - Ontology Workspace (use for joint development) [NAME]
+		* Add issue link
+		* Collect related terms
+		* Create an Aristotelian definition
+		* Find axioms
+OEKG
+Other Topics
+
+Collection of Tasks:
+	* Add something @A

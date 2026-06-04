@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>oeo-dev-110</title>
+<meta name="generator" content="Etherpad"/>
+<meta name="author" content="Etherpad"/>
+<meta name="changedby" content="Etherpad"/>
+<meta charset="utf-8"/>
+<style>
+ol {
+  counter-reset: item;
+}
+
+ol > li {
+  counter-increment: item;
+}
+
+ol ol > li {
+  display: block;
+}
+
+ol > li {
+  display: block;
+}
+
+ol > li:before {
+  content: counters(item, ".") ". ";
+}
+
+ol ol > li:before {
+  content: counters(item, ".") ". ";
+  margin-left: -20px;
+}
+
+ul.indent {
+  list-style-type: none;
+}
+
+
+</style>
+</head>
+<body>
+OEO Developer Meeting #110<br><br>Pads:<br><ul class="bullet"><li>Notes from last meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;109" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-109</a></li><li>Pad to this meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;110" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-110</a></li><li>Pad for next meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;111" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-111</a></li><li>Pad template: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;oeo&#x2d;dev&#x2d;meeting&#x2d;etherpad&#x2d;template" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;oeo-dev-meeting-etherpad-template</a></ul>Date: 2025-11-07<br>Participants:<br><ul class="bullet"><li>Moderator: Mirjam</li><li>Main reporter:</li><li>Next meeting organiser:</li><li>Developers with affiliation:<ul class="bullet"><li>Ludwig (RLI)</li><li>Amanda (OFFIS)</li><li>Eugenio(DLR)</li><li>Jan (OFFIS)</li><li>Mirjam (UOS)</li><li>Bj&#246;rn (UOS)</li><li>Anis (KIT)</li><li>Carsten (DLR)</li><li>Uwe (KIT)</ul><li>Guests:<ul class="bullet"><li>Christian Jonsson (KUDO Software)</ul></li></ul>Preparation:<br><ul class="bullet"><li>Read last protocol: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO&#x2d;developer&#x2d;meetings" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO-developer-meetings</a></li><li>Check issues for next release: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;milestones" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;milestones</a></li><li>Load software (GitHub, git, Prot&#233;g&#233;)</ul>Agenda:<br><em>Announcement</em><br><ul class="bullet"><li>Guests from Wind Energy Ontology join today</li><li>Wrap-up from last oeo-dev in Oldenburg (27.&#x2F;28. october). Topics: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;109" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-109</a><ul class="bullet"><li>energy transformation &#x2F; transfer, has energy participant</li><li>OEO viewer</li><li>Co-simulation scenarios</li><li>Fossil fuels</li><li>CEPO</li><li>UO and oeo hierarchy: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;pull&#x2F;2141" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;pull&#x2F;2141</a></li><li>OEO Foundry: new principles are ready, please take a look: <a href="https&#x3a;&#x2F;&#x2F;oeofoundry&#x2e;github&#x2e;io&#x2F;OEOFoundry&#x2F;principles&#x2F;" rel="noreferrer noopener">https:&#x2F;&#x2F;oeofoundry.github.io&#x2F;OEOFoundry&#x2F;principles&#x2F;</a></ul><li>NFDI4energy long term scenario ontology: Idea from FP and MS: create separate compact and reduced ontology for scenario annotation, esp. IAMC terminology, reuse from existing ontologies</li><li>New ontology-related project DB4KWP (RLI, UOS)</ul><em>Organisational</em><br><ul class="bullet"><li>OEO-dev meetings:<ul class="bullet"><li>fridays 9:30 - 11:30</ul></li></ul><em>Release</em><br><ul class="bullet"><li>Release 2.10.0 scheduled for 2025-12-10 9:00<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;discussions&#x2F;2131" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;discussions&#x2F;2131</a></li><li>Release team: CHK, LH, MS</ul></li></ul><em>OEO Classes</em><br><ul class="bullet"><li>Wind Energy Ontology<ul class="bullet"><li>related to IEA wind task 43, no ontologies exist so far</li><li>Scope, current state of development<ul class="bullet"><li>plants, stakeholders, sites, hazards, processes, ICE</li><li>small domain ontology and add specific modules<ul class="bullet"><li>e.g. components in an external module</li><li>interface with rds standards</ul><li>governance also as community project</li><li>planning, building and operation of wind farms</li><li>development currently on figma board</ul><li>reuse from OEO:<ul class="bullet"><li>object vs object aggregates<ul class="bullet"><li>e.g. make wind farm, power plants object aggregate?<ul class="bullet"><li>wind farm: there are &quot;wind farms&quot; with only one turbine</ul><li>system &#x2F; object aggregate or role ?<ul class="bullet"><li>system boundaries &#x2F; flexible integration of components in systems</li><li>technologies that connect sectors (systems) &#x2F; heat pumps &#x2F; vehicle-2-grid etc...</li><li>paper by barry smith on material entities <a href="https&#x3a;&#x2F;&#x2F;philpapers&#x2e;org&#x2F;archive&#x2F;SMIOCM&#x2e;pdf" rel="noreferrer noopener">https:&#x2F;&#x2F;philpapers.org&#x2F;archive&#x2F;SMIOCM.pdf</a>, lectures on systems engineering</ul><li>unit</li><li>portion of matter subclasses: add label &quot;portion of water&quot;, ...? discuss in another meeting</ul></li></ul></li></ul></li></ul><br><em>OEKG</em><br><em>Other Topics</em><br><br>Collection of Tasks:<br><ul class="bullet"><li>Add something @A</ul><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+</body>
+</html>

@@ -1,0 +1,214 @@
+OEO Developer Meeting #95 (Live in Berlin)
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-94
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-95
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-96
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 2025-02-13 - 2025-02-14
+Location: DLR Adlershof
+Participants:
+	* Moderator: CHK + MS
+	* Main reporter: LH
+	* Next meeting organiser:
+	* Developers with affiliation: 
+		* Teilnehmer
+			* Ludwig @LH
+			* Mirjam @MS
+			* Carsten @CHK
+			* Sirko
+			* Rene
+			* Eugenio
+			* Amanda 
+			* Lilly @LG
+			* Colin @CH
+			* Norman (RLI)
+			* Rüdiger
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+	Donnerstag fom 9:30h 
+		* 9:30 Ankommen, Begrüßung
+			* MODA projekt (Modelle und Daten), von der Energiesystemforschung für die Verkehrssystemforschung lernen
+			* Open Transport Metadata, Open Transport Ontology als Background
+			* EOSC, Vernetzung von Ontologien
+			* OTO Repository
+				* https://github.com/OpenEnergyPlatform/OpenTransportOntology
+			* Ziel für dieses Treffen: ersten Release für die OTO
+			* Diskussion zu Grundlagen der Ontologieentwicklung
+				* Definition, Best-Practices und Qualitätschecks für Ontologien
+			* Ziel ist ein Guide für Ontologieentwicklungen und Nutzung
+			* Diskussion zur Entwicklung von Modulen und Alignments
+			* Verwendung der UO
+				* Andere Ontologien und bestehende Entwicklungen
+		* 10:00 Vorstellungsrunde
+		* 10:10 Austausch OTO und OEO [CHK]
+			* ASAM OpenXOntologies: https://www.asam.net/project-detail/asam-openxontology/ für Straßen
+				* Lizenz?
+				* https://www.asam.net/standards/asam-openxontology/
+			* RailML
+				* https://www.railml.org/en/
+				* Ontology: https://ontology.railml.org/
+			* Collection of unit representations
+				* https://codata.org/initiatives/task-groups/drum/the-digital-unit-representation-inventory/
+				* https://umis.stuchalk.domains.unf.edu/
+				* "Comparison and evaluation of ontologies for units of measurement": https://doi.org/10.3233/SW-180310
+					* neue Implementierung absehbar unter https://github.com/fusion-jena/abecto
+			* iCity TPSO:
+				* https://github.com/EnterpriseIntegrationLab/icity
+			* Export and synchronization of OTO and OEO
+			* Inhaltliche Abgrenzung OEO / OTO 
+		* 11:45 CCO [EA]
+			* CCO (common core ontologies: https://github.com/CommonCoreOntology/CommonCoreOntologies) 
+				* Videos about CCO https://youtube.com/@johnbeve
+			* Good ontologies elegantly bridge information systems and and natural language
+			* BFO based: focus on realism, acknowledge its own fallibility, allow subject-matter experts
+			* CCO: 12 midlevel ontologies as extension of BFO, developed for 10 years, open for 5 years
+				* event ontology: e.g. the process of stasis
+				* agent ontology (roles)
+				* information entity ontology (information systemt), important distiction between real entity and model
+				* artefacts, geospatial, ...
+			* modelling ist nicht so ein starker Fokus, ggf. könnte das eine Erweiterung werden
+			* Schrittweise vorgehen: mit einzelnen Teilen (event, artifact) anfangen
+			* Schwäche ist die Abbildung komplexer Systeme, eher was mür IOF
+			* https://github.com/CommonCoreOntology/CommonCoreOntologies/blob/develop/src/cco-merged/CommonCoreOntologiesMerged.ttl
+		* 12:00 MENO [MS]
+			* MENO (mid-level energy ontology: https://github.com/stap-m/midlevel-energy-ontology) [MS]
+				* Problem: Darstellung von energy transformations in der OEO
+					* https://github.com/OpenEnergyPlatform/ontology/issues/1527 Distinguish between energy transfer and specific energy transformations
+					* What is energy ontologically? https://github.com/OpenEnergyPlatform/ontology/issues/224 and https://github.com/OpenEnergyPlatform/ontology/issues/1812 Energy as a disposition? Using BFO at its full extent.
+					* Viele verwandte Themen hängen dran: charging, losses, prozesse ...
+				* Midlevel energy Ontology: 
+					* https://github.com/stap-m/midlevel-energy-ontology 
+					* FOIS paper https://ebooks.iospress.nl/volumearticle/71392 Stappel/Neuhaus 2024
+		* 13:00 Mittagspause
+		* 14:00 Teil 2: OTO
+			* Nächste Schritte:
+				* BFO und (Teile aus) CCO importieren
+		* 15:00 Import CCO und MENO
+			* CCO: process
+				* change und predicates
+				* effect
+				* stasis
+			* ToDos:
+				* integration cco --> #2014
+				* integration meno: 
+					* has energy input/output anschauen
+					* alle subprozesse anschauen, wie modellieren?
+					* design pattern für energy conversion process
+	
+	Friday until Lunch 
+		* 9:30 Tools of the Open Energy Family [LH]
+			* OEMetadata + LookupTool
+			* OMI - nicht drin
+			* OEOX composer tool für units
+			* OEKG
+				* wird gerade überarbeitet (BA MAdeleine)
+				* alle predicates in die OEO
+				* Struktur sauber ontologisch nachziehen
+				* SHACL und Competency questions
+				* oekg repo dafür nutzen und schick machen
+			* Vergleichstool:
+				* Koordination mit Uni Freiburg (NFDI - Mirko Schäfer, Finn Peters) und Adel und RLI und UOS
+			* Academy (prüfen, ob OEO überall auftaucht)
+			* model und framework factsheets: 
+				* noch nicht ontologisch erfasst
+				* 267 entries, zu viele!?
+				* NFDI4energy: software factsheets
+			* OEMetadaten
+				* ab v1.5 mit OEO verknüpft
+				* mit Databus verknüpft
+				* Annotation von Tabellen mit keywords (@subject) und von Spalten/Feldern (@is_about, @value_reference)
+				* TODO: location in metadaten mit location / study region in OEKG harmonisieren
+				* context.json: OEO namespace anpassen
+			* Lookup: welche OEO version wird verwendet? 
+				* weitere Anzeigen im Lookup Tool: alternative labels und parent class, ggf examples
+			* Terminology Service:
+				* @LH: Axiome anzeigen wäre toll!!!
+			* Tags:
+				* Tags mit OEO terminology verknüpfen
+		* Weitere Themen 
+				* ontology mapping
+					* ggf RDA FAIR Mapping WG - https://docs.google.com/document/d/1VxOwYv2t4c-cgUYvQRiTskVI60ogp_CIbnIrgDYx7uQ/edit?tab=t.0#heading=h.qk0e7l9gtxor
+				* community building [LH]
+					* Darstellung der Projekte, Institute und Personen sollte verbessert werden [LH]
+					* OEO-SC-Seite sollte geupdated werden [LH]
+				* alte URL entfernen 
+					* - entfernen & immer https:// nutzen
+					* http://openenergy-platform.org/ -> https://openenergyplatform.org/
+					* Vermutlich am besten einfach mit suchen ersetzten
+						* oeo (omn, owl im nächsten release)
+						* oep prüfen
+						* oekg (ttl)
+					* TS: 
+						* OEO metadaten: ggf preferred namespace angeben
+							* siehe zb pmat ontology
+							* https://terminology.tib.eu/ts/ontologies/pmat
+				* FNE neue Datengruppe
+					* Zusammen mit Daten oder eigene zur Ontologien? Zusammen!
+				* neues OEO Paper?
+					* Lessons learned?
+					* Future plans?
+				* OTO Referenzpaper
+				* Paper: wie baue ich eine gute Ontologie neu auf
+				* OEP/OEFamily
+
+
+
+Organisational
+	* Organisation OEO-DEV in Berlin [CHK] 
+		* https://etherpad.wikimedia.org/p/oeo-dev-95
+		* We use the pad for the next meeting for the agenda and notes
+Release
+	* Release 2.M.P scheduled for 2024-03-06
+		* https://github.com/OpenEnergyPlatform/ontology/releases
+		* Release team
+
+Collection of Tasks:
+	* OEO: 
+		* CCO import finalisieren @MS, LH, CH
+			* Gute Dokumentation im Issue!!
+		* MENO mapping @MS
+		* MENO import @MS, LH, CH
+		* Energy prozesse in OEO anpassen @MS, LH, CH
+		* Dokumentation überarbeiten @LH
+		* Lizenzwechsel @LH -> Ende Feb.
+		* OEO-Tools Lizenz wählen @LH
+		* URLs ändern @MS, LH, CH
+
+	* OTO
+		* Review BFO-Version @MS @LH
+		* Dokumentation anlegen @Sirko
+		* CCO Import @CHK
+	* OEMetadata
+		* Context.json IRI ändern @LH -> heute
+		* Review Context Terms @ALL
+	* OMI
+		* Validierungen und Statistiken der OEO-Anwendung @LH -> Mittelfristig
+		* 
+	* Vergleichtstool: Koordination mit Uni Freiburg (NFDI - Mirko Schäfer, Finn Peters) und Adel und RLI und UOS @AW
+	* Ontologieprojekt entwickeln @RLI, @DLR, @UOS, @OFFIS
+		* Einseiter zu Inhalten und Zielen @LH
+	* FNE
+		* Datengruppe mit Schwerpunkt Dateninfrastruktur und Ontologien @CHK
+		* Workshop der Projekte NEED/NFDI/???/PtJ/BMWK
+		* 
+	* Community: 
+		* Darstellung der Projekte, Institute und Personen sollte verbessert werden [LH]
+		* OEO-SC-Seite sollte geupdated werden [LH]
+
+Paper:
+	* OTO-Paper Introduction @CHK
+	* OEO Lessons-Learned and Future Plans @EA, MS, LE
+	* OEMetadata 2.0 @LH
+	* OEOFounrdy: Standards and Scopes of energy related ontologies
+	* OEFamily Architecture / OEP @JH @LH @MS @TM
+	* OEKG @MS @JH @LH
+"Räucher-Tofu-Block-Taktik"
+
+
+
+
+

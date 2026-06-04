@@ -1,0 +1,93 @@
+OEO Developer Meeting #123
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-122
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-123
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-124
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 22.05.2026
+Participants:
+	* Moderator: Amanda (OFFIS)
+	* Main reporter:
+	* Next meeting organiser:
+	* Developers with affiliation:
+		* Jan (OFFIS)
+		* Eugenio (DLR-VE)
+		* Norman (RLI)
+		* Sorry, again I am not available (Uwe, KIT)
+			* me neither (Mirjam)
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Announcement
+- Etherpads saven! [BG] - updates?
+	1. exporting them from etherpad
+	2. upload to wiki
+
+Organisational
+	* OEO-DEV-Live 16./17.11.2026 
+	https://nuudel.digitalcourage.de/PJvDBOeE4myrlokN
+		* ask SOFI @LH -- any news?
+			* no new information
+
+Release
+	* release 2.12.0: oeo-closure hierarchy looks much better now!
+	* review required: https://github.com/OpenEnergyPlatform/ontology/pull/2250
+	* Topics for next release planned for july:
+		* Ahlems issues
+		* Has energy participant #2190 follow up
+			* open ToDos from #120? (https://etherpad.wikimedia.org/p/oeo-dev-120)
+		* 1-2 co-sim issues
+		* ? issues from Finn ?
+		* heat generation technologies
+
+OEO Classes
+	* Image Data Format [follow up]
+		* issue #2250
+		* pull request: https://github.com/OpenEnergyPlatform/ontology/pull/2251
+		* Ahlem couldn't join the meeting today, so this topic can be discussed in a future meeting when she's present
+	* Has energy participant #2190 [follow up]
+		* To dos: axioms of inverse relations (is energy participant of) need to be removed as well
+			* https://github.com/OpenEnergyPlatform/ontology/pull/2256
+			* Some term tracker annotations seem to have been moved/duplicated/removed by protege (similar issue to what was seen in the Berlin dev meeting). Those were adjusted to keep all the term history in a single term tracker annotation for each entity.
+	* Continue on #2246: replacement for has energy participant & co
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2246
+		* discuss suggestion for 3 new relations: 
+			* consumes
+				* typo in the proposed definition, should be "where a consumes b"
+				* The suggested definition doesn't capture the idea of consumption in the sense that b is input to the process, but b doesn't exist in the same form at the end of the process - b should decrease in quantity, or change into some different form, or something, if it's being "consumed". How to describe that in this definition?
+					* Suggestion: A relation between two material entities a and b, where a consumes b if some process exists that occurs in a and that has input b and that decreases b in some sense.
+					* Hypothetical scenario: chemical compound ABC (a fuel, for example) is input to a process that purifies it for further use, splitting it into compound A and compound BC. At the end of the process, compound ABC does not exist in its original form, but the components of it still exist in the same quantities as before. Would we say that compound ABC was "consumed" by this process, and that compound A and compound BC were "produced" by this process?
+					* Add in something about causal relationships/functions? (for all the three new relations)
+			* produces energy
+				* typo in the proposed definition, should be "where m produces e"
+			* consumes energy
+				* typo in the proposed definition, should be "where m consumes e"
+	* rework usage of "has participant" #2255
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2255
+		* replace "has participant" with "occurs in"
+		* see table https://docs.google.com/spreadsheets/d/1IHY6829h_z0w7CyJ0is6wgytxoGbUrnOFe-mIZmyTnI/edit?gid=0#gid=0
+	* relabel nuclear electric hydrogen 
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2235
+	* co-simulation scenarios [JS] (https://github.com/OpenEnergyPlatform/ontology/issues/2072)
+		* two relations for connection between `hardware simulation component` and `material artifact`
+			* “controls hardware function (in simulation)“
+				* "A causally related to relation between a simulation hardware component and a material artifact it manages, commands, directs, or regulates"
+				* concept of agency, who initiates the relation: "A causally related to relation between a simulation hardware component and a material artifact it is programmed to (is designed to, is instructed to, is installed to, is configured to) manage, command, direct, or regulate"
+			* “causal relation between material artifacts”
+				* “relation that links two material artifacts such that a cause contributes to the production of an effect where the cause is partly or wholly responsible for the effect, and the effect is partly or wholly dependent on the cause.” (based on definition of parent causally related to)
+				* should "cause" and "effect" be better defined here?
+			* definition of "causally related to" (ro): relation that links two events, processes, states, or objects such that one event, process, state, or object (a cause) contributes to the production of another event, process, state, or object (an effect) where the cause is partly or wholly responsible for the effect, and the effect is partly or wholly dependent on the cause.
+			* cco:material artifact and oeo:artificial object (oeo-dev meeting #119)
+				* material artifact (https://www.commoncoreontologies.org/ont00000995): "A Material Entity that was designed by some Agent to realize a certain Function."
+				* artificial object (https://openenergyplatform.org/ontology/oeo/OEO_00000061): "An artificial object is an object that was deliberately manufactured by humans to address a particular purpose."
+				* current OEO hierarchy: entity > continuant > independent continuant > material entity > object > artificial object
+					* "object" (BFO) has the restriction in its definition of "manifests causal unity" - the CCO "material artifact" term doesn't have this causal restriction
+					* https://raw.githubusercontent.com/BFO-ontology/BFO/master/docs/bfo2-reference/BFO2-Reference.pdf
+		* https://doi.org/10.1016/j.cirpj.2024.06.007
+		* https://arxiv.org/pdf/2405.00960
+
+
+Other Topics

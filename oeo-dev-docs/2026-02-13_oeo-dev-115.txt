@@ -1,0 +1,91 @@
+OEO Developer Meeting #115
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-114
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-115
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-116
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 13.02.2026
+Participants:
+	* Moderator: LH
+	* Main reporter: JSS
+	* Next meeting organiser: MS
+	* Developers with affiliation:
+		* Ludwig (RLI)
+		* Jan (OFFIS)
+		* Björn (UOS)
+		* Uwe (KIT)
+		* Amanda (OFFIS)
+		* Eugenio (DLR)
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+
+Agenda:
+Announcement
+	* MS can't participate this week. Proposal: take a look at the guide for reviewers and revirew open PRs.
+	* DB4KWP hat Freitag CHPO begonnen
+
+Organisational
+
+Release
+
+OEO Classes
+
+	* NFDI4Energy Co-Simulation Scenarios
+		* Overview: https://github.com/OpenEnergyPlatform/ontology/issues/2089
+		* Pull Request: https://github.com/OpenEnergyPlatform/ontology/pull/2125
+		* Simulation Components: https://github.com/OpenEnergyPlatform/ontology/issues/2072
+			* implementation of simulation component (role)
+			* Does "represent" fit between simulation hardware interface and hardware?
+		* Remove the co-sim module? 
+
+	* infrastructure: https://github.com/OpenEnergyPlatform/ontology/issues/2151
+
+Hands-On: How to review
+	* https://github.com/OpenEnergyPlatform/ontology/wiki/Pull-request-workflow#reviewer-guide-check-changes-introduced-by-a-pull-request
+
+Other Topics
+
+	* substation / switchyard [AW]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1975
+		* Already implemented: https://github.com/OpenEnergyPlatform/ontology/pull/2197 (Add Transmission and Distribution grid)
+		* Redefine "switchyard" and add a new term "substation" with definitions along the lines of:
+			* A switchyard is an electricity grid component that operates at a single voltage level and contains switchgear for reconfiguring the circuits of a power grid. (can also be referred to as a "switching station")
+			* A substation is an electricity grid component that operates at two or more voltage levels and contains both transformers for stepping electricity between the voltage levels and switchgear for reconfiguring the circuits of a power grid.
+				* + Role: grid node
+		* Parent class for switchyard and substation: grid node or electricity grid component
+			* There are two different categorizations in grid component: the type of grid and the role of the component. Thus, it is hard to find the correct parent class and the whole structure might need to be reworked
+				* possible solution: have the class hierarchy 'grid component' > 'electricity grid component', 'heating grid component', 'gas grid component'. Use 'grid node' and 'grid link' as roles or additional classifications for 'grid components'
+				* Example: A substation is an electricity grid component with the grid node role. A power line is an electricity grid component with the grid link role. A substation contains one or more transformers; a transformer is also an electricity grid component with the grid node role.
+		* The term switchyard is also used in German and has a different meaning
+			* possible solution: use language tags (with countries, e.g. en-US and en-UK) for alternative labels
+			* possible solution: use comment or usage note to add details about which country/language uses which term for an entity
+		* Possible restructure for "grid node" and "grid component link"
+			* Grid Component (The Material): The physical entity (e.g., a 110kV Cable, Substation).
+				* electricity grid component
+				* gas grid component
+				* heating grid component
+			* OEO:grid component role (The Function):  https://openenergyplatform.org/ontology/oeo/OEO_00410067
+				* Link Role: Assigned to components that provide a path between points.
+				* Node Role: Assigned to components where paths converge.
+			* existing class switchyard should be removed
+			* existing classes grid node and grid link should be modeled as roles
+			* Theoretical basis for implementing topology: https://www.sciencedirect.com/science/article/pii/S0169023X96000158 
+
+not discussed
+	* obsoletion of has energy input/output of artificial objects [MS]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2190
+		* But with the axioms added in #2053 / #2120 we've got a pattern:
+			* 'energy transformation process' 'has participant' some 'artificial object
+			* 'energy transformation process' ('has occurrent part' some ('energy increase' and ('positively regulates characteristic' some 'energy')))
+			* 'energy transformation process' ('has occurrent part' some ('energy decrease' and ('negatively regulates characteristic' some 'energy')))
+		* The participating artificial object is at least indirectly connected to the increase/decrease of energy. The question is whether this is enough...
+
+	* heating / cooling degree days [MS] (next meeting)
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1397
+
+Collection of Tasks:
+	* Document discussion and idea in issue @LH 
+

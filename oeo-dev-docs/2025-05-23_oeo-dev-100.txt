@@ -1,0 +1,79 @@
+OEO Developer Meeting #100
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-99
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-100
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-101
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 2025-05-23
+Participants:
+	* Moderator: MS
+	* Main reporter:
+	* Next meeting organiser:
+	* Developers with affiliation:
+		* Ludwig (RLI)
+		* Amanda (OFFIS)
+		* Jan Sören (OFFIS)
+		* Anis (KIT/HMC)
+		* Eugenio (DLR)
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Announcement
+	* 100th oeo-dev meeting!
+		* History of oeo-dev-meetings: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+		* https://www.linkedin.com/posts/reiner-lemoine-institut-ggmbh_daten-energieforschung-ontologie-activity-7326576866079744001-jH_x?rcm=ACoAADI5YlABnH4yYKwPtcrWDr0prjOaMaywDuA
+		* https://mastodon.social/@RL_Institut@wisskomm.social/114477793509152481
+	* In 2 weeks "happy 5th birthday OEO" 11.6.25
+Organisational
+	* Planning next oeo-dev meeting in presence, maybe together with OEO FOundry workshop
+		* 27.10, 28.10 in Oldenburg, ~10 participants
+		* one day for OEO Foundry meeting, one day for oeo-dev meeting
+		* Location: OFFIS, Room U64 (Escherweg 2, 26121 Oldenburg)
+	* Umbau der IRIs auf https://openenergyplatform.org abgeschlossen
+		* geht mit dem nächsten Release in den main branch
+		* haben alle ihre protege settings angepasst?
+		* CI check, um ggf alte IRIs zu detektieren?
+			* ja wäre gut. EA versucht es mit SPRQL und Robot, sonst CoH, 
+	* LH: oeo user meeting am 13.06.
+		* Einladung am 26.5 rausschicken
+	* use case doku in einem der nächsten meetings
+Release
+	* Release 2.8.0 scheduled for 2025-05-28
+		* https://github.com/OpenEnergyPlatform/ontology/releases
+		* who can support/review? CoH, AK
+OEO Classes
+	* How FAIR is OEO? [MS]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2062
+		* F1 ist erfüllt (LH)
+			* globally unique: ja!
+			* persistent? funktioniert, solange die Community besteht, eigene Workflows
+		* F2: "rich metadata" auf oeo metadaten beziehen, nicht auf oemetadata, dann erfüllt
+		* F4: ja
+			* fairsharing
+			* tib terminology services
+			* https://lov.linkeddata.es/dataset/lov ?? nicht verlinkt @LH
+			* ...
+		* A2: erfüllt, da termtracker, issues etc bestehen bleiben, auch wenn ein Teil (zb Klasse) der OEO gelöscht wird
+		* I2: ja (teilweise): BFO und andere meta-meta-daten werden genutzt
+		* R1: ist datenspezifisch, aber passt auch auf OEO/ontologien
+		* OEO ist mehr als FAIR und open, dazu: collaborativ, teaching materials
+			* R1.3: BFO, owl
+	* oeo-co-sim [JS,?]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2071
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2072
+		* JS will create meta issue to give an overview (maybe with screenshot of or link to conceptboard, which is used for discussion in NFDI4Energy)
+		* simulation model as numerical computer model can be used for oeo-co-sim
+		* design patterns? (simulation model was modeled as sub-class of simulation component - how to implement with the already existing simulation model class?)
+		* in nächten meetings weiter verfolgen
+	* fossil fuels [EA, MS] --> next meeting
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1958
+		* can we solve some of the open questions?
+
+OEKG
+Other Topics
+
+Collection of Tasks:
+	* Add something @A

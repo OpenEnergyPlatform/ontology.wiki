@@ -1,0 +1,88 @@
+OEO Developer Meeting #112
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-111
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-112
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-113
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 2025-12-05
+Participants:
+	* Moderator:
+	* Main reporter:
+	* Next meeting organiser:
+	* Developers with affiliation:
+		* Uwe (KIT)
+		* MS (UOS)
+		* Björn (UOS)
+		* Amanda (OFFIS)
+		* Jan (OFFIS)
+		* Ludwig (RLI)
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Announcement
+	* CEPO ist im production online!
+		* https://github.com/OpenEnergyPlatform/ClimateEnergyPolicyOntology
+
+Release
+	* Release 2.10.0 scheduled for 2025-12-10
+		* https://github.com/OpenEnergyPlatform/ontology/discussions/2131
+		* Release team: CHK, LH, MS
+			* OTO und CEPO
+		* Open PRs:
+			* https://github.com/OpenEnergyPlatform/ontology/pull/2158 ✔️
+			* https://github.com/OpenEnergyPlatform/ontology/pull/2120✔️
+
+OEO Classes
+	* oeo.owl release artifact
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2150
+			* Add oeo-full.owl seperatly to release artifact✔️
+
+	* add dcterm:creator annotation
+		* for displaying at TS: https://terminology.tib.eu/ts/ontologies/oeo?lang=en
+			* OEO Developer Group  Team <https://github.com/OpenEnergyPlatform/ontology/blob/master/CITATION.cff>
+			* Todo: Roman nach Format fragen und dann in oeo.omn -- am besten noch vor dem Release
+			* https://github.com/OpenEnergyPlatform/ontology/issues/1571
+				* solved by #2178✔️
+
+	* substation / switchyard [AW]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1975
+		* we have electricity grid
+		* we have energy distribution function and energy transmission function
+		* ideas:
+			* distribution grid = electricity grid and has energy distribution function
+			* transmission grid = electricity grid and has energy transmission function
+			* transmission substation = substation connected to transmission grid
+			* distribution substation = substation that connects transmission grid to distribution grid
+		* todos:
+			* define substation, switchyard as subclass/alternative label/something else?
+			* define disctribution and transmission grid
+			* then plan next steps, e.g. another meeting
+
+	* long term scenario ontology [FP]
+		* Infrastructure #2151
+			* add examples
+			* import infrastructure and infrastructure role from CCO
+
+		* overhead line #2154 (continue next meeting)
+			* we have to redefine powerline: see energy transfer function
+			* is there a label we can use that's more specific for transportation/vehicle power, versus distribution grid lines? In English, both are "overhead line" or "conductor" with the use case/context telling you whether it's for power distribution or for transportation. Different terms in German?
+
+		* AC power line (next meeting)
+			* https://github.com/OpenEnergyPlatform/ontology/issues/2163
+			* overhead line
+
+	* heating / cooling degree days [MS] (next meeting)
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1397
+
+
+OEKG
+Other Topics
+
+Collection of Tasks:
+	* Update the build file to get oeo-full.owl seperatly  @BG
+	* Create isse for OEO Creator in TIB TS @LH
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1571
+		* Update send to TIB using the contact form

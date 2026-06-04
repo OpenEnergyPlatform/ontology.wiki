@@ -1,0 +1,72 @@
+OEO Developer Meeting #116
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-115
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-116
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-117
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 27.02.2026
+Participants:
+	* Moderator: MS
+	* Main reporter: 
+	* Next meeting organiser:
+	* Developers with affiliation:
+		* Ludwig (RLI)
+		* Norman Zielke (RLI)
+		* Björn (UOS)
+		* Mirjam (UOS)
+		* Ahlem (DLR)
+		* Jan (OFFIS)
+		* Carsten (DLR)
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Announcement
+
+Organisational
+	* Technoportal: offers a tool to add projects
+		* https://technoportal.hevs.ch/ontologies/OEO
+		* https://technoportal.hevs.ch/projects/new
+	* Feedback an Jonas: OEO viewer, entity search und entity viewer auf der OEP
+		* still a problem with emission certificate price etc, also on TIB-TS,
+		* "also appears in" in the search page: links do not work
+		* viewer page: in graph view, on the left side there is much white space where the hierarchy could be displayed
+		* in general: scrolling is difficult because one scrolls in the small window and not the overall page
+		* search page: there is no hierarchy, only the parent class. 
+	* OEMetadata Module - Energy Systems
+		* https://github.com/OpenEnergyPlatform/oemetadata/blob/feature-296-v210/oemetadata/v2/v21/metadata_key_description.md?plain=1#L179-L188
+		* supplyTechnologies (Energy transformation)
+			* (Solar, Wind, Biomass, Biogas, Geo, ST, other) [oeo:OEO_00020003 energy transformation](https://openenergyplatform.org/ontology/oeo/OEO_00020003)
+			* (Solar, Wind, Biomass) OEO:energy technology [https://openenergyplatform.org/ontology/oeo/OEO_00020267]
+		* storageTechnologies
+		* supplyGrid
+		* finalEnergyCarrier
+		* demandSectors
+
+Release
+	* Review of open PRs
+		* Joint review: https://github.com/OpenEnergyPlatform/ontology/pull/2125
+			* label "simularion scenario" is confusing, because it is not a scenario in the oeo:scenario sense, ddd a comment 
+			* add "simulation scenario" as alternative label; primary label: simulation plan specification
+	* Release 2.11.0 scheduled for beginning of march 2026 (4.3.26)
+		* https://github.com/OpenEnergyPlatform/ontology/releases
+		* Release team: LH, AW, MS, BG
+
+OEO Classes
+	* Check OEO for ENERO Compliance
+	* Review of open PRs
+	* Simulation Component etc [JS]
+		* Hardware -> rename to electronic hardware (kein Werkzeuge)
+		* oeo-co-sim -> remove file
+		* represents - discuss next meeting
+	* Topics from DLR/Ahlem
+		* Business as usual scenario https://github.com/OpenEnergyPlatform/ontology/issues/2200
+			* add as alternative term to WEM?
+		* Vehicle kilometer https://github.com/OpenEnergyPlatform/ontology/issues/2175
+			* Definition proposal: Unit of measurement representing the movement of a type of vehicle over one kilometre e.g. 
+			* There is already: Vehicle-kilometre is a transport performance unit for the accumulated transport distance of the used vehicles themselves where one vehicle-kilometre equals the transport distance of 1 km for one vehicle. https://openenergyplatform.org/ontology/oeo/OEO_00320061
+			* See: https://github.com/OpenEnergyPlatform/ontology/issues/1375
+
+Other Topics

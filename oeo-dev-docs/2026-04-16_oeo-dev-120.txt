@@ -1,0 +1,141 @@
+OEO Developer Meeting #120
+OEO-DEV in Presence - Online/Hybrid will be announced
+Date: 16./17.04.2026
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-119
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-120
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-121
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Participants:
+	* Moderator: 
+	* Main reporter:
+	* Next meeting organiser:
+	* Developers with affiliation:
+		*  JS, AW, LH, MS
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+	* Mittagessen bei "Kartoffelbox"
+		* https://www.eat-green-berlin.de/speisekarte
+		* Wird um 12:00 geholt, hier bitte eintragen
+			* Ludwig: Balkan Wrap
+			* Amanda: Falafel Paprika Bowl
+			* Jan: Quinoa Green Bowl
+			* Mirjam: Soulfood Bowl
+	* Start Donnerstag gegen 11:00 Uhr
+		* 11:00 Organisation/Koordination, Vorbereitung OEO-SC
+		* 12:00 Mittagspause
+		* 13:00-13:30 OEO-SC
+		* 13:30-14:15 Keynote DLR/OTO
+		* 14:30 Fototermin am RLI
+		* 14:45
+
+			* OEMetadaten 2.1 -- ontology terms
+				* Beispiele für SKOS mappings
+				* https://www.w3.org/TR/skos-reference/#mapping
+				* exact match: "climate system": OEO_00020252 and ENVO_01001364
+				* close match: "energy": OEO and ENVO
+			* Stand der Simulationsszenarien @Jan Sören
+				* cco:material artifact and oeo:artificial object (last oeo dev meeting)
+				* simulation component (represents and controls)
+			* Austausch mit DLR ontology meeting, ggf Impulsvortrag
+				* Questions/comments from DLR:
+					* Are there any industry members of ENERO, or just scientific?
+					* Idea of doing a combined developer/user meeting for the OEO (perhaps one big event a year will get more attention/attendance than frequent events)
+					* How are German translations handled in the OEO?
+					* How is consensus reached for alterations to the OEO?
+				* internationalization - how to get additional developers from outside Germany? Any advice from DLR?
+					* international task force working on the wind energy ontology
+					* most likely to find developers among the users of the ontology (greater motivation to contribute than developers who don't use the ontology)
+				* OEO Documentation
+					* Use-cases beschreiben
+
+	* Ende Freitag nachmittag
+	* Mittagessen? Abendessen?
+	* Topics:
+		* Diskussion über OEO-DEV-Meetings
+			* Kleingruppen und Methoden
+			* Teilnehmende, EntwicklerInnen, DEV + Rollen
+			* OEO-User-Meeting (NZ + LH)
+				* Ein großes OEO-USER im Jahr vor Ort
+		* Fokus auf "Klassenprobleme" lösen
+			* Use cases dokumentieren!
+				* https://github.com/OpenEnergyPlatform/ontology/issues/2039
+				* mkdocs doku
+		* has energy participant
+			* https://excalidraw.com/#json=Be3W829QkFp2fbP2lPg65,vkuAEV2lGRX9raNrivDXTg
+			* https://github.com/OpenEnergyPlatform/ontology/issues/2190
+
+			* Vorgehen
+	1.  Two property chains 
+		1.1. https://github.com/OpenEnergyPlatform/ontology/pull/2232
+		1.2. Domain (Start) -> Range (Ziel)
+	2. Alle Klassen durchgehen (has energy input and output und subproperties)
+		2.1. in oeo-physical
+			2.1.1. remove property
+			2.1.2. update term tracker
+			2.1.3. check tags and definition
+			2.1.4. update changelog in PR
+			2.1.5. commit pull push
+		2.2. in den anderen modules
+object properties deprecaten
+
+	* Changelog best practice
+    https://github.com/OpenEnergyPlatform/climate-energy-policy-ontology/blob/develop/CHANGELOG.md
+Added
+	* Class `moratorium` (#2232)
+	* Object property `decreases energy` (#2232)
+	* Annotation property `something` (#2232)
+Changed
+	* Class label `moratoria to ban` (#2232)
+	* Add editor note to `technology standard` (#2232)
+	* Add axiom to `performance standard` (#2232)
+
+
+From oeo-dev 118:
+	* Has energy participant & co
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2190
+		* goal: remove 'has energy participant' (relation between artificial object and energy in processes)
+		* schema for processes
+			* energy transformation process 
+				* has participant some artificial object
+				* increases some energy
+				* process decreases some energy
+			* relation between artificial object and energy in the respective process??
+
+Für LinkedIn: 
+Dabei geht es um die Beschreibung des Zusammenhanges von Energieerzeugungseinheiten und deren Prozessen zur Energieerzeug bzw. -Umwandlung („has_relation“ between „artificial object“ and „energy“ in „processes“).
+Herausforderung ist die Abstraktion der unterschiedlichen konkreten Technologien zu allgemeingültigen und wiederverwendbaren Konzepten.  Ziel ist die anschließende Anwendung auf Erneuerbare Energien und Kraftwerksprozesse.
+Diese Oberklassen von Relationen werden auch Superproperty genannt und spiele eine zentrale Rolle in der Ontologieentwicklung.
+
+
+Collection of Tasks:
+- Readme.md -> .rst
+- PR template
+	- Changelog examples
+	- Part of:
+- Nuclear electric hydrogen (opened issue #2235 for this)
+	- als alt. terms
+- Alle processes einmal überprüfen
+- PV panel label (opened issue #2234 for this)
+	- alternative label
+- electricity gain process: add subprocesses with energy axioms and relate to technologies because for some technologies we removed the "has energy input/outpu" (geothermal power technology, photovoltaic technology)
+- has participant
+- electrolytic hydrogen & subclasses: how to relate to a process and energy?
+- definition source
+	- Wikipedia articles with version number
+- turbine Klasse hat keinen passenden process (turbine energy output is rotational energy
+- thermo-chemical heat storage object
+	- 'participates in' some 'chemical reaction', 'has function' some 'thermal energy storage function', 'thermal energy storage function' 'is realized in' some 'energy transformation' => thermochemical heat storage object does not directly participate in energy transformation. Is this correct, or should we change it?
+- artificial objects with 'has energy output' some 'waste thermal energy':
+	- These entities don't currently have any axioms about participating in any processes. If we're removing the 'has energy output' property, we should check what alternative axioms are needed to model these relations. Some of the affected classes are:
+		- data center
+		- hardware
+		- sewage plant
+		- solar receiving object
+		- vehicle
+- solar radiation receiving surface: removed axiom to solar energy. idea: create relation to solar radiation
+- energy transformation unit has energy output some thermal waste energy

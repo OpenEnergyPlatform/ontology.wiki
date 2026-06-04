@@ -1,0 +1,79 @@
+OEO Developer Meeting #105
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-104
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-105
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-106
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 2025-08-29
+Participants:
+	* Moderator: MS (UOS)
+	* Main reporter: EA
+	* Next meeting organiser:
+	* Developers with affiliation:
+		* LH (RLI) 
+		* JS (OFFIS)
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Announcement
+	* No Meeting last week due to vacations
+	* OEO-user meeting #2 (last week)
+		* mehr externe user!
+		* weniger developer-Themen
+		* nächstes Meeting: 2025-10-17
+		* Themen: Datenannotation
+		* Use-Case-Formular: Template vorbereiten [LH]
+	* OEO-SC meeting (last week)
+	* CORDI conference
+		* Paneldiscussion zu semantic technologies and RDM (5-Minuten-Präsentation von JS zu Entwicklung der co-simulation ontology in OEO)
+		* NFDI core ontology (https://zenodo.org/records/16736115 / https://ise-fizkarlsruhe.github.io/nfdicore/docs/ontology/)
+			* data item / dataset
+			* data handling processes
+		* riesige chaotische Postersession
+	* Kick-Off Meeting TS4NFDI
+		* Eigenen TS oder TIB-TS
+		* https://github.com/ts4nfdi/terminology-service-suite/issues/284
+		* Weniger Eigentwicklungen auf der OEP
+Organisational
+	* State of open tasks from last meeting
+	* Protocol for recording ontology suggestions from external to Github repo [AW]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2114
+	* Do we need our own terminology service?
+		* All the features we need are in the TIB terminology service. 
+			* Missing feature: Inferred hierarchy.
+Release
+	* Release 2.9.0 scheduled for 2025-10-01
+		* https://github.com/OpenEnergyPlatform/ontology/releases
+		* Release team: MS, JS, EA, 1. Oktober 10:30
+		* ToDos: finish open PRs @MS
+		* are there urgent topics to be included?
+			* battery technologies @EA
+OEO Classes
+	* New scenario subclasses [FP, MS]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2099
+		* Discuss scenario subclasses
+		* If agreement, we can do a hands-on session and do the full development workflow (implementation, review, merge)
+			* energy carrier scenario: definition proposal: An energy carrier scenario is an explorative scenario that investigates future system states with the focus on a specific energy carrier in the demand sectors.
+				* energy carrier oder besser technologies?
+				* warum demand sector? lieber offen lassen
+				* muss es ein exploratives scenario sein? - eher eigene klasse
+			* green molecules ist noch nicht in der OEO, green hydrogen ist drin als alternative term
+		- scenario selber mit alternative term "future scenario" oder "long term scenario"
+	* ICT technology [AW, SF]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2040
+		* was genau ist mit ICT gemeint, use case?
+	* Hygiene Tests: state? [EA]
+		* Not advanced much, PR https://github.com/OpenEnergyPlatform/ontology/pull/2113
+	* Missing subcategories  of fuels
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1958
+
+
+OEKG
+Other Topics
+
+Collection of Tasks:
+	* Find a date to talk to GEM (from 22.9.) @LH
+	* 

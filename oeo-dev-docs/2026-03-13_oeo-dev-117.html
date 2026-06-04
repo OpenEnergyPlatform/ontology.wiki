@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>oeo-dev-117</title>
+<meta name="generator" content="Etherpad"/>
+<meta name="author" content="Etherpad"/>
+<meta name="changedby" content="Etherpad"/>
+<meta charset="utf-8"/>
+<style>
+ol {
+  counter-reset: item;
+}
+
+ol > li {
+  counter-increment: item;
+}
+
+ol ol > li {
+  display: block;
+}
+
+ol > li {
+  display: block;
+}
+
+ol > li:before {
+  content: counters(item, ".") ". ";
+}
+
+ol ol > li:before {
+  content: counters(item, ".") ". ";
+  margin-left: -20px;
+}
+
+ul.indent {
+  list-style-type: none;
+}
+
+
+</style>
+</head>
+<body>
+<strong>OEO Developer Meeting #117</strong><br><br><strong>Pads:</strong><br><ul class="bullet"><li>Notes from last meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;116" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-116</a></li><li>Pad to this meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;117" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-117</a></li><li>Pad for next meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;118" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-118</a></li><li>Pad template: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;oeo&#x2d;dev&#x2d;meeting&#x2d;etherpad&#x2d;template" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;oeo-dev-meeting-etherpad-template</a></ul><br><strong>Date: 13.03.2026</strong><br>Participants:<br>&nbsp;&nbsp;&nbsp; - Carsten Hoyer-Klick (DLR)<br>&nbsp;&nbsp;&nbsp; - Ludwig (RLI)<br>&nbsp;&nbsp;&nbsp; - Jan (OFFIS)<br>&nbsp;&nbsp;&nbsp; - Amanda (OFFIS)<br>&nbsp;&nbsp;&nbsp; - Norman (RLI)<br>&nbsp;&nbsp;&nbsp; - Bj&#246;rn (UOS)<br>&nbsp;&nbsp;&nbsp; - Mirjam (UOS)<br>&nbsp;&nbsp;&nbsp; - Uwe (KIT)<br><ul class="bullet"><li>Moderator:&nbsp;</li><li>Main reporter:</li><li>Next meeting organiser:</li><li>Developers with affiliation:<ul class="bullet"></ul></li></ul>Preparation:<br><ul class="bullet"><li>Read last protocol: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO&#x2d;developer&#x2d;meetings" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO-developer-meetings</a></li><li>Check issues for next release: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;milestones" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;milestones</a></li><li>Load software (GitHub, git, Prot&#233;g&#233;)</ul><br>Agenda:<br><em>Announcement</em><br><ul class="bullet"><li>OEMetadata 2.1 und review (LH)</li><li>Please revise, test and comment!<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;oemetadata&#x2F;blob&#x2F;feature&#x2d;296&#x2d;v210&#x2F;oemetadata&#x2F;v2&#x2F;v21&#x2F;template&#x2e;json" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;oemetadata&#x2F;blob&#x2F;feature-296-v210&#x2F;oemetadata&#x2F;v2&#x2F;v21&#x2F;template.json</a></li><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;oemetadata&#x2F;blob&#x2F;feature&#x2d;296&#x2d;v210&#x2F;oemetadata&#x2F;v2&#x2F;v21&#x2F;metadata&#x5f;key&#x5f;description&#x2e;md" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;oemetadata&#x2F;blob&#x2F;feature-296-v210&#x2F;oemetadata&#x2F;v2&#x2F;v21&#x2F;metadata_key_description.md</a></li><li>Ontology terms: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;oemetadata&#x2F;issues&#x2F;295" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;oemetadata&#x2F;issues&#x2F;295</a></li><li>OEMetadata Terms: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;oemetadata&#x2F;blob&#x2F;feature&#x2d;296&#x2d;v210&#x2F;oemetadata&#x2F;v2&#x2F;v21&#x2F;context&#x2e;json" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;oemetadata&#x2F;blob&#x2F;feature-296-v210&#x2F;oemetadata&#x2F;v2&#x2F;v21&#x2F;context.json</a></ul><li>Pr&#228;sentation IEA Wind Task 43 gestern (LH)<ul class="bullet"><li>IEA Ontologies<ul class="bullet"><li>Wind Domain Ontology (WEO) - figma board<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;WeDoWind&#x2F;wind&#x2d;energy&#x2d;ontology" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;WeDoWind&#x2F;wind-energy-ontology</a></li><li><a href="https&#x3a;&#x2F;&#x2F;community&#x2e;wedowind&#x2e;ch&#x2F;spaces&#x2F;17701604&#x2F;page" rel="noreferrer noopener">https:&#x2F;&#x2F;community.wedowind.ch&#x2F;spaces&#x2F;17701604&#x2F;page</a></ul><li>Wind Lidar Ontology<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;www&#x2e;mdpi&#x2e;com&#x2F;2072&#x2d;4292&#x2F;16&#x2F;11&#x2F;1982" rel="noreferrer noopener">https:&#x2F;&#x2F;www.mdpi.com&#x2F;2072-4292&#x2F;16&#x2F;11&#x2F;1982</a></li><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;IEAWindTask52&#x2F;Extract&#x2d;lidar&#x2d;ontology&#x2d;concepts" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;IEAWindTask52&#x2F;Extract-lidar-ontology-concepts</a></li><li><a href="https&#x3a;&#x2F;&#x2F;data&#x2e;windenergy&#x2e;dtu&#x2e;dk&#x2F;ontologies&#x2F;view&#x2F;ontolidar&#x2F;en&#x2F;" rel="noreferrer noopener">https:&#x2F;&#x2F;data.windenergy.dtu.dk&#x2F;ontologies&#x2F;view&#x2F;ontolidar&#x2F;en&#x2F;</a></ul><li>WindIO (Ontology) Schema<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;IEAWindSystems&#x2F;windIO&#x2F;blob&#x2F;main&#x2F;windIO&#x2F;schemas&#x2F;turbine&#x2F;turbine&#x5f;schema&#x2e;yaml" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;IEAWindSystems&#x2F;windIO&#x2F;blob&#x2F;main&#x2F;windIO&#x2F;schemas&#x2F;turbine&#x2F;turbine_schema.yaml</a></ul><li>Digital Twin Ontology<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;www&#x2e;sciencedirect&#x2e;com&#x2F;science&#x2F;article&#x2F;pii&#x2F;S0167739X23004739" rel="noreferrer noopener">https:&#x2F;&#x2F;www.sciencedirect.com&#x2F;science&#x2F;article&#x2F;pii&#x2F;S0167739X23004739</a></li><li><a href="https&#x3a;&#x2F;&#x2F;arxiv&#x2e;org&#x2F;abs&#x2F;2308&#x2e;15168" rel="noreferrer noopener">https:&#x2F;&#x2F;arxiv.org&#x2F;abs&#x2F;2308.15168</a></li><li><a href="https&#x3a;&#x2F;&#x2F;bim2twin&#x2e;eu&#x2F;wp&#x2d;content&#x2F;uploads&#x2F;2024&#x2F;01&#x2F;Ontologies&#x2d;and&#x2d;Building&#x2d;Digital&#x2d;Twins&#x2e;pdf" rel="noreferrer noopener">https:&#x2F;&#x2F;bim2twin.eu&#x2F;wp-content&#x2F;uploads&#x2F;2024&#x2F;01&#x2F;Ontologies-and-Building-Digital-Twins.pdf</a></ul><li>Blade Damage Taxonomy</li><li>WRA Data Template<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;IEA&#x2d;Task&#x2d;43&#x2F;digital&#x5f;wra&#x5f;data&#x5f;standard" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;IEA-Task-43&#x2F;digital_wra_data_standard</a></ul></li></ul></li></ul><li>TS4NFDI Workshop (MS)<ul class="bullet"><li>New Term Workflow</li><li>Mappings:&nbsp;<ul class="bullet"><li>terminology mapping: SSSOM&#x2F;SeMRA, JSKOS, OxO2</li><li>MSCR (schema crosswalks) <a href="https&#x3a;&#x2F;&#x2F;mscr&#x2d;release&#x2e;2&#x2e;rahtiapp&#x2e;fi&#x2F;personal&#x2F;schemas" rel="noreferrer noopener">https:&#x2F;&#x2F;mscr-release.2.rahtiapp.fi&#x2F;personal&#x2F;schemas</a></ul></li></ul><li>OTO Paper to be finalized.... &amp; Poster. Deadline March 31st.&nbsp;</ul><br><em>Organisational</em><br><ul class="bullet"><li>oeo-dev in presence<ul class="bullet"><li>16.-17.04., in Berlin (RLI)</li><li>Uhrzeit 12:00-17:00?</li><li>Wer nimmt teil? Ludwig, Mirjam, Amanda, Jan, Norman</li><li>Agenda: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;120" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-120</a></ul></li></ul><br><em>Release</em><br><ul class="bullet"><li>release 2.11.0 is out since 2026-03-04<ul class="bullet"><li>Revise Release Workflow<ul class="bullet"><li>GitHub -&gt; OEP -&gt; TS -&gt; OEO-Viewer</ul></li></ul></li></ul><br><em>OEO Classes</em><br><ul class="bullet"><li>simulation scenarios (NFDI4Energy)<ul class="bullet"><li>hardware simulation component represents material artifact ??</li><li>definition suggeriert &quot;interacts&quot;</li><li>(uses), has typical computation hardware</li><li>models</ul><li>oeo:artificial object und cco:material artifact -- gleich oder verschieden? mapping</ul><br><em>Other Topics</em><br><br>
+</body>
+</html>

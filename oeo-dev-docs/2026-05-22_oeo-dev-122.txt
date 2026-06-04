@@ -1,0 +1,70 @@
+OEO Developer Meeting #122
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-121
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-122
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-123
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 22.05.2026
+Participants:
+	* Moderator: 
+	* Main reporter:
+	* Next meeting organiser:
+	* Developers with affiliation:
+		* Ludwig (RLI)
+		* Norman (RLI)
+		* Björn (UOS)
+		* Eugenio(DLR)
+		* Jan (OFFIS)
+		* Ahlem Rhayem (DLR)
+		* Mirjam (UOS)
+		* Cannot attend because I have one day off this Friday (Uwe - KIT)
+		* Amanda (OFFIS)
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Announcement
+- Etherpads saven! [BG]
+	1. exporting them from etherpad
+	2. upload to wiki
+
+Organisational
+	* OEO-DEV-Live Nov 2026
+	https://nuudel.digitalcourage.de/PJvDBOeE4myrlokN
+		* ask SOFI @LH
+		* 16./17.11.2026 
+	* idea for next year: having a "oeo-dev retreat" in Spring 2027
+		* Lunch-to-Lunch, two nights
+		* End of february, 5-10 people
+		* discuss in detail in June
+
+Release
+	* New release 2.12.0 out!
+	* Next release planned for july.
+		* Ahlems issues
+		* Has energy participant #2190 follow up
+			* open ToDos from #120? (https://etherpad.wikimedia.org/p/oeo-dev-120)
+		* 1-2 co-sim issues
+		* ? issues from Finn ?
+
+OEO Classes
+	* Has energy participant #2190 follow up
+	* Economic Sector · Issue #2202 · OpenEnergyPlatform/ontology
+		* KI Summary: According to the IPCC, economic sectors are categorised as key areas of economic activity (such as Energy, Industry, Agriculture, Forestry and Other Land Use, Transport, and Buildings) that contribute significantly to global greenhouse gas (GHG) emissions and are central to climate change mitigation and adaptation efforts
+		* decision: 
+			* Economic sector division "classical brakedown of economic activity" / GEMET
+			* 3 sectors: primary, secondary, tertiary
+		* alignment with subsectors or children of the existing sectors in OEO --> do more research for the alignment
+	* Image Data Format · Issue #2205 · OpenEnergyPlatform/ontology
+		* decision: add formats as individuals for data format, but leave classification about files/formats etc out
+	* Add sub-classes of Data Set · Issue #2206 · OpenEnergyPlatform/ontology
+		* close issue?
+	* ProcessChain · Issue #2203 · OpenEnergyPlatform/ontology
+	* open ToDos from #120? (https://etherpad.wikimedia.org/p/oeo-dev-120)
+		* Relation between Artificial Object and energy
+			* Similar issue: https://github.com/CommonCoreOntology/CommonCoreOntologies/discussions/752 
+		* transfer open todos into new issue
+
+Other Topics

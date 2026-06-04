@@ -1,0 +1,91 @@
+OEO Developer Meeting #102
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-101
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-102
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-103
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 2025-06-20
+Participants:
+	* Moderator: Ludwig
+	* Main reporter: Anis
+	* Next meeting organiser: Anis - 2025-07-04
+	* Developers with affiliation:
+		* Amanda (OFFIS)
+		* Ludwig (RLI)
+		* Uwe (KIT); ich bin wegen anderen Terminen und Urlaub dann erst wieder am 15.8. dabei
+		* Anis (KIT)
+		* Jan Sören (OFFIS)
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Announcement
+	* OEO-User Meeting 27.6.2025
+Organisational
+	* NA
+Release
+	* Release was 3 weeks ago
+	* Release cycle is slow, adapt milestone
+	* https://github.com/OpenEnergyPlatform/ontology/milestones
+OEO Classes
+	* fossil fuels [EA, MS] 
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1958
+		* can we solve some of the open questions?
+		* Ludwig contacts the GEM people and asks for help
+
+	* CoSim Issues [JS]
+		* new meta issue: https://github.com/OpenEnergyPlatform/ontology/issues/2089
+		* new clean branch for co-sim module: https://github.com/OpenEnergyPlatform/ontology/pull/2090
+		* MS solved the conflict, JS checks and accepts
+
+	* OPEX and CAPEX [MS]
+	* Discuss and do hands on implementation, if we come to an agreement
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1972
+		* From meeting #99
+			* Capital expenditures (CAPEX) are costs for physical assets including things like acquisition and maintenance. The asset has to have a useful life of more than on year. It is calculated as (prior period Property, Plant and Equipment) - (current period Property, Plant and Equipment) + (current Depreciation)
+				* Investionskosten / (Verwaltungskosten, Services) invest_cost_fix
+				* Aus dem Gabler Wirtschaftslexikon: Abk. für engl. capital expenditures; mit den CAPEX oder auch CapEx werden Investitionsausgaben für längerfristige Anlagegüter bezeichnet, wie bspw. Maschinen, Gebäude, aber auch die Erstausrüstung, Ersatzteile, Rechnersysteme etc. Der CAPEX ist ein wichtiger Kennwert der Bilanz. Mit den CAPEX-Kosten erhöhen sich die bilanzierten Aktiva, die langfristig abgeschrieben werden. (https://wirtschaftslexikon.gabler.de/definition/capex-52700) 
+				* Abbildung in oemof: https://github.com/oemof/oemof-solph/blob/dev/docs/usage.rst#investment-optimisation
+				* https://oemof-solph.readthedocs.io/en/stable/optimization/dispatch_vs_invest.html#investment-optimization
+					* capex = 1000  # investment cost
+					* lifetime = 20  # life expectancy
+					* wacc = 0.05  # weighted average of capital cost
+					* epc = capex * (wacc * (1 + wacc) ** lifetime) / ((1 + wacc) ** lifetime - 1)
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1971
+		* From meeting #99
+			* Ongoing operational expenditures (OPEX) are costs for day-to-day operations (e.g. rent, wages) of a company not including whatever value is actually produced by said company.
+				* Betriebskosten / Laufende Kosten invest_cost_var
+				* Abk. für engl. operational expenditures. Im Gegensatz zu den Investitionsausgaben unter denen man längerfristige Anlagegüter fasst, beziehen sich die Betriebsausgaben auf die laufenden Ausgaben für einen funktionierenden operativen Geschäftsbetrieb. Unter die OPEX subsummiert man deshalb die Kosten für Rohstoffe, Betriebsstoffe, Personal, Leasing, Energie etc. Sie werden in voller Höhe bilanziert. (https://wirtschaftslexikon.gabler.de/definition/opex-52701)
+			* http://openenergy-platform.org/ontology/oeo/OEO_00020146
+			* http://openenergy-platform.org/ontology/oeo/OEO_00390051
+			* https://github.com/OpenEnergyPlatform/ontology/issues/891
+			* https://wirtschaftslexikon.gabler.de/definition/opex-52701
+
+		* OEO:investment cost : http://openenergy-platform.org/ontology/oeo/OEO_00020167
+			* Investment costs are costs of a long-term commitment of financial resources in tangible or intangible assets.
+			* https://wirtschaftslexikon.gabler.de/definition/opex-52700
+			* https://www.munich-business-school.de/l/bwl-lexikon/capex
+			* alternative label
+			* capital investment cost,fixed investment cost,investment
+			* Sum of fixed and variable costs for the investment
+			* -> CAPEX
+			* https://github.com/OpenEnergyPlatform/ontology/issues/1971
+		* New term: operational costs
+			* Operational costs are costs for operation and maintenance of assets or services within a defined period
+			* Ideen: laufende kosten, Betrieb, Wartung (Diskussion)
+			* Sum of fixed and variable costs for the operation and maintenance
+			* -> OPEX
+			* https://github.com/OpenEnergyPlatform/ontology/issues/1972
+			* https://wirtschaftslexikon.gabler.de/definition/opex-52701
+
+
+	* Make has energy participant obsolete (not discussed)
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2053
+OEKG
+Other Topics
+
+Collection of Tasks:
+	* Add something @A
+	* We missed this

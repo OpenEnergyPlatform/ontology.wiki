@@ -1,0 +1,63 @@
+OEO Developer Meeting #104
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-103
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-104
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-105
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 2025-07-18
+	Participants:
+	* Moderator:  EA
+	* Main reporter:
+	* Next meeting organiser:
+	* Developers with affiliation:
+		* Mirjam (UOS)
+		* Eugenio (DLR)
+		* Anis (KIT/HMC)
+		* Ludwig (RLI)
+		* Jan (OFFIS)
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Announcement
+	* Events, conferences, next meeting
+Organisational
+	* Open Tasks?
+	* Meetings in August
+Release
+	* Release 2.9.0 scheduled for 2025-10-01
+OEO Classes
+	* Hygiene Tests? [EA]
+		* We only have two automatic hygiene tests, adding more can make reviews faster.
+		* Our tests: https://github.com/OpenEnergyPlatform/ontology/tree/dev/tests/verify
+		* Examples:
+			* CCO: https://github.com/CommonCoreOntology/CommonCoreOntologies/tree/develop/.github/deployment/sparql
+				* alles in BFO-Hierarchie -- führt aktuell zu Problemen bei unit
+				* whitespaces bei annotations
+				* deprecated classes in axiomen finden
+				* duplicate definitions
+				* duplicate label
+				* englisch definitions
+				* inverse circularity
+				* subclass hierarchy not circular
+			* FIBO: https://github.com/edmcouncil/fibo/tree/master/etc/testing/hygiene_parameterized
+				* https://github.com/edmcouncil/fibo/blob/master/etc/testing/hygiene_parameterized/testHygiene_labels_single.sparql
+				* punning data/object properties
+			* Other Tests:
+				* Count all the issues that are missing a german label?
+				* 
+	* Co-Simulation Scenarios [JSS]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2089
+		* Discussion of https://github.com/OpenEnergyPlatform/ontology/issues/2071 (feedback as comments in conceptboard)
+	* Offene Issues
+OEKG
+Other Topics
+
+Collection of Tasks:
+	* Hygiene-Tests einbinden @EA
+	* OEO-Seiten auf der OEP @alle
+	* fossil fuels [EA, MS] 
+		* Ludwig contacts the GEM people and asks for help
+	* August oeo-dev: implementierten hands on

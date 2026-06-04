@@ -1,0 +1,110 @@
+OEO Developer Meeting #103
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-102
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-103
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-104
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 2025-07-04
+Participants:
+	* Moderator: Mirjam
+	* Main reporter:
+	* Next meeting organiser: Eugenio
+	* Developers with affiliation:
+		* Ludwig (RLI)
+		* Amanda (OFFIS)
+		* Jan (OFFIS)
+		* Eugenio (DLR)
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Announcement
+	* OEP gets new OEO viewer: Incubator TS4NFDI Terminology Service (NFDI4Energy) [LH]
+		* Ziel: im August einbauen, Ende September in den OEP Release
+		* Welche Ontologien? Maßstab: OEOFoundry Principles
+		* Inferierte Ansicht der Ontologien: eingeplant oder als feature request?
+			* Beispiel: Methan findet man nicht unter "energy carrier" sondern "portion of matter"
+			* Antwort: "Es wäre möglich beides Einzuladen bzw. das vorzuverarbeiten. In der OLS3 Version wurde es damals implizit gemacht wenn ein Reasoner bei der indizierung ausgewählt wurde."
+	* Überarbeitung der Seiten:
+			* Overview: https://openenergyplatform.org/ontology/
+			* OEO-SC: https://openenergyplatform.org/ontology/oeo-steering-committee/
+			* OEO-DEV: Fehlt
+			* https://openenergyplatform.github.io/organisation/family_community/contact/#developer-meetings
+			* Use-Cases tauchen auf
+			* Paper and citations
+	* FOIS 2025 in September
+Organisational
+	* Licence bug in Readme? @LH 
+		* https://github.com/OpenEnergyPlatform/ontology/pull/2096
+	* Report from first OEO-user meeting last week @LH 
+		* mehr Leute als erwartet (15), auch PtJ
+		* zukünftig ca. einmal im Monat
+		* Fazit: mehr use cases als gedacht
+		* Nächstes mal: Scenarien Bundles, Dataset annotation, SLE, SEDOS
+Release
+	* Release 2.9.0 scheduled for 2025-10-01
+		* regular release would be this week, next one in october
+		* last release in june, not much new stuff
+		* since OEP has troubles with new IRIs, current OEO version is not yet online (only TOEP)
+OEO Classes
+	* Open questions from last meeting:
+		* fossil fuels [EA, MS] 
+			* Ludwig contacts the GEM people and asks for help
+		* OPEX and CAPEX: what is the state here?
+			* kleine updates im Pad, aber noch nicht in github übertragen
+			* August: implementierten hands on
+
+	* Goal description, target description and objective specification [MS]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2097
+		* Ideas: 
+			* Either reclassify goal description to be a direct subclass of objective specification as well 
+				* what would be the process?
+			* or remove goal description due to it being similar to target description/objective specification (both even have the same German name attached to them: "Zielbeschreibung") and seemingly having no other use.
+		* Diskussion:
+			* beide behalten, aus sicht der policy ontology wichtig!
+			* google: goal = Langfristziel, objective = Kurzfristziel, messbar (AW: alles synonyme)
+			* target description: umbennenen in legal target description
+			* goal description: umbennenen in longterm goal description
+			* goal description: verschieben als Unterklasse von objective specification
+
+	* Definitions: voltage level [MS, CoH]
+		* https://github.com/OpenEnergyPlatform/ontology/pull/2042
+		* Idee: operational voltage level aus CHIO übernehmen
+				* https://dlr-ve-esy.github.io/charging-ontology/CHIO_00000091.html
+				* ggf performance specification aus CCO
+			* relation zu voltage level?
+		* voltage classification system: "A voltage classification system is an information content entity that categorizes the voltages that components of an electricity grid power system usually operate on, into different levels."
+		* electricity grid (OEO:00000143) oder power system (OEO:00360017)?
+			* An electricity grid is a supply grid that distributes electrical energy / electricity.
+			* A power system is an energy system covering the generation, transportation, distribution and consumption of electrical energy.
+			* Add: electricity grid part of some power system
+		* "A electricity grid voltage level is a quantity value reflecting the desired  normative voltage value that an electricity grid or electricity grid component is operating on."
+		* Inspiration: https://missioncriticalengineers.com/voltage-classifications/
+			* Voltage classifications are crucial because they determine system requirements, equipment standards, and safety protocols. These classifications serve as a framework that industries—ranging from utility networks to manufacturers—use to design systems and equipment in accordance with predetermined voltage levels. By standardizing voltage levels, it ensures that the systems operate safely, efficiently, and consistently across different applications and regions.
+			* add as comment and definition source for classification system
+
+	* Hygiene Tests? [EA]
+		* We only have two automatic hygiene tests, adding more can make reviews faster.
+		* Our tests: https://github.com/OpenEnergyPlatform/ontology/tree/dev/tests/verify
+		* Examples:
+			* CCO: https://github.com/CommonCoreOntology/CommonCoreOntologies/tree/develop/.github/deployment/sparql
+			* FIBO: https://github.com/edmcouncil/fibo/tree/master/etc/testing/hygiene_parameterized
+
+	* New scenario subclasses [FP]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2099
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2100
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2101
+
+OEKG
+Other Topics
+
+Collection of Tasks:
+	* OEO-Seiten auf der OEP @alle
+		* OEO-SC @Mirjam
+	* fossil fuels [EA, MS] 
+		* Ludwig contacts the GEM people and asks for help
+	* August oeo-dev: implementierten hands on
+	* goal description im issue dokumentieren und umsetzen @MS
+

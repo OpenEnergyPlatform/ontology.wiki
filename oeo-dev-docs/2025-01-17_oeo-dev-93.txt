@@ -1,0 +1,116 @@
+OEO Developer Meeting #93
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-92
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-93
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-94
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 2025-01-17
+Participants:
+	* Moderator: MS
+	* Main reporter: LH
+	* Next meeting organiser:
+	* Developers with affiliation: 
+		* Mirjam (UOS) 
+		* Amanda (OFFIS)
+		* Uwe (KIT)
+		* Ludwig (RLI)
+		* Jan (OFFIS)
+		* Eugenio (DLR)
+	* Next meetings and topics: 
+		* 2025-01-17: topics for 2025 / milestones
+		* 2025-01-31: 
+		* 2025-02-14: meeting in presence
+		* 2025-02-28:
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Announcement
+	* EMSUSTO. Interesse an einem weiteren JOWO Workshop zu Energie-Ontologien? FOIS 2025 in Catania/Sizilien im September -- dieses Jahr nicht, lieber 2026
+	* Einreichung bei der NFDI4Energy Conference, Rückmeldung kommt Ende Januar
+Organisational
+	* PR error wegen python version: ist gefixt, bestehende PRs müssen auf dev rebasen, dann ist das workflow script aktualisiert
+		* aktuell auf 3.13
+		* rest der OEFamily auf 3.10, aber keine dependencies mit OEO, daher ok.
+	* Collect topics and milestones for 2025:
+		* clean up quantity values
+		* prepare OEO for interoperability
+		* fix energy transformations and transfers, e.g. by MENO
+		* how can we achieve a more active development team?
+		* topics from projects:
+			* nfdi4energy
+			* sle
+			* sedos
+			* hmc
+			* others?
+		* Close and manage existing issues (LH)
+		* Zusammenfassungen der Diskussionen und Issues sind gut
+	* TS4NFDI
+		* Inkubator um die TSS in die OEP zu integrieren
+		* cooler, schönerer Viewer :)
+	* OEMetadata 2.0
+		* context.json
+		* https://github.com/OpenEnergyPlatform/oemetadata/blob/feature-232-extend-context/metadata/v2/v20/context.json
+		* Review: https://github.com/OpenEnergyPlatform/oemetadata/pull/234
+	* OEO-dev in presence - 13./14.02. Treffen am DLR
+		* wer nimmt teil?
+			* LH
+			* MS
+			* CHK, evtl weitere von OTO/DLR
+			* EA
+			* AW?
+			* CH, LG
+			* noch mal über OEO-DEV einladen
+		* Themen
+			* OEO und OTO
+			* MENO
+			* CCO
+			* ontology mapping
+			* community building
+			* Start: 9:30
+Release
+	* Release 2.7.0 scheduled for 2025-03-03  (monday)
+		* https://github.com/OpenEnergyPlatform/ontology/releases
+		* Release team
+		* Test updated automated release workflow!
+		* stale PRs:
+			* https://github.com/OpenEnergyPlatform/ontology/pull/1525
+			* https://github.com/OpenEnergyPlatform/ontology/pull/1888
+				* vor dem nächsten Release oeo-tools rebasen und dann PR mergen
+OEO Classes
+	* Technology [EA]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1979
+		* Doppelstruktur Technologie und artifitial object
+		* technology 'is about' some ('artificial object' and ('participates in' some 'carbon capture and storage'))
+			* participates in müsste sowieso has participant sein, siehe offenes Issue
+			* EA macht Beispielimplementation https://github.com/OpenEnergyPlatform/ontology/issues/1350
+			* Thema fürs oeo-dev in Berlin
+			* gibts schon was in CCO?
+	* https://github.com/OpenEnergyPlatform/ontology/issues/1998
+		* multi-criteria decision analysis (MCDA) is a methodology to help with decision making by defining goals, priorities and weights.
+			* LH und EA geben die Frage an entsprechende Teams weiter
+			* künftig für alle Methoden Paper dois angeben
+	* Volatage levels and grid components:
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1960
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1975
+		* summary and decision preparation:
+			* grid components: roles of artificial objects, part of electricity systems
+			* electricity transmission/distribution systems: roles (or functions?) of grids/systems "network level"
+			* voltage (range) level: "properties", i.e. bfo:qualities, of grids/systems/grid components
+				* Unterscheidung: physikalisch sind es ranges, in der ESM werden aber feste Werte modelliert
+		* Netzebene (bezogen alle Netze eines voltage level): ?
+		* Add IEC terminology as synonyms
+		* questions: 
+			* is the electricity distribution system the same as the electricity distribution grid? Or is the grid part of the system?
+				* system part of system, grid part of grid, Abgrenzung system - grid, oder synonyme?
+				* grid beinhaltet nur grid einer ebene, system beinhaltet auch die substations etc,
+			* transformer etc tbd in a second step
+			* Netzebenen (hoch, höchst, ebene 1-7 etc.) auch im nächsten Schritt
+		* MS: bereitet PR vor
+OEKG
+Other Topics
+
+Collection of Tasks:
+	* Add something @A               

@@ -1,0 +1,93 @@
+OEO Developer Meeting #107
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-106
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-107
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-108
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 2025-10-10
+Participants:
+	* Moderator: Mirjam
+	* Main reporter:
+	* Next meeting organiser:
+	* Developers with affiliation:
+		* Amanda (OFFIS)
+		* Mirjam (UOS)
+		* Uwe (KIT)
+		* Björn (UOS)
+		* Norman (RLI)
+		* Carsten (DLR)
+		* Ludwig (RLI)
+		* Jan Sören (OFFIS)
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Announcement
+	* 
+Organisational
+	* OEO-dev in Oldenburg: 2025-10-27/28
+		* Set major topics for agenda and time table
+		* https://etherpad.wikimedia.org/p/oeo-dev-109
+		* 27.10 - 9:00 start
+	* Rollen
+		* Domain experts (Energy system modelling, others?)
+		* Experts on formal ontologies
+		* Other roles?
+		* Roles in OEO Github repo
+			* https://github.com/orgs/OpenEnergyPlatform/teams/oeo-dev
+			* Restructure teams and add Pad with people and topics
+
+Release
+	* Release 2.9.0  done on 2025-10-01 by EA, JS and MS
+	* Release 2.10.0 is planned for beginning of december
+
+OEO Classes
+	* Hands-on: review PR #2125 [MS, JS]
+		* https://github.com/OpenEnergyPlatform/ontology/pull/2125
+		* https://github.com/OpenEnergyPlatform/ontology/wiki/Pull-request-workflow#reviewer-guide-check-changes-introduced-by-a-pull-request
+	* Protocol for recording ontology suggestions from external to Github repo [AW]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2114
+		* guidance for how to handle ontology suggestions from non-developers: what questions to ask to get enough information to formulate a detailed Github issue that can be acted on?
+		* update the template for creating a Github issue to include more guidance?
+		* AW to draft a possible template/checklist/protocol for review in a later meeting
+		* MS: look for past issue with discussion with externals
+	* review: implementation der energy transformation subclasses [MS]
+		* https://github.com/OpenEnergyPlatform/ontology/pull/2120
+	* check onotologies on sustainability:  [MS]
+		* Sustainability Core Ontology (SCO)
+		* Sustainable Development Goals Interface Ontology (SDGIO)
+		* Sustainable Met Systems Ontology (SuMSO)
+		* Sustainable Development and Climate (SDC) Ontology. 
+	* "Extreme Event Scenario" as a new term in the OEO [FP, MS]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2100
+		* Proposal: "An extreme event scenario is an explorative scenario that investigates the impact of extreme events such as conflict, force of nature, supply chain disruption or other unforeseen events on the energy system and the energy transition."
+		* Beispiele als comment: "Extreme events could be, e.g. conflict, force of nature, supply chain disruption."
+		* Alternative label: black swan scenario
+		* bessers label: "system disruptive event"? - extremely positive scenario
+			* risk ontology (Greta Adamo): gibt es was, was wir wiederverwenden können?
+	* OPEX and CAPEX [MS]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1972
+		* From meeting #99
+			* Capital expenditures (CAPEX) are costs for physical assets including things like acquisition and maintenance. The asset has to have a useful life of more than on year. It is calculated as (prior period Property, Plant and Equipment) - (current period Property, Plant and Equipment) + (current Depreciation)
+				* Investionskosten / (Verwaltungskosten, Services) invest_cost_fix
+				* Aus dem Gabler Wirtschaftslexikon: Abk. für engl. capital expenditures; mit den CAPEX oder auch CapEx werden Investitionsausgaben für längerfristige Anlagegüter bezeichnet, wie bspw. Maschinen, Gebäude, aber auch die Erstausrüstung, Ersatzteile, Rechnersysteme etc. Der CAPEX ist ein wichtiger Kennwert der Bilanz. Mit den CAPEX-Kosten erhöhen sich die bilanzierten Aktiva, die langfristig abgeschrieben werden. (https://wirtschaftslexikon.gabler.de/definition/capex-52700) 
+				* Abbildung in oemof: https://github.com/oemof/oemof-solph/blob/dev/docs/usage.rst#investment-optimisation
+					* capex = 1000  # investment cost
+					* lifetime = 20  # life expectancy
+					* wacc = 0.05  # weighted average of capital cost
+					* epc = capex * (wacc * (1 + wacc) ** lifetime) / ((1 + wacc) ** lifetime - 1)
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1971
+		* From meeting #99
+			* Ongoing operational expenditures (OPEX) are costs for day-to-day operations (e.g. rent, wages) of a company not including whatever value is actually produced by said company.
+				* Betriebskosten / Laufende Kosten invest_cost_var
+				* Abk. für engl. operational expenditures. Im Gegensatz zu den Investitionsausgaben unter denen man längerfristige Anlagegüter fasst, beziehen sich die Betriebsausgaben auf die laufenden Ausgaben für einen funktionierenden operativen Geschäftsbetrieb. Unter die OPEX subsummiert man deshalb die Kosten für Rohstoffe, Betriebsstoffe, Personal, Leasing, Energie etc. Sie werden in voller Höhe bilanziert. (https://wirtschaftslexikon.gabler.de/definition/opex-52701)
+
+
+
+OEKG
+Other Topics
+
+Collection of Tasks:
+	* Add something @A

@@ -1,0 +1,207 @@
+OEO Developer Meeting #109
+MEETING IN PRESENCE IN OLDENBURG
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-108
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-109
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-110
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 2025-10-27/28
+Participants:
+	* Developers with affiliation:
+		* Eugenio
+		* Amanda
+		* Jan
+		* Björn
+		* Mirjam
+
+Preparation: Agenda
+
+	Mo 27.10. OEO-dev
+	9:00 Ankommen, Begrüßung [AW, MS]
+	Evaluation OEO-dev-Prozess und Rollen [MS] --> move to online meeting
+	9:15 energy transformation / transfer, has energy participant [MS] (2h)
+		* https://github.com/OpenEnergyPlatform/ontology/pull/2120
+		* Noticed that the pull request moves items around, consider adding a step to run robot during MRs
+		* TODO: OEO_00320064 "charging": 
+			* see issue https://github.com/OpenEnergyPlatform/ontology/issues/1622
+			* change label to "battery charging"
+			* definition: "Charging is an electrical energy transfer where the transferred energy is stored in a battery." Transfer and Transformation are two different terms in the ontology, and this term uses Transfer in the definition but has a Transformation axiom. This should be standardized. "Energetic conversion process" (MENO:01004) includes both transfer and transformation, could be used in definitions instead of Transfer or Transformation.
+		* TODO: create a design pattern
+		* todo: 
+			* MENO_01013 "energy decrease" and MENO_01014 "energy increase"
+				* Add axiom "('negatively regulates characteristic' some 'energy')" 
+				* Add axiom "('positively regulates characteristic' some 'energy')"
+				* https://github.com/OpenEnergyPlatform/ontology/issues/2137
+			* motion: energy increase of translational kinetic energy
+				* propulsion: exclude rotational energy: introduce translational kinetic energy
+				* https://github.com/OpenEnergyPlatform/ontology/issues/2136
+		* some axioms should be changed from "equivalent to" to "subclass of"
+			* TODOS: 
+				* electricity generation process
+					* rename to "electricity gain process"
+					* alternative label: electricity generation process
+					* add comment on why electricity transfer is inferred (matter of perspective)
+					* keep equivalence axiom
+				* same approach for heat generation process
+				* ToDo: solar energy transformation
+		* TODO: design pattern for heat generation process, waste heat concept, primary output vs side effects
+		* Consider creating a small module to model disjointness of transfer and transformation. Reason: adding disjointness in the main ontology may cause computing issues.
+	
+	12:00 Mittagspause
+	13:00 OEO viewer [JH, online]
+		* weird hierarchy
+			* cold start: make two axioms out of it. same for emission certificate price, greenhouse gas emission, startup speed TODO
+				* issue opened following discussion in this meeting: https://github.com/OpenEnergyPlatform/ontology/issues/2138
+		* TS4NFDI TSS Widgets are used now in the OEO Viewer and more could be added in the future (https://terminology.services.base4nfdi.de/tss/comp/latest/?path=/docs/overview--docs)
+			* entity info widget: which parameters? Discuss in one of the next online meetings
+		* Inferred hierarchy: oeo-closure has to be indexed in TIB OLS server before
+		* https://terminology.tib.eu/ts/ontologies/oeo 
+			* dc:creator oeo developer team, see also dc:contributor
+			* http://purl.org/dc/terms/creator
+		* confirm what properties are used throughout the OEO for entity definitions, labels, synonyms so that the viewer widgets can display all the correct information. Known properties: 
+				* definitions: IAO_0000115, IAO_0000600
+				* labels: rdfs:label
+				* synonyms: IAO_0000118
+	14:00 Co-simulation scenarios (https://github.com/OpenEnergyPlatform/ontology/issues/2089)  [JS] (2h)
+		* output creation objective
+			* it could live in oeo-model
+			* refer to output data in the label
+			* add two classes "output creation objective" and "output data creation objective" as subclass?
+		* hardware simulation interface: "A hardware simulation interface is a simulation model..." 
+			* is "simulation model" accurate, or is "part of a simulation model" better phrasing? Is something else required to be a full simulation model?
+			* may need a property for the relationship "X integrates Y", didn't find anything like this existing in the oeo. example: "Hardware Simulation Interface integrates Hardware"  (Maybe look into IoT ontologies)
+				* how to define "integration" in this sense? communicates with/connected to (OEO_00000526)?
+				* distinction between the hardware running the interface (generically dependent, e.g. a laptop) and the hardware the interface is connected to/communicating with (e.g. grid controller, heat pump)
+				* Does the integration happen in a process or in the description?
+		* simulation connection port
+			* rename to interface instead of port? (think about software interface (https://github.com/OpenEnergyPlatform/ontology/issues/2134))
+			* not really a "quality", revisit this definition (should be some generically dependant continuant)
+		* OEO todo: software interface should not be subclass of software / plan specification!!
+			* https://github.com/OpenEnergyPlatform/ontology/issues/2134
+		* On compatibility
+			* https://github.com/CommonCoreOntology/CommonCoreOntologies/issues/236
+			* "At first, Relational Quality seems like a good place for compatibility, but it seems like a very generic term that could either be narrowed or include new subclasses. Since one of the examples of relational quality is compatibility, it might be often mistaken for compatibility of personality. Perhaps 'Mechanical Compatibility' would be better. The other option is to say that there is a measurement, and that compatibility holds between two connectors which have been measured to be complimentary, though this starts to really get in the weeds, and one may have to start listing a large number of common connector types and which other types they are compatible with... which feeds into my opinion that the full representation of this idea should be in a domain extension (but I am open to other opinions)."  
+		* For message modification a software / adapter is needed and should be modeled as action specification, which contains the message modification functions.
+		* should the co-simulation ontology be part of the oeo-model module? or should it be its own new module? probably too small to be a separate module. to be discussed in a TA5 meeting and upcoming OEO dev meeting.
+	
+	15:30 Fossil fuels: https://github.com/OpenEnergyPlatform/ontology/issues/1958 [EA] (1h)
+	- The axioms of technology already combine plants, processes and their inputs
+		TODO: 
+		- Add agricultural waste fuel as parallel class to industrial waste fuel
+		- implement missing fossil fuel classes listed in the issue.
+		- rename and redefinie "uses" by "requires"
+		- Open an issue to improve the definition of uses
+			- Based on the one proposed in: https://github.com/CommonCoreOntology/CommonCoreOntologies/discussions/752
+			
+	16:00 bring CEPO to repo
+
+	17:00 unit (UO) ist nicht in der BFO-Hierarchie [MS] (1,5 -2h)
+	- issue opened following group discussion: https://github.com/OpenEnergyPlatform/ontology/issues/2135 
+
+	Di 28.10. OEO-dev / OEO Foundry
+	9:00 OEO Foundry
+			* Overview over principles and current discussions [MS, AW]
+				* https://github.com/OEOFoundry/OEOFoundry/discussions/27 Collaboration
+					* discussion documented in the github link above
+					* How to check compliance with this principle? This will be one of the more complicated ones to check. Require publication of collaborations, require listing of a contact email address somewhere?
+				* https://github.com/OEOFoundry/OEOFoundry/discussions/25 BFO
+					* use BFO 2020 (https://standards.iso.org/iso-iec/21838/-2/ed-1/en/) or BFO 2.0 (https://ncorwiki.buffalo.edu/index.php/Basic_Formal_Ontology_2.0)? OEO currently uses 2.0
+					* add links to the BFO versions, and to any recommended mid-level ontologies
+						* CCO: https://www.ontologyrepository.com/
+						* IAO: https://github.com/information-artifact-ontology/IAO
+						* MENO: https://github.com/stap-m/midlevel-energy-ontology
+						* SKOS: https://www.w3.org/2004/02/skos/
+				* TODO: the links to the ontologies on the Overview page go to github, not to the correct website pages. Update these links. DONE
+				* TODO: In the Naming principle, change "plain English text" to "plain text in the primary language of the ontology"
+			* Publication (NFDI4Energy Conference) [MS, AW]
+			* Preparation of 2nd OEOF Workshop (online, bringing candidate ontologies together) [MS, AW]
+				* goal: discuss principles with developers, look for feed-back, are there challenges for compliance, how can the principles be checked?
+				* should probably be prepared to present some existing methods/tools for checking foundry compliance, maybe to test out some of these tools with existing ontologies in this workshop
+				* first finish paper
+				* have meeting in december: 8, 9, 12, 15, 16, 17 10-12 a.m. TODO: send out invitiation and poll @MS
+				* candidate ontologies:
+					* CEPO
+					* OTO
+					* OEO and modules (side note: is the intention to check individual ontology modules for compliance with the OEOF principles, or to only check ontologies as a whole?)
+					* MENO
+					* WEO
+					* CHIO
+					* MUNO
+
+11:30 Design patterns / Annotation guidelines [MS, AW] (3-4h) Hands-on session?
+	- possible topics: 
+		- battery charging process
+		- co-simulation pattern
+		- time series annotation
+	examples
+		- oekg shape
+		- oeox
+		- task pattern: https://github.com/OpenEnergyPlatform/ontology/issues/1992
+		- muno example: https://github.com/stap-m/muno/blob/main/example/example.ttl.txt
+		- http://ontologydesignpatterns.org/index.php/Ontology_Design_Patterns_._org_(ODP)
+			http://ontologydesignpatterns.org/index.php/Submissions:Faceted_Classification_Scheme
+		- https://github.com/dlr-ve-esy/ev-vkg
+	- on time:
+		https://johnbeverley.com/blogic/2024/2/4/taking-time-seriously 
+    - create draw.io file and upload it
+	    - create shacle out of it
+
+12:30 Mittagessen
+		
+Continuing the design pattern topic after lunch
+- time series annotation
+	- user story: I have a time series data set, stored in a tabular format, and I want to apply annotations from the OEO to this data set.
+	- example datasets to consider: https://data.open-power-system-data.org/time_series/2020-10-06
+	- graphic in section 8 (use cases) https://www.sciencedirect.com/science/article/pii/S2666546821000288#sec0023
+	- important considerations for timestamps: are the values in the dataset snapshots at that exact moment, or aggregations of some variety (sum, average, etc) of the measurements taken between Time x and Time x-1?
+	- diagram made in diagrams.net
+
+	
+	Ende gegen 15:30
+	
+	Weitere Themen
+				* Alignment EMMO-OEO (Materialwissenschaft, ggf mit Material Digital abgleichen) [?]
+				* Sub-Ontologien zur Darstellung von Prozessen mit deren möglichen Teilnehmern, Parametern und Indikatoren (Variablen), etc. [?]
+				* Abgleich OEO / CEPO [SW, MS] --> oder eigener Termin, falls SW nicht kommt. --> plan a separate meeting for this topic
+				* Testing TIB Tool for consensus creation?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

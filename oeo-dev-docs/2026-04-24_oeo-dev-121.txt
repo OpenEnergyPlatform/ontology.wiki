@@ -1,0 +1,91 @@
+OEO Developer Meeting #121
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-120
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-121
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-122
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 24.04.2026
+Participants:
+	* Moderator: Jan
+	* Main reporter: 
+	* Next meeting organiser:
+	* Developers with affiliation:
+		* Amanda (OFFIS)
+		* Ludwig (RLI)
+		* Jan (OFFIS)
+		* Uwe (KIT)
+		* Björn (UOS)
+		* Ahlem Rhayem (DLR-DW)
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Announcement
+	* LinkedIn-Post
+		* https://www.linkedin.com/posts/ontology-openscience-data-ugcPost-7450796653877358592-rK-s
+	* summary of oeo-dev in Berlin (https://etherpad.wikimedia.org/p/oeo-dev-120)
+		* discussion of oeo-dev meetings
+			* organization of meeting to improve productivity: working in smaller groups?
+			* roles of participants
+		* oeo user meetings: one or two per year in person?
+		* OEO-SC (https://etherpad.wikimedia.org/p/OEO-SC)
+		* presentation of OEO/ENERGY and exchange with DLR ontology meeting 
+		* oeo documentation
+			* USERS.cff (https://github.com/OpenEnergyPlatform/ontology/pull/2231/changes)
+			* use cases: https://openenergyplatform.github.io/ontology/ (https://github.com/OpenEnergyPlatform/ontology/issues/2039) 
+		* OEMetadata
+			* Add SKOS mappings to ontology annotations
+		* has energy participant
+			* https://github.com/OpenEnergyPlatform/ontology/issues/2190
+			* https://excalidraw.com/#json=Be3W829QkFp2fbP2lPg65,vkuAEV2lGRX9raNrivDXTg
+			* added property chain (https://github.com/OpenEnergyPlatform/ontology/pull/2232)
+			* remove has energy input / output
+			* deprecate object properties
+
+
+Organisational
+	* next in-person meeting ~november: Osna, Hannover, Kassel
+		* https://nuudel.digitalcourage.de/PJvDBOeE4myrlokN
+		* lunch to lunch meeting
+		* location: SOFI, Göttingen?
+	* idea for next year: having a "oeo-dev retreat" in Spring 2027
+
+Release
+	* 04.05.2026, Release team: JS, EA, BG, MS
+	* Open PRs
+		* https://github.com/OpenEnergyPlatform/ontology/pull/2231
+		* https://github.com/OpenEnergyPlatform/ontology/pull/2233
+
+OEO Classes
+	* Nuclear electrolytic hydrogen [AW]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2235
+		* change main label
+		* which alternative labels??
+	* has energy participant beenden
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2190
+			* frequency control:
+				* "Frequency control is a process that regulates the electricity output of an artificial object to maintain the equilibrium between electricity supply and demand." 
+				* child class of "process" and sibling class of "transformation"
+				* 'has participant' some ('artificial object' and ('has energy output' some 'electrical energy'))
+				* What is the best way to remove this "has energy output" relation? 
+					* "increases energy" and "decreases energy" are both "A relation between an energy transformation process or energy transfer process (p) and a subtype of energy (e)" with a domain of "process" and a range of "energy". Frequency control is not currently defined as an energy transformation process or energy transfer process - it's just defined as a process. So, are "increases energy" and "decreases energy" appropriate properties to apply to "frequency control" with the existing definitions?
+		* alle Vorkommen beseitigt?
+		* PR reviewen
+		* nächste Schritte?
+	* offene ToDos von #120 (https://etherpad.wikimedia.org/p/oeo-dev-120)
+	* simulation scenarios [JS]
+		* cco:material artifact and oeo:artificial object (oeo-dev meeting #119)
+		* simulation component (represents and controls)
+			* use cco:represents to connect simulation hardware component and material artifact / artificial object
+			* second relation for control
+				* use "causally influences" from RO as parent object property for new "controls" object property?
+			* different roles for simulation hardware component for represents / controls relation?
+	* Image Data Format · Issue #2205 · OpenEnergyPlatform/ontology
+	* Add sub-classes of Data Set · Issue #2206 · OpenEnergyPlatform/ontology
+		* close issue?
+	* ProcessChain · Issue #2203 · OpenEnergyPlatform/ontology
+
+Other Topics
+

@@ -1,0 +1,99 @@
+OEO Developer Meeting #110
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-109
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-110
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-111
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 2025-11-07
+Participants:
+	* Moderator: Mirjam
+	* Main reporter:
+	* Next meeting organiser:
+	* Developers with affiliation:
+		* Ludwig (RLI)
+		* Amanda (OFFIS)
+		* Eugenio(DLR)
+		* Jan (OFFIS)
+		* Mirjam (UOS)
+		* Björn (UOS)
+		* Anis (KIT)
+		* Carsten (DLR)
+		* Uwe (KIT)
+	* Guests:
+		* Christian Jonsson (KUDO Software)
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Announcement
+	* Guests from Wind Energy Ontology join today
+	* Wrap-up from last oeo-dev in Oldenburg (27./28. october). Topics: https://etherpad.wikimedia.org/p/oeo-dev-109
+		* energy transformation / transfer, has energy participant
+		* OEO viewer
+		* Co-simulation scenarios
+		* Fossil fuels
+		* CEPO
+		* UO and oeo hierarchy: https://github.com/OpenEnergyPlatform/ontology/pull/2141
+		* OEO Foundry: new principles are ready, please take a look: https://oeofoundry.github.io/OEOFoundry/principles/
+	* NFDI4energy long term scenario ontology: Idea from FP and MS: create separate compact and reduced ontology for scenario annotation, esp. IAMC terminology, reuse from existing ontologies
+	* New ontology-related project DB4KWP (RLI, UOS)
+Organisational
+	* OEO-dev meetings:
+		* fridays 9:30 - 11:30
+Release
+	* Release 2.10.0 scheduled for 2025-12-10 9:00
+		* https://github.com/OpenEnergyPlatform/ontology/discussions/2131
+		* Release team: CHK, LH, MS
+OEO Classes
+	* Wind Energy Ontology
+		* related to IEA wind task 43, no ontologies exist so far
+		* Scope, current state of development
+			* plants, stakeholders, sites, hazards, processes, ICE
+			* small domain ontology and add specific modules
+				* e.g. components in an external module
+				* interface with rds standards
+			* governance also as community project
+			* planning, building and operation of wind farms
+			* development currently on figma board
+		* reuse from OEO:
+			* object vs object aggregates
+				* e.g. make wind farm, power plants object aggregate?
+					* wind farm: there are "wind farms" with only one turbine
+				* system / object aggregate or role ?
+					* system boundaries / flexible integration of components in systems
+					* technologies that connect sectors (systems) / heat pumps / vehicle-2-grid etc...
+					* paper by barry smith on material entities https://philpapers.org/archive/SMIOCM.pdf, lectures on systems engineering
+				* unit
+				* portion of matter subclasses: add label "portion of water", ...? discuss in another meeting
+
+OEKG
+Other Topics
+
+Collection of Tasks:
+	* Add something @A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

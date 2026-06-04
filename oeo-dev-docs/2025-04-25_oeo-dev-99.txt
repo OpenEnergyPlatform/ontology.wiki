@@ -1,0 +1,86 @@
+OEO Developer Meeting #99
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-98
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-99
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-100
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 2025-04-25
+Participants:
+	* Moderator: MS
+	* Main reporter:
+	* Next meeting organiser:
+	* Developers with affiliation: 
+		* Carsten Hoyer-Klick (DLR) 
+		* Amanda Wein (OFFIS)
+		* Mirjam (UOS)
+		* EA (DLR)
+		* Uwe Stucky (KIT)
+		* Ludwig Hülk (RLI)
+		* Jan Sören Schwarz (OFFIS)
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Announcement
+	* Events, conferences, next meeting
+	* OEP moves to OFFIS
+Organisational
+	* Template - Example Topic [Name] 
+		* https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+		* Note and comment
+Release
+	* Release 2.8.0 scheduled for 2025-04-30 
+		* https://github.com/OpenEnergyPlatform/ontology/releases
+		* Release team: EA, MS
+OEO Classes
+	* technologies [EA]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1979
+		* comes from project RESUME
+		* technology: A technology is a plan specification that describes how to combine artificial objects or other material entities and processes in a specific way.
+		* 'is about' some ('artificial object' and ('participates in' some process))
+		* Idea: import from CCO subclasses of `is about`
+			* prescribes
+			* designates
+			* describes
+			* represents
+			* and inverses
+
+	* wind power density [MS]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1997
+			* def proposal: wind power density (WPD) is a quantity value of the power wind has in a specific area. It is calculated as 0.5 * air density * (wind speed to the power of 3)
+			* it was also discussed if this should be the subclass of  areal power density
+			* use annotation property `mathematical expression`
+			* german alternative label
+		* eigene Annotaion property für Einbildung von Bildern? eigenes Issue aufmachen
+
+	* OPEX and CAPEX [MS]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1972
+			* Capital expenditures (CAPEX) are costs for physical assets including things like acquisition and maintenance. The asset has to have a useful life of more than on year. It is calculated as (prior period Property, Plant and Equipment) - (current period Property, Plant and Equipment) + (current Depreciation)
+				* Investionskosten / (Verwaltungskosten, Services) invest_cost_fix
+				* Aus dem Gabler Wirtschaftslexikon: Abk. für engl. capital expenditures; mit den CAPEX oder auch CapEx werden Investitionsausgaben für längerfristige Anlagegüter bezeichnet, wie bspw. Maschinen, Gebäude, aber auch die Erstausrüstung, Ersatzteile, Rechnersysteme etc. Der CAPEX ist ein wichtiger Kennwert der Bilanz. Mit den CAPEX-Kosten erhöhen sich die bilanzierten Aktiva, die langfristig abgeschrieben werden. (https://wirtschaftslexikon.gabler.de/definition/capex-52700) 
+				* Abbildung in oemof: https://github.com/oemof/oemof-solph/blob/dev/docs/usage.rst#investment-optimisation
+					* capex = 1000  # investment cost
+					* lifetime = 20  # life expectancy
+					* wacc = 0.05  # weighted average of capital cost
+					* epc = capex * (wacc * (1 + wacc) ** lifetime) / ((1 + wacc) ** lifetime - 1)
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1971
+			* Ongoing operational expenditures (OPEX) are costs for day-to-day operations (e.g. rent, wages) of a company not including whatever value is actually produced by said company.
+				* Betriebskosten / Laufende Kosten invest_cost_var
+				* Abk. für engl. operational expenditures. Im Gegensatz zu den Investitionsausgaben unter denen man längerfristige Anlagegüter fasst, beziehen sich die Betriebsausgaben auf die laufenden Ausgaben für einen funktionierenden operativen Geschäftsbetrieb. Unter die OPEX subsummiert man deshalb die Kosten für Rohstoffe, Betriebsstoffe, Personal, Leasing, Energie etc. Sie werden in voller Höhe bilanziert. (https://wirtschaftslexikon.gabler.de/definition/opex-52701)
+		* WACC: https://github.com/OpenEnergyPlatform/ontology/issues/1814
+		* OEO has already:
+			* A fixed cost is a cost for operation and maintenance that does not vary with the amount of goods or services produced.
+			* Investment costs are costs of a long-term commitment of financial resources in tangible or intangible assets.
+		* ToDo: ausarbeiten und zum Gegenlesen an DLR-Expert:innen
+		
+	* Electricity grid: update [MS]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2044
+		* distributes in transfers ändern in der definition
+		* energy transfer function: für power lines
+		* energy transmission function und distribution function für grids
+		* keine subfunctions!
+		* gas und wärme ggf. mitdenken
+
+

@@ -1,0 +1,72 @@
+OEO Developer Meeting #101
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-100
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-101
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-102
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 2025-06-06
+Participants:
+	* Moderator: MS
+	* Main reporter: MS
+	* Next meeting organiser: LH
+	* Developers with affiliation:
+		* MS (UOS)
+		* JS (OFFIS)
+		* AK (KIT/HMC)
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Announcement
+	* 2025-10-27 oeo-dev in Oldenburg
+Organisational
+	* From OEP-dev team: 
+		* "Habt ihr Verwendung für einen SPARQL-Query Endpunkt für die OEO? Mir ist letztens aufgefallen wie einfach es wäre den zu implementieren. Die OEO würde dann in der gleichen Datenbank wie der OEKG (aber in einem eigenen store) liegen. Die Datenbank stellt den SPARQL Endpunkt schon zur Verfügung."
+			* Für AK sehr hilfreich
+			* ggf auch für OEKG interessant? und für nfdi4energy zu einem späteren Zeitpunkt
+			* Bereits durch TIB? (https://terminology.tib.eu) ok
+	* User documentation:
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2039
+		* What's the state here?
+Release
+	* Version 2.8.0  released on 2025-05-28
+		* https://github.com/OpenEnergyPlatform/ontology/releases
+	* Release 2.9.0 originally scheduled for 2025-07-01
+		* this is quite soon, postpone
+OEO Classes
+	* fossil fuels [EA, MS] 
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1958
+		* can we solve some of the open questions?
+
+	* CoSim Issues [JS]
+		* new meta issue: https://github.com/OpenEnergyPlatform/ontology/issues/2089
+		* new clean branch for co-sim module: https://github.com/OpenEnergyPlatform/ontology/pull/2090
+
+	* OPEX and CAPEX [MS]
+	* Discuss and do hands on implementation, if we come to an agreement
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1972
+		* From meeting #99
+			* Capital expenditures (CAPEX) are costs for physical assets including things like acquisition and maintenance. The asset has to have a useful life of more than on year. It is calculated as (prior period Property, Plant and Equipment) - (current period Property, Plant and Equipment) + (current Depreciation)
+				* Investionskosten / (Verwaltungskosten, Services) invest_cost_fix
+				* Aus dem Gabler Wirtschaftslexikon: Abk. für engl. capital expenditures; mit den CAPEX oder auch CapEx werden Investitionsausgaben für längerfristige Anlagegüter bezeichnet, wie bspw. Maschinen, Gebäude, aber auch die Erstausrüstung, Ersatzteile, Rechnersysteme etc. Der CAPEX ist ein wichtiger Kennwert der Bilanz. Mit den CAPEX-Kosten erhöhen sich die bilanzierten Aktiva, die langfristig abgeschrieben werden. (https://wirtschaftslexikon.gabler.de/definition/capex-52700) 
+				* Abbildung in oemof: https://github.com/oemof/oemof-solph/blob/dev/docs/usage.rst#investment-optimisation
+					* capex = 1000  # investment cost
+					* lifetime = 20  # life expectancy
+					* wacc = 0.05  # weighted average of capital cost
+					* epc = capex * (wacc * (1 + wacc) ** lifetime) / ((1 + wacc) ** lifetime - 1)
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1971
+		* From meeting #99
+			* Ongoing operational expenditures (OPEX) are costs for day-to-day operations (e.g. rent, wages) of a company not including whatever value is actually produced by said company.
+				* Betriebskosten / Laufende Kosten invest_cost_var
+				* Abk. für engl. operational expenditures. Im Gegensatz zu den Investitionsausgaben unter denen man längerfristige Anlagegüter fasst, beziehen sich die Betriebsausgaben auf die laufenden Ausgaben für einen funktionierenden operativen Geschäftsbetrieb. Unter die OPEX subsummiert man deshalb die Kosten für Rohstoffe, Betriebsstoffe, Personal, Leasing, Energie etc. Sie werden in voller Höhe bilanziert. (https://wirtschaftslexikon.gabler.de/definition/opex-52701)
+
+	* Make has energy participant obsolete
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2053
+
+OEKG
+Other Topics
+
+Collection of Tasks:
+	* Add something @A

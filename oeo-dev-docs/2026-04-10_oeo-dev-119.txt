@@ -1,0 +1,72 @@
+OEO Developer Meeting #119
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-118
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-119
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-120
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 2026-04-10
+Participants:
+	* Moderator: Mirjam
+	* Main reporter: Ludwig
+	* Next meeting organiser: Ludwig
+	* Developers with affiliation:
+		* Mirjam (UOS)
+		* Eugenio (DLR-VE)
+		* Jan (OFFIS)
+		* Amanda (OFFIS)
+		* Ahlem Rhayem (DLR-DW)
+		* Björn (UOS)
+		* Uwe (KIT)
+		* Ludwig (RLI)
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Announcement
+
+Organisational
+	* add ID ranges [MS]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2223
+		* add an entry to the wiki
+	* OEMetadata Feature [LH]
+		* https://github.com/OpenEnergyPlatform/oemetadata/issues/302
+		* Will be part in the next version, implemented in OEP this summer
+	* Implement SPARQL Quality Control from ENERO Foundry Principles [LH]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2214
+		* https://github.com/OpenEnergyPlatform/ontology/blob/dev/.github/workflows/automated-testing.yml
+
+Release
+	* Release 2.11.0 on TIB TS: 
+		* https://terminology.tib.eu/ts/ontologies/oeo
+		* shows now oeo-closure
+			* no indication of asserted parent class
+			* individuals have complete hierarchy as type; result: all instances appear under "entity" etc.
+			* not a satisfying solution!
+		* make some changes in the makefile to seelct which axioms are inferred (e.g. only non-trivial ones) - have a meeting before the next release (during the release)
+			* exclude class assertions for individuals (https://robot.obolibrary.org/reason#generated-axioms, https://github.com/OpenEnergyPlatform/ontology/blob/f1cad4e36d622f933dd63f42bed10ed3730a68c3/Makefile#L112)
+			* robot reduce command (https://robot.obolibrary.org/reduce)
+	* Next Release beginning of May
+		* team: EA, BG, MS, JS
+
+OEO Classes
+	* Hardware
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2196
+		* are cco:material artifact and oeo:artificial object really skos:exact match? 
+			* cco:material artifact is subclass of bfo:material entity
+			* oeo:artificial object is subclass of bfo:object, which is subclass of bfo:material entity
+			* Why is cco:material artifact not subclass of bfo:object? Discussion in CCO: https://github.com/CommonCoreOntology/CommonCoreOntologies/issues/120
+			* example living room
+	* ProcessChain · Issue #2203 · OpenEnergyPlatform/ontology
+	* Image Data Format · Issue #2205 · OpenEnergyPlatform/ontology
+	* Add sub-classes of Data Set · Issue #2206 · OpenEnergyPlatform/ontology
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2206
+		* @LH: create a new issue for "data set"
+		* Background for issue: data management plan
+		* Domain data set: does that make sense? Many data sets comprise more than one topic, edga cases, etc
+			* is that a problem? is not a problem! and is ok if your classification is needed for the sake of your project
+		* Classification in project makes sense, however not necessarily with OEO (not an actual use case)
+	* Infrastructure
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2151
+

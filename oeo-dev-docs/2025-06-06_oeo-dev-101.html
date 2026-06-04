@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>oeo-dev-101</title>
+<meta name="generator" content="Etherpad"/>
+<meta name="author" content="Etherpad"/>
+<meta name="changedby" content="Etherpad"/>
+<meta charset="utf-8"/>
+<style>
+ol {
+  counter-reset: item;
+}
+
+ol > li {
+  counter-increment: item;
+}
+
+ol ol > li {
+  display: block;
+}
+
+ol > li {
+  display: block;
+}
+
+ol > li:before {
+  content: counters(item, ".") ". ";
+}
+
+ol ol > li:before {
+  content: counters(item, ".") ". ";
+  margin-left: -20px;
+}
+
+ul.indent {
+  list-style-type: none;
+}
+
+
+</style>
+</head>
+<body>
+OEO Developer Meeting #101<br><br>Pads:<br><ul class="bullet"><li>Notes from last meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;100" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-100</a></li><li>Pad to this meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;101" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-101</a></li><li>Pad for next meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;102" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-102</a></li><li>Pad template: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;oeo&#x2d;dev&#x2d;meeting&#x2d;etherpad&#x2d;template" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;oeo-dev-meeting-etherpad-template</a></ul>Date: 2025-06-06<br>Participants:<br><ul class="bullet"><li>Moderator: MS</li><li>Main reporter: MS</li><li>Next meeting organiser: LH</li><li>Developers with affiliation:<ul class="bullet"><li>MS (UOS)</li><li>JS (OFFIS)</li><li>AK (KIT&#x2F;HMC)</ul></li></ul>Preparation:<br><ul class="bullet"><li>Read last protocol: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO&#x2d;developer&#x2d;meetings" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO-developer-meetings</a></li><li>Check issues for next release: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;milestones" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;milestones</a></li><li>Load software (GitHub, git, Prot&#233;g&#233;)</ul>Agenda:<br><em>Announcement</em><br><ul class="bullet"><li>2025-10-27 oeo-dev in Oldenburg</ul><em>Organisational</em><br><ul class="bullet"><li>From OEP-dev team:&nbsp;<ul class="bullet"><li>&quot;Habt ihr Verwendung f&#252;r einen SPARQL-Query Endpunkt f&#252;r die OEO? Mir ist letztens aufgefallen wie einfach es w&#228;re den zu implementieren. Die OEO w&#252;rde dann in der gleichen Datenbank wie der OEKG (aber in einem eigenen store) liegen. Die Datenbank stellt den SPARQL Endpunkt schon zur Verf&#252;gung.&quot;<ul class="bullet"><li>F&#252;r AK sehr hilfreich</li><li>ggf auch f&#252;r OEKG interessant? und f&#252;r nfdi4energy zu einem sp&#228;teren Zeitpunkt</li><li>Bereits durch TIB? (<a href="https&#x3a;&#x2F;&#x2F;terminology&#x2e;tib&#x2e;eu" rel="noreferrer noopener">https:&#x2F;&#x2F;terminology.tib.eu</a>) ok</ul></li></ul><li>User documentation:<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2039" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2039</a></li><li>What&#x27;s the state here?</ul></li></ul><em>Release</em><br><ul class="bullet"><li>Version 2.8.0&nbsp; released on 2025-05-28<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;releases" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;releases</a></ul><li>Release 2.9.0 originally scheduled for 2025-07-01<ul class="bullet"><li>this is quite soon, postpone</ul></li></ul><em>OEO Classes</em><br><ul class="bullet"><li><strong>fossil fuels [EA, MS]&nbsp;</strong><ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;1958" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;1958</a></li><li>can we solve some of the open questions?</ul></li></ul><br><ul class="bullet"><li><strong>CoSim Issues [JS]</strong><ul class="bullet"><li>new meta issue: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2089" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2089</a></li><li>new clean branch for co-sim module: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;pull&#x2F;2090" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;pull&#x2F;2090</a></ul></li></ul><br><ul class="bullet"><li><strong>OPEX and CAPEX [MS]</strong></li><li>Discuss and do hands on implementation, if we come to an agreement<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;1972" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;1972</a></li><li><strong>From meeting #99</strong><ul class="bullet"><li>Capital expenditures <em>(CAPEX) are costs for <s>physical assets</s> including things like acquisition and </em><s>maintenance</s><em>. The asset has to have a useful life of more than on year. It is calculated as (prior period Property, Plant and Equipment) - (current period Property, Plant and Equipment) + (current Depreciation)</em><ul class="bullet"><li>Investionskosten &#x2F; (Verwaltungskosten, Services) <em>invest_cost_fix</em></li><li>Aus dem Gabler Wirtschaftslexikon: Abk. f&#252;r engl. <em>capital expenditures</em>; mit den CAPEX oder auch CapEx werden Investitionsausgaben f&#252;r l&#228;ngerfristige Anlageg&#252;ter bezeichnet, wie bspw. Maschinen, Geb&#228;ude, aber auch die Erstausr&#252;stung, Ersatzteile, Rechnersysteme etc. Der CAPEX ist ein wichtiger Kennwert der Bilanz. Mit den CAPEX-Kosten erh&#246;hen sich die bilanzierten Aktiva, die langfristig abgeschrieben werden. (<a href="https&#x3a;&#x2F;&#x2F;wirtschaftslexikon&#x2e;gabler&#x2e;de&#x2F;definition&#x2F;capex&#x2d;52700" rel="noreferrer noopener">https:&#x2F;&#x2F;wirtschaftslexikon.gabler.de&#x2F;definition&#x2F;capex-52700</a>)&nbsp;</li><li>Abbildung in oemof: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;oemof&#x2F;oemof&#x2d;solph&#x2F;blob&#x2F;dev&#x2F;docs&#x2F;usage&#x2e;rst&#x23;investment&#x2d;optimisation" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;oemof&#x2F;oemof-solph&#x2F;blob&#x2F;dev&#x2F;docs&#x2F;usage.rst#investment-optimisation</a><ul class="bullet"><li>capex = 1000&nbsp; # investment cost</li><li>lifetime = 20&nbsp; # life expectancy</li><li>wacc = 0.05&nbsp; # weighted average of capital cost</li><li>epc = capex * (wacc * (1 + wacc) ** lifetime) &#x2F; ((1 + wacc) ** lifetime - 1)</ul></li></ul></li></ul><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;1971" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;1971</a></li><li><strong>From meeting #99</strong><ul class="bullet"><li>Ongoing operational expenditures <em>(OPEX) are costs for day-to-day operations (e.g. rent, wages) of a company not including whatever value is actually produced by said company.</em><ul class="bullet"><li>Betriebskosten &#x2F; Laufende Kosten <em>invest_cost_var</em></li><li>Abk. f&#252;r engl. <em>operational expenditures</em>. Im Gegensatz zu den Investitionsausgaben unter denen man l&#228;ngerfristige Anlageg&#252;ter fasst, beziehen sich die Betriebsausgaben auf die laufenden Ausgaben f&#252;r einen funktionierenden operativen Gesch&#228;ftsbetrieb. Unter die OPEX subsummiert man deshalb die Kosten f&#252;r Rohstoffe, Betriebsstoffe, Personal, Leasing, Energie etc. Sie werden in voller H&#246;he bilanziert. (<a href="https&#x3a;&#x2F;&#x2F;wirtschaftslexikon&#x2e;gabler&#x2e;de&#x2F;definition&#x2F;opex&#x2d;52701" rel="noreferrer noopener">https:&#x2F;&#x2F;wirtschaftslexikon.gabler.de&#x2F;definition&#x2F;opex-52701</a>)</ul></li></ul></li></ul></li></ul><br><ul class="bullet"><li><strong>Make has energy participant obsolete</strong><ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2053" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2053</a></ul></li></ul><br><em>OEKG</em><br><em>Other Topics</em><br><br>Collection of Tasks:<br><ul class="bullet"><li>Add something @A</ul>
+</body>
+</html>

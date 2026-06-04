@@ -1,0 +1,83 @@
+OEO Developer Meeting #117
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-116
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-117
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-118
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+
+Date: 13.03.2026
+Participants:
+    - Carsten Hoyer-Klick (DLR)
+    - Ludwig (RLI)
+    - Jan (OFFIS)
+    - Amanda (OFFIS)
+    - Norman (RLI)
+    - Björn (UOS)
+    - Mirjam (UOS)
+    - Uwe (KIT)
+	* Moderator: 
+	* Main reporter:
+	* Next meeting organiser:
+	* Developers with affiliation:
+		* 
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+
+Agenda:
+Announcement
+	* OEMetadata 2.1 und review (LH)
+	* Please revise, test and comment!
+		* https://github.com/OpenEnergyPlatform/oemetadata/blob/feature-296-v210/oemetadata/v2/v21/template.json
+		* https://github.com/OpenEnergyPlatform/oemetadata/blob/feature-296-v210/oemetadata/v2/v21/metadata_key_description.md
+		* Ontology terms: https://github.com/OpenEnergyPlatform/oemetadata/issues/295
+		* OEMetadata Terms: https://github.com/OpenEnergyPlatform/oemetadata/blob/feature-296-v210/oemetadata/v2/v21/context.json
+	* Präsentation IEA Wind Task 43 gestern (LH)
+		* IEA Ontologies
+			* Wind Domain Ontology (WEO) - figma board
+				* https://github.com/WeDoWind/wind-energy-ontology
+				* https://community.wedowind.ch/spaces/17701604/page
+			* Wind Lidar Ontology
+				* https://www.mdpi.com/2072-4292/16/11/1982
+				* https://github.com/IEAWindTask52/Extract-lidar-ontology-concepts
+				* https://data.windenergy.dtu.dk/ontologies/view/ontolidar/en/
+			* WindIO (Ontology) Schema
+				* https://github.com/IEAWindSystems/windIO/blob/main/windIO/schemas/turbine/turbine_schema.yaml
+			* Digital Twin Ontology
+				* https://www.sciencedirect.com/science/article/pii/S0167739X23004739
+				* https://arxiv.org/abs/2308.15168
+				* https://bim2twin.eu/wp-content/uploads/2024/01/Ontologies-and-Building-Digital-Twins.pdf
+			* Blade Damage Taxonomy
+			* WRA Data Template
+				* https://github.com/IEA-Task-43/digital_wra_data_standard
+	* TS4NFDI Workshop (MS)
+		* New Term Workflow
+		* Mappings: 
+			* terminology mapping: SSSOM/SeMRA, JSKOS, OxO2
+			* MSCR (schema crosswalks) https://mscr-release.2.rahtiapp.fi/personal/schemas
+	* OTO Paper to be finalized.... & Poster. Deadline March 31st. 
+
+Organisational
+	* oeo-dev in presence
+		* 16.-17.04., in Berlin (RLI)
+		* Uhrzeit 12:00-17:00?
+		* Wer nimmt teil? Ludwig, Mirjam, Amanda, Jan, Norman
+		* Agenda: https://etherpad.wikimedia.org/p/oeo-dev-120
+
+Release
+	* release 2.11.0 is out since 2026-03-04
+		* Revise Release Workflow
+			* GitHub -> OEP -> TS -> OEO-Viewer
+
+OEO Classes
+	* simulation scenarios (NFDI4Energy)
+		* hardware simulation component represents material artifact ??
+		* definition suggeriert "interacts"
+		* (uses), has typical computation hardware
+		* models
+	* oeo:artificial object und cco:material artifact -- gleich oder verschieden? mapping
+
+Other Topics
+

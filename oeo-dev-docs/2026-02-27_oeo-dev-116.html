@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>oeo-dev-116</title>
+<meta name="generator" content="Etherpad"/>
+<meta name="author" content="Etherpad"/>
+<meta name="changedby" content="Etherpad"/>
+<meta charset="utf-8"/>
+<style>
+ol {
+  counter-reset: item;
+}
+
+ol > li {
+  counter-increment: item;
+}
+
+ol ol > li {
+  display: block;
+}
+
+ol > li {
+  display: block;
+}
+
+ol > li:before {
+  content: counters(item, ".") ". ";
+}
+
+ol ol > li:before {
+  content: counters(item, ".") ". ";
+  margin-left: -20px;
+}
+
+ul.indent {
+  list-style-type: none;
+}
+
+
+</style>
+</head>
+<body>
+OEO Developer Meeting #116<br><br>Pads:<br><ul class="bullet"><li>Notes from last meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;115" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-115</a></li><li>Pad to this meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;116" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-116</a></li><li>Pad for next meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;117" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-117</a></li><li>Pad template: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;oeo&#x2d;dev&#x2d;meeting&#x2d;etherpad&#x2d;template" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;oeo-dev-meeting-etherpad-template</a></ul>Date: 27.02.2026<br>Participants:<br><ul class="bullet"><li>Moderator: MS</li><li>Main reporter:&nbsp;</li><li>Next meeting organiser:</li><li>Developers with affiliation:<ul class="bullet"><li>Ludwig (RLI)</li><li>Norman Zielke (RLI)</li><li>Bj&#246;rn (UOS)</li><li>Mirjam (UOS)</li><li>Ahlem (DLR)</li><li>Jan (OFFIS)</li><li>Carsten (DLR)</ul></li></ul>Preparation:<br><ul class="bullet"><li>Read last protocol: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO&#x2d;developer&#x2d;meetings" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO-developer-meetings</a></li><li>Check issues for next release: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;milestones" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;milestones</a></li><li>Load software (GitHub, git, Prot&#233;g&#233;)</ul>Agenda:<br><em>Announcement</em><br><br><em>Organisational</em><br><ul class="bullet"><li>Technoportal: offers a tool to add projects<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;technoportal&#x2e;hevs&#x2e;ch&#x2F;ontologies&#x2F;OEO" rel="noreferrer noopener">https:&#x2F;&#x2F;technoportal.hevs.ch&#x2F;ontologies&#x2F;OEO</a></li><li><a href="https&#x3a;&#x2F;&#x2F;technoportal&#x2e;hevs&#x2e;ch&#x2F;projects&#x2F;new" rel="noreferrer noopener">https:&#x2F;&#x2F;technoportal.hevs.ch&#x2F;projects&#x2F;new</a></ul><li>Feedback an Jonas: OEO viewer, entity search und entity viewer auf der OEP<ul class="bullet"><li>still a problem with emission certificate price etc, also on TIB-TS,</li><li>&quot;also appears in&quot; in the search page: links do not work</li><li>viewer page: in graph view, on the left side there is much white space where the hierarchy could be displayed</li><li>in general: scrolling is difficult because one scrolls in the small window and not the overall page</li><li>search page: there is no hierarchy, only the parent class.&nbsp;</ul><li>OEMetadata Module - Energy Systems<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;oemetadata&#x2F;blob&#x2F;feature&#x2d;296&#x2d;v210&#x2F;oemetadata&#x2F;v2&#x2F;v21&#x2F;metadata&#x5f;key&#x5f;description&#x2e;md&#x3f;plain&#x3d;1&#x23;L179&#x2d;L188" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;oemetadata&#x2F;blob&#x2F;feature-296-v210&#x2F;oemetadata&#x2F;v2&#x2F;v21&#x2F;metadata_key_description.md?plain=1#L179-L188</a></li><li>supplyTechnologies (Energy transformation)<ul class="bullet"><li>(Solar, Wind, Biomass, Biogas, Geo, ST, other) [oeo:OEO_00020003 energy transformation](<a href="https&#x3a;&#x2F;&#x2F;openenergyplatform&#x2e;org&#x2F;ontology&#x2F;oeo&#x2F;OEO&#x5f;00020003" rel="noreferrer noopener">https:&#x2F;&#x2F;openenergyplatform.org&#x2F;ontology&#x2F;oeo&#x2F;OEO_00020003</a>)</li><li>(Solar, Wind, Biomass) OEO:energy technology [<a href="https&#x3a;&#x2F;&#x2F;openenergyplatform&#x2e;org&#x2F;ontology&#x2F;oeo&#x2F;OEO&#x5f;00020267" rel="noreferrer noopener">https:&#x2F;&#x2F;openenergyplatform.org&#x2F;ontology&#x2F;oeo&#x2F;OEO_00020267</a>]</ul><li>storageTechnologies</li><li>supplyGrid</li><li>finalEnergyCarrier</li><li>demandSectors</ul></li></ul><br><em>Release</em><br><ul class="bullet"><li>Review of open PRs<ul class="bullet"><li>Joint review: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;pull&#x2F;2125" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;pull&#x2F;2125</a><ul class="bullet"><li>label &quot;simularion scenario&quot; is confusing, because it is not a scenario in the oeo:scenario sense, ddd a comment&nbsp;</li><li>add &quot;simulation scenario&quot; as alternative label; primary label: simulation plan specification</ul></li></ul><li>Release 2.11.0 scheduled for beginning of march 2026 (4.3.26)<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;releases" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;releases</a></li><li>Release team: LH, AW, MS, BG</ul></li></ul><br><em>OEO Classes</em><br><ul class="bullet"><li>Check OEO for ENERO Compliance</li><li>Review of open PRs</li><li>Simulation Component etc [JS]<ul class="bullet"><li>Hardware -&gt; rename to electronic hardware (kein Werkzeuge)</li><li>oeo-co-sim -&gt; remove file</li><li>represents - discuss next meeting</ul><li>Topics from DLR&#x2F;Ahlem<ul class="bullet"><li>Business as usual scenario <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2200" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2200</a><ul class="bullet"><li>add as alternative term to WEM?</ul><li>Vehicle kilometer <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2175" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2175</a><ul class="bullet"><li>Definition proposal: <em>Unit of measurement representing the movement of a <strong>type of </strong>vehicle over one kilometre e.g.&nbsp;</em></li><li>There is already: Vehicle-kilometre is a transport performance unit for the accumulated transport distance of the used vehicles themselves where one vehicle-kilometre equals the transport distance of 1 km for one vehicle. <a href="https&#x3a;&#x2F;&#x2F;openenergyplatform&#x2e;org&#x2F;ontology&#x2F;oeo&#x2F;OEO&#x5f;00320061" rel="noreferrer noopener">https:&#x2F;&#x2F;openenergyplatform.org&#x2F;ontology&#x2F;oeo&#x2F;OEO_00320061</a></li><li>See: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;1375" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;1375</a></ul></li></ul></li></ul><br><em>Other Topics</em><br>
+</body>
+</html>

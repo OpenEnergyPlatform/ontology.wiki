@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>oeo-dev-104</title>
+<meta name="generator" content="Etherpad"/>
+<meta name="author" content="Etherpad"/>
+<meta name="changedby" content="Etherpad"/>
+<meta charset="utf-8"/>
+<style>
+ol {
+  counter-reset: item;
+}
+
+ol > li {
+  counter-increment: item;
+}
+
+ol ol > li {
+  display: block;
+}
+
+ol > li {
+  display: block;
+}
+
+ol > li:before {
+  content: counters(item, ".") ". ";
+}
+
+ol ol > li:before {
+  content: counters(item, ".") ". ";
+  margin-left: -20px;
+}
+
+ul.indent {
+  list-style-type: none;
+}
+
+
+</style>
+</head>
+<body>
+<strong>OEO Developer Meeting #104</strong><br><br>Pads:<br><ul class="bullet"><li>Notes from last meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;103" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-103</a></li><li>Pad to this meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;104" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-104</a></li><li>Pad for next meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;105" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-105</a></li><li>Pad template: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;oeo&#x2d;dev&#x2d;meeting&#x2d;etherpad&#x2d;template" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;oeo-dev-meeting-etherpad-template</a></ul>Date: 2025-07-18<br><ul class="indent"><li>Participants:</ul><ul class="bullet"><li>Moderator:&nbsp; EA</li><li>Main reporter:</li><li>Next meeting organiser:</li><li>Developers with affiliation:<ul class="bullet"><li>Mirjam (UOS)</li><li>Eugenio (DLR)</li><li>Anis (KIT&#x2F;HMC)</li><li>Ludwig (RLI)</li><li>Jan (OFFIS)</ul></li></ul>Preparation:<br><ul class="bullet"><li>Read last protocol: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO&#x2d;developer&#x2d;meetings" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO-developer-meetings</a></li><li>Check issues for next release: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;milestones" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;milestones</a></li><li>Load software (GitHub, git, Prot&#233;g&#233;)</ul>Agenda:<br><em>Announcement</em><br><ul class="bullet"><li>Events, conferences, next meeting</ul><em>Organisational</em><br><ul class="bullet"><li>Open Tasks?</li><li>Meetings in August</ul><em>Release</em><br><ul class="bullet"><li>Release 2.9.0 scheduled for 2025-10-01</ul><em>OEO Classes</em><br><ul class="bullet"><li><strong>Hygiene Tests? [EA</strong>]<ul class="bullet"><li>We only have two automatic hygiene tests, adding more can make reviews faster.</li><li>Our tests: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;tree&#x2F;dev&#x2F;tests&#x2F;verify" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;tree&#x2F;dev&#x2F;tests&#x2F;verify</a></li><li>Examples:<ul class="bullet"><li>CCO: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;CommonCoreOntology&#x2F;CommonCoreOntologies&#x2F;tree&#x2F;develop&#x2F;&#x2e;github&#x2F;deployment&#x2F;sparql" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;CommonCoreOntology&#x2F;CommonCoreOntologies&#x2F;tree&#x2F;develop&#x2F;.github&#x2F;deployment&#x2F;sparql</a><ul class="bullet"><li>alles in BFO-Hierarchie -- f&#252;hrt aktuell zu Problemen bei unit</li><li>whitespaces bei annotations</li><li>deprecated classes in axiomen finden</li><li>duplicate definitions</li><li>duplicate label</li><li>englisch definitions</li><li>inverse circularity</li><li>subclass hierarchy not circular</ul><li>FIBO: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;edmcouncil&#x2F;fibo&#x2F;tree&#x2F;master&#x2F;etc&#x2F;testing&#x2F;hygiene&#x5f;parameterized" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;edmcouncil&#x2F;fibo&#x2F;tree&#x2F;master&#x2F;etc&#x2F;testing&#x2F;hygiene_parameterized</a><ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;edmcouncil&#x2F;fibo&#x2F;blob&#x2F;master&#x2F;etc&#x2F;testing&#x2F;hygiene&#x5f;parameterized&#x2F;testHygiene&#x5f;labels&#x5f;single&#x2e;sparql" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;edmcouncil&#x2F;fibo&#x2F;blob&#x2F;master&#x2F;etc&#x2F;testing&#x2F;hygiene_parameterized&#x2F;testHygiene_labels_single.sparql</a></li><li>punning data&#x2F;object properties</ul><li>Other Tests:<ul class="bullet"><li>Count all the issues that are missing a german label?</li></ul></li></ul></li></ul><li><strong>Co-Simulation Scenarios [JSS]</strong><ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2089" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2089</a></li><li>Discussion of <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2071" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2071</a> (feedback as comments in conceptboard)</ul><li><strong>Offene Issues</strong></ul><em>OEKG</em><br><em>Other Topics</em><br><br>Collection of Tasks:<br><ul class="bullet"><li>Hygiene-Tests einbinden @EA</li><li>OEO-Seiten auf der OEP @alle</li><li>fossil fuels [EA, MS]&nbsp;<ul class="bullet"><li>Ludwig contacts the GEM people and asks for help</ul><li>August oeo-dev: implementierten hands on</ul>
+</body>
+</html>

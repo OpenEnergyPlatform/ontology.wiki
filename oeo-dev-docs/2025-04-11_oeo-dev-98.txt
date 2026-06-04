@@ -1,0 +1,80 @@
+OEO Developer Meeting #98
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-97
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-98
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-99
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 2025-04-11
+Participants:
+	* Moderator: MS
+	* Main reporter: LH
+	* Next meeting organiser:
+	* Developers with affiliation: 
+		* MS (UOS)
+		* EA (DLR)
+		* LH (RLI)
+		* JS (OFFIS)
+		* US (KIT)
+		* AK (KIT)
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Announcement
+	* OEO Foundry:
+		* TA4, M4.6 (Flexfunds project bis Ende 2025)
+			* common standards and scopes for energy related ontologies
+		* Launched at NFDI4energy confernece (24.-26.03.)
+			* Workshop: slides
+				* ca. 10 participants
+				* input from discussions for development of priciples and scopes
+			* GitHub Repo: https://github.com/OEOFoundry/OEOFoundry/discussions
+			* Website: https://oeofoundry.github.io/OEOFoundry/
+			* Zenodo: https://doi.org/10.5281/zenodo.15170830
+			* press release: https://reiner-lemoine-institut.de/en/oeo-foundry-initiative-launched-for-better-use-of-data-in-the-energy-sector/
+		* For questions and to participate in the OEO Foundry, interested parties can contact us here: 
+		oeo-foundry@lists.rl-institut.de
+		* Those interested in the OEO and ontologies in general can subscribe to this mailing list: 
+		oeo-info-join@lists.rl-institut.de (To subscribe, send an email to this address)
+	* Darstellung der Ontologien
+		* https://github.com/OEOFoundry/OEOFoundry/issues/5
+		* https://oeofoundry.github.io/OEOFoundry/ontologies/
+	* OBO Foundry: Foundry Coordinated evolution
+		* DOI: 10.1038/nbt1346
+		* Mittwoch 23.04. 9:00 MS schickt Termin
+
+Organisational
+	* "Verwertung der OEO": 
+		* Feedback from PTJ: wichtig immer Anwendungen (aktuelle/künftige) zu zeigen
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2039
+			* Kudos für User.cff für die OEO (LH) als Github - Version, Verlinkung zu hübsch aufbereiteter Seite mit Beschreibung des Use Cases
+				* Amiris als Beispiel
+			* Template für die Beschreibung von Applications
+	* Aufgaben from OEO-SC
+		* Liste der OEO-Paper-Ziationen (LH)
+			* Paper: https://www.sciencedirect.com/science/article/pii/S2666546821000288
+		* OEO-USER-Meeting nur zur Anwendung (LH, MS)
+			* erstes Meeting: 13. Juni (LH organisiert)
+		* OEO-User-Track auf der nächsten NFDI4Energy Conference (CHK, MS, LH)
+	* OEO-dev in Präsenz Richtung Sept/Okt
+		* MS organisiert Duudle
+
+Release
+	* Release 2.M.P scheduled for 2024-MM-DD 
+		* https://github.com/OpenEnergyPlatform/ontology/releases
+		* Release team: EA, MS, evtl CoH
+		* set date: April 30, 10:00
+		* maybe only patch? we don't have much implementations since 2.7.0
+
+OEO Classes
+
+OEKG
+Other Topics
+
+Collection of Tasks:
+	* Next time
+		*  less orga and only development @all
+		* Technologies @EA
+		* Umlaute @EA

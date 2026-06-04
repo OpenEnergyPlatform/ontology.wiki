@@ -1,0 +1,45 @@
+OEO Developer Meeting #97
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-96
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-97
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-98
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 2025-03-14
+Participants:
+	* Moderator:
+	* Main reporter:
+	* Next meeting organiser:
+	* Developers with affiliation: 
+		* MS
+		* AW
+		* LH
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Preparation of the OEO Foundry workshop at NFDI4Energy conference
+	* In the workshop, we will officially launch an initiative for interoperable energy ontologies (“OEO Foundry”). We will give an introduction to the topic of ontology interoperability and the goals of NFDI4Energy TA4 / Measure 4.6, and the Flex Funds project “Standards and Scopes for Interoperable Energy Related Ontologies”. A first set of development standards will be presented and discussed with the community for adoption into the Foundry.
+
+Workshop plan:
+    - (introduction - what are ontologies? if needed)
+    - recap of last year's ontology interoperability workshop @Amanda
+    - Intro to OEO Foundry/flex fund project @Mirjam
+    - "first set of development standards" = go over the OBO Foundry standards, how they can be used/adopted for OEO foundry (include practical examples: use CC licenses for Openness standards, etc.) @Mirjam
+    - first results from the brainstorming sessions in the 3/24 TA4 meeting @Amanda
+    - hands-on session for planning of procedures for future work (meeting schedule, meeting process, development process, inviting other collaborators maybe?, infrastructure @Ludwig
+
+
+
+•Openness
+•Common Format
+•URI/Identifier Space
+•Versioning
+•Scope
+•Textual Definitions
+•Documentation
+•Commitment to Collaboration
+•Naming Conventions
+•Responsiveness
+

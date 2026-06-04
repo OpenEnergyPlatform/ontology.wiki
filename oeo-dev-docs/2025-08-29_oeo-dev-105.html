@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>oeo-dev-105</title>
+<meta name="generator" content="Etherpad"/>
+<meta name="author" content="Etherpad"/>
+<meta name="changedby" content="Etherpad"/>
+<meta charset="utf-8"/>
+<style>
+ol {
+  counter-reset: item;
+}
+
+ol > li {
+  counter-increment: item;
+}
+
+ol ol > li {
+  display: block;
+}
+
+ol > li {
+  display: block;
+}
+
+ol > li:before {
+  content: counters(item, ".") ". ";
+}
+
+ol ol > li:before {
+  content: counters(item, ".") ". ";
+  margin-left: -20px;
+}
+
+ul.indent {
+  list-style-type: none;
+}
+
+
+</style>
+</head>
+<body>
+<strong>OEO Developer Meeting #105</strong><br><br>Pads:<br><ul class="bullet"><li>Notes from last meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;104" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-104</a></li><li>Pad to this meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;105" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-105</a></li><li>Pad for next meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;106" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-106</a></li><li>Pad template: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;oeo&#x2d;dev&#x2d;meeting&#x2d;etherpad&#x2d;template" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;oeo-dev-meeting-etherpad-template</a></ul>Date: 2025-08-29<br>Participants:<br><ul class="bullet"><li>Moderator: MS (UOS)</li><li>Main reporter: EA</li><li>Next meeting organiser:</li><li>Developers with affiliation:<ul class="bullet"><li>LH (RLI)&nbsp;</li><li>JS (OFFIS)</ul></li></ul>Preparation:<br><ul class="bullet"><li>Read last protocol: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO&#x2d;developer&#x2d;meetings" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO-developer-meetings</a></li><li>Check issues for next release: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;milestones" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;milestones</a></li><li>Load software (GitHub, git, Prot&#233;g&#233;)</ul>Agenda:<br><em>Announcement</em><br><ul class="bullet"><li>No Meeting last week due to vacations</li><li>OEO-user meeting #2 (last week)<ul class="bullet"><li>mehr externe user!</li><li>weniger developer-Themen</li><li>n&#228;chstes Meeting: 2025-10-17</li><li>Themen: Datenannotation</li><li>Use-Case-Formular: Template vorbereiten [LH]</ul><li>OEO-SC meeting (last week)</li><li>CORDI conference<ul class="bullet"><li>Paneldiscussion zu semantic technologies and RDM (5-Minuten-Pr&#228;sentation von JS zu Entwicklung der co-simulation ontology in OEO)</li><li>NFDI core ontology (<a href="https&#x3a;&#x2F;&#x2F;zenodo&#x2e;org&#x2F;records&#x2F;16736115" rel="noreferrer noopener">https:&#x2F;&#x2F;zenodo.org&#x2F;records&#x2F;16736115</a> &#x2F; <a href="https&#x3a;&#x2F;&#x2F;ise&#x2d;fizkarlsruhe&#x2e;github&#x2e;io&#x2F;nfdicore&#x2F;docs&#x2F;ontology&#x2F;" rel="noreferrer noopener">https:&#x2F;&#x2F;ise-fizkarlsruhe.github.io&#x2F;nfdicore&#x2F;docs&#x2F;ontology&#x2F;</a>)<ul class="bullet"><li>data item &#x2F; dataset</li><li>data handling processes</ul><li>riesige chaotische Postersession</ul><li>Kick-Off Meeting TS4NFDI<ul class="bullet"><li>Eigenen TS oder TIB-TS</li><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;ts4nfdi&#x2F;terminology&#x2d;service&#x2d;suite&#x2F;issues&#x2F;284" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;ts4nfdi&#x2F;terminology-service-suite&#x2F;issues&#x2F;284</a></li><li>Weniger Eigentwicklungen auf der OEP</ul></li></ul><em>Organisational</em><br><ul class="bullet"><li>State of open tasks from last meeting</li><li>Protocol for recording ontology suggestions from external to Github repo [AW]<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2114" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2114</a></ul><li>Do we need our own terminology service?<ul class="bullet"><li>All the features we need are in the TIB terminology service.&nbsp;<ul class="bullet"><li>Missing feature: Inferred hierarchy.</ul></li></ul></li></ul><em>Release</em><br><ul class="bullet"><li>Release 2.9.0 scheduled for 2025-10-01<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;releases" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;releases</a></li><li>Release team: MS, JS, EA, 1. Oktober 10:30</li><li>ToDos: finish open PRs @MS</li><li>are there urgent topics to be included?<ul class="bullet"><li>battery technologies @EA</ul></li></ul></li></ul><em>OEO Classes</em><br><ul class="bullet"><li>New scenario subclasses [FP, MS]<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2099" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2099</a></li><li>Discuss scenario subclasses</li><li>If agreement, we can do a hands-on session and do the full development workflow (implementation, review, merge)<ul class="bullet"><li>energy carrier scenario: definition proposal: <em>An energy carrier scenario is an explorative scenario that investigates future system states with the focus on a specific energy carrier in the demand sectors.</em><ul class="bullet"><li>energy carrier oder besser technologies?</li><li>warum demand sector? lieber offen lassen</li><li>muss es ein exploratives scenario sein? - eher eigene klasse</ul><li>green molecules ist noch nicht in der OEO, green hydrogen ist drin als alternative term</ul></li></ul></li></ul><ul class="indent"><li><ul class="indent"><li>- scenario selber mit alternative term &quot;future scenario&quot; oder &quot;long term scenario&quot;</ul></li></ul><ul class="bullet"><li>ICT technology [AW, SF]<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2040" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2040</a></li><li>was genau ist mit ICT gemeint, use case?</ul><li>Hygiene Tests: state? [EA]<ul class="bullet"><li>Not advanced much, PR <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;pull&#x2F;2113" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;pull&#x2F;2113</a></ul><li>Missing subcategories&nbsp; of fuels<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;1958" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;1958</a></ul></li></ul><br><br><em>OEKG</em><br><em>Other Topics</em><br><br>Collection of Tasks:<br><ul class="bullet"><li>Find a date to talk to GEM (from 22.9.) @LH</li></ul>
+</body>
+</html>

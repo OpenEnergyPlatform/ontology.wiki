@@ -1,0 +1,52 @@
+OEO Developer Meeting #111
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-110
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-111
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-112
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 2025-11-21
+Participants:
+	* Moderator: Mirjam
+	* Main reporter:
+	* Next meeting organiser:
+	* Developers with affiliation:
+		* Janek (ovgu)
+		* Björn (uos)
+		* Eugenio (dlr)
+		* Amanda (uol, offis)
+		* Mirjam (uos)
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Announcement
+	* LESO Ontology https://etherpad.wikimedia.org/p/oeo-dev-110b
+		* next meeting monday 9:00, invite AW and EA
+Organisational
+	* Template - Example Topic [Name]
+		* https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+		* Note and comment
+Release
+	* Release 2.10.0 scheduled for 2025-12-10 9:00
+		* https://github.com/OpenEnergyPlatform/ontology/discussions/2131
+		* Release team: CHK, LH, MS, BG
+			* OTO und CEPO
+OEO Classes
+	* Language server [JW] 
+		* https://github.com/janekx21/owl-ms-language-server
+	* PR on propulsion / motion
+		* https://github.com/OpenEnergyPlatform/ontology/pull/2145
+		* motion: design pattern, wie change of positon abgebildet werden kann. Auch relevant für OTO
+	* PR on unit
+		* https://github.com/OpenEnergyPlatform/ontology/pull/2141
+	* Pull request diff as comment [BG]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2148
+		* Example: https://github.com/b-gehrke/oeo/pull/2
+
+OEKG
+Other Topics
+
+Collection of Tasks:
+	* Add something @A

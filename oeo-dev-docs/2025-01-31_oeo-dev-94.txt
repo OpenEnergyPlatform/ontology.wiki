@@ -1,0 +1,45 @@
+OEO Developer Meeting #94
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-93
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-94
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-95
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 2025-01-31
+Participants:
+	* Moderator: CHK
+	* Main reporter: LH
+	* Next meeting organiser:
+	* Developers with affiliation: 
+		* Carsten Hoyer-Klick (DLR) 
+		* Uwe Stucky (KIT)
+		* Ludwig (RLI)
+		* Amanda Wein (OFFIS)
+		* Eugenio (DLR)
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Announcement
+	* Events, conferences, next meeting
+	* Einbau des TIP Terminology Service in OEP. (ab Juli) 
+Organisational
+	* Organisation OEO-DEV in Berlin [CHK] 
+		* https://etherpad.wikimedia.org/p/oeo-dev-95
+		* We use the pad for the next meeting for the agenda and notes
+Release
+	* Release 2.M.P scheduled for 2024-MM-DD 
+		* https://github.com/OpenEnergyPlatform/ontology/releases
+		* Release team
+OEO Classes
+	* Template - Ontology Workspace (use for joint development) [NAME] 
+		* Add issue link
+		* Collect related terms
+		* Create an Aristotelian definition
+		* Find axioms
+OEKG
+Other Topics
+
+Collection of Tasks:
+	* Add something @A

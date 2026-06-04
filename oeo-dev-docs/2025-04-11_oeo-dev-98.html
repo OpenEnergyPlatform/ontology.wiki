@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>oeo-dev-98</title>
+<meta name="generator" content="Etherpad"/>
+<meta name="author" content="Etherpad"/>
+<meta name="changedby" content="Etherpad"/>
+<meta charset="utf-8"/>
+<style>
+ol {
+  counter-reset: item;
+}
+
+ol > li {
+  counter-increment: item;
+}
+
+ol ol > li {
+  display: block;
+}
+
+ol > li {
+  display: block;
+}
+
+ol > li:before {
+  content: counters(item, ".") ". ";
+}
+
+ol ol > li:before {
+  content: counters(item, ".") ". ";
+  margin-left: -20px;
+}
+
+ul.indent {
+  list-style-type: none;
+}
+
+
+</style>
+</head>
+<body>
+<strong>OEO Developer Meeting #98</strong><br><br><strong>Pads:</strong><br><ul class="bullet"><li>Notes from last meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;97" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-97</a></li><li>Pad to this meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;98" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-98</a></li><li>Pad for next meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;99" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-99</a></li><li>Pad template: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;oeo&#x2d;dev&#x2d;meeting&#x2d;etherpad&#x2d;template" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;oeo-dev-meeting-etherpad-template</a></ul><strong>Date: 2025-04-11</strong><br><strong>Participants:</strong><br><ul class="bullet"><li>Moderator: MS</li><li>Main reporter: LH</li><li>Next meeting organiser:</li><li>Developers with affiliation:&nbsp;<ul class="bullet"><li>MS (UOS)</li><li>EA (DLR)</li><li>LH (RLI)</li><li>JS (OFFIS)</li><li>US (KIT)</li><li>AK (KIT)</ul></li></ul><strong>Preparation:</strong><br><ul class="bullet"><li>Read last protocol: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO&#x2d;developer&#x2d;meetings" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO-developer-meetings</a></li><li>Check issues for next release: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;milestones" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;milestones</a></li><li>Load software (GitHub, git, Prot&#233;g&#233;)</ul><strong>Agenda:</strong><br><em>Announcement</em><br><ul class="bullet"><li>OEO Foundry:<ul class="bullet"><li>TA4, M4.6 (Flexfunds project bis Ende 2025)<ul class="bullet"><li>common standards and scopes for energy related ontologies</ul><li>Launched at NFDI4energy confernece (24.-26.03.)<ul class="bullet"><li>Workshop: slides<ul class="bullet"><li>ca. 10 participants</li><li>input from discussions for development of priciples and scopes</ul><li>GitHub Repo: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OEOFoundry&#x2F;OEOFoundry&#x2F;discussions" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OEOFoundry&#x2F;OEOFoundry&#x2F;discussions</a></li><li>Website: <a href="https&#x3a;&#x2F;&#x2F;oeofoundry&#x2e;github&#x2e;io&#x2F;OEOFoundry&#x2F;" rel="noreferrer noopener">https:&#x2F;&#x2F;oeofoundry.github.io&#x2F;OEOFoundry&#x2F;</a></li><li>Zenodo: <a href="https&#x3a;&#x2F;&#x2F;doi&#x2e;org&#x2F;10&#x2e;5281&#x2F;zenodo&#x2e;15170830" rel="noreferrer noopener">https:&#x2F;&#x2F;doi.org&#x2F;10.5281&#x2F;zenodo.15170830</a></li><li>press release: <a href="https&#x3a;&#x2F;&#x2F;reiner&#x2d;lemoine&#x2d;institut&#x2e;de&#x2F;en&#x2F;oeo&#x2d;foundry&#x2d;initiative&#x2d;launched&#x2d;for&#x2d;better&#x2d;use&#x2d;of&#x2d;data&#x2d;in&#x2d;the&#x2d;energy&#x2d;sector&#x2F;" rel="noreferrer noopener">https:&#x2F;&#x2F;reiner-lemoine-institut.de&#x2F;en&#x2F;oeo-foundry-initiative-launched-for-better-use-of-data-in-the-energy-sector&#x2F;</a></ul><li>For questions and to participate in the OEO Foundry, interested parties can contact us here:&nbsp;</ul></li></ul><ul class="indent"><li><ul class="indent"><li><strong>oeo-foundry@lists.rl-institut.de</strong></ul></li></ul><ul class="bullet"><li><ul class="bullet"><li>Those interested in the OEO and ontologies in general can subscribe to this mailing list:&nbsp;</ul></li></ul><ul class="indent"><li><ul class="indent"><li><strong>oeo-info-join@lists.rl-institut.de</strong> (To subscribe, send an email to this address)</ul></li></ul><ul class="bullet"><li>Darstellung der Ontologien<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OEOFoundry&#x2F;OEOFoundry&#x2F;issues&#x2F;5" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OEOFoundry&#x2F;OEOFoundry&#x2F;issues&#x2F;5</a></li><li><a href="https&#x3a;&#x2F;&#x2F;oeofoundry&#x2e;github&#x2e;io&#x2F;OEOFoundry&#x2F;ontologies&#x2F;" rel="noreferrer noopener">https:&#x2F;&#x2F;oeofoundry.github.io&#x2F;OEOFoundry&#x2F;ontologies&#x2F;</a></ul><li>OBO Foundry: Foundry Coordinated evolution<ul class="bullet"><li>DOI: 10.1038&#x2F;nbt1346</li><li>Mittwoch 23.04. 9:00 MS schickt Termin</ul></li></ul><br><em>Organisational</em><br><ul class="bullet"><li>&quot;Verwertung der OEO&quot;:&nbsp;<ul class="bullet"><li>Feedback from PTJ: wichtig immer Anwendungen (aktuelle&#x2F;k&#252;nftige) zu zeigen</li><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2039" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2039</a><ul class="bullet"><li>Kudos f&#252;r User.cff f&#252;r die OEO (LH) als Github - Version, Verlinkung zu h&#252;bsch aufbereiteter Seite mit Beschreibung des Use Cases<ul class="bullet"><li>Amiris als Beispiel</ul><li>Template f&#252;r die Beschreibung von Applications</ul></li></ul><li>Aufgaben from OEO-SC<ul class="bullet"><li>Liste der OEO-Paper-Ziationen (LH)<ul class="bullet"><li>Paper: <a href="https&#x3a;&#x2F;&#x2F;www&#x2e;sciencedirect&#x2e;com&#x2F;science&#x2F;article&#x2F;pii&#x2F;S2666546821000288" rel="noreferrer noopener">https:&#x2F;&#x2F;www.sciencedirect.com&#x2F;science&#x2F;article&#x2F;pii&#x2F;S2666546821000288</a></ul><li>OEO-USER-Meeting nur zur Anwendung (LH, MS)<ul class="bullet"><li>erstes Meeting: 13. Juni (LH organisiert)</ul><li>OEO-User-Track auf der n&#228;chsten NFDI4Energy Conference (CHK, MS, LH)</ul><li>OEO-dev in Pr&#228;senz Richtung Sept&#x2F;Okt<ul class="bullet"><li>MS organisiert Duudle</ul></li></ul><br><em>Release</em><br><ul class="bullet"><li>Release 2.M.P scheduled for 2024-MM-DD&nbsp;<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;releases" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;releases</a></li><li>Release team: EA, MS, evtl CoH</li><li>set date: April 30, 10:00</li><li>maybe only patch? we don&#x27;t have much implementations since 2.7.0</ul></li></ul><br><em>OEO Classes</em><br><br><em>OEKG</em><br><em>Other Topics</em><br><br><strong>Collection of Tasks:</strong><br><ul class="bullet"><li>Next time<ul class="bullet"><li>&nbsp;less orga and only development @all</li><li>Technologies @EA</li><li>Umlaute @EA</ul></li></ul>
+</body>
+</html>

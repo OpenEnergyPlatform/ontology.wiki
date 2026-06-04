@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>oeo-dev-118</title>
+<meta name="generator" content="Etherpad"/>
+<meta name="author" content="Etherpad"/>
+<meta name="changedby" content="Etherpad"/>
+<meta charset="utf-8"/>
+<style>
+ol {
+  counter-reset: item;
+}
+
+ol > li {
+  counter-increment: item;
+}
+
+ol ol > li {
+  display: block;
+}
+
+ol > li {
+  display: block;
+}
+
+ol > li:before {
+  content: counters(item, ".") ". ";
+}
+
+ol ol > li:before {
+  content: counters(item, ".") ". ";
+  margin-left: -20px;
+}
+
+ul.indent {
+  list-style-type: none;
+}
+
+
+</style>
+</head>
+<body>
+OEO Developer Meeting #118<br><br>Pads:<br><ul class="bullet"><li>Notes from last meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;117" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-117</a></li><li>Pad to this meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;118" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-118</a></li><li>Pad for next meeting: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;119" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-119</a></li><li>Pad template: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;oeo&#x2d;dev&#x2d;meeting&#x2d;etherpad&#x2d;template" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;oeo-dev-meeting-etherpad-template</a></ul>Date: <strong>2026-03-27</strong><br>Participants:<br>&nbsp;&nbsp;&nbsp; Uwe (KIT)<br>&nbsp;&nbsp;&nbsp; Amanda (OFFIS)<br>&nbsp;&nbsp;&nbsp; Mirjam (UOS)<br><ul class="bullet"><li>Moderator:&nbsp;</li><li>Main reporter:</li><li>Next meeting organiser:</li><li>Developers with affiliation:<ul class="bullet"></ul></li></ul>Preparation:<br><ul class="bullet"><li>Read last protocol: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO&#x2d;developer&#x2d;meetings" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;wiki&#x2F;OEO-developer-meetings</a></li><li>Check issues for next release: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;milestones" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;milestones</a></li><li>Load software (GitHub, git, Prot&#233;g&#233;)</ul>Agenda:<br><em>Announcement</em><br><br><em>Organisational</em><br><ul class="bullet"><li>Upload conference slides to zenodo, check principle links!</li><li>Links in ENERO paper are broken, we&#x27;ll do a corrigendum</li><li>oeo-dev in presence<ul class="bullet"><li>16.-17.04., in Berlin (RLI)</li><li>Uhrzeit 12:00-17:00?</li><li>Wer nimmt teil? Ludwig, Mirjam, Amanda, Jan, Norman?</li><li>Agenda: <a href="https&#x3a;&#x2F;&#x2F;etherpad&#x2e;wikimedia&#x2e;org&#x2F;p&#x2F;oeo&#x2d;dev&#x2d;120" rel="noreferrer noopener">https:&#x2F;&#x2F;etherpad.wikimedia.org&#x2F;p&#x2F;oeo-dev-120</a></ul></li></ul><br><em>Release</em><br><ul class="bullet"><li>Next release planned for may 2026</ul><br><em>OEO Classes</em><br><ul class="bullet"><li>Has energy participant &amp; co<ul class="bullet"><li><a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2190" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2190</a></li><li>goal: remove &#x27;has energy participant&#x27; (relation between artificial object and energy in processes)</li><li>schema for processes<ul class="bullet"><li>energy transformation process&nbsp;<ul class="bullet"><li>has participant some artificial object</li><li>increases some energy</li><li>process decreases some energy</ul><li>relation between artificial object and energy in the respective process??</ul></li></ul></li></ul><br><ul class="bullet"><li>Active&#x2F;reactive power: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2219" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;issues&#x2F;2219</a><ul class="bullet"><li>Checked CHIO to see if these terms exist already and can be imported, but didn&#x27;t find them</li><li>Could also consider adding terms for the units that measure reactive power (volt-ampere reactive, var) and complex power (volt-ampere, VA). OEO already imports the term &quot;watt&quot; (used for active power) from the Units Ontology.<ul class="bullet"><li>Overall, the units section of the OEO could use some restructuring - better handling of SI prefixes, cumulative units (e.g. man-hours), etc.</ul></li></ul></li></ul><br><em>Other Topics</em><br><ul class="bullet"><li>Improve template for new entity proposals<ul class="bullet"><li>current template: <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;blob&#x2F;dev&#x2F;&#x2e;github&#x2F;ISSUE&#x5f;TEMPLATE&#x2F;&#x2d;a&#x2d;&#x2d;new&#x2d;ontology&#x2d;term&#x2e;md" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;blob&#x2F;dev&#x2F;.github&#x2F;ISSUE_TEMPLATE&#x2F;-a--new-ontology-term.md</a></li><li>Better structure to guide externals in proposing new terms and support us with their implementations<ul class="bullet"><li>label of proposed term [working title]</li><li>potential synonyms</li><li>super class [label of existing entity in OEO]</li><li>definition proposal: <em>A [proposed entity] is a [proposed entity&#x27;s super class] that is [specify what distinguished the proposed entity from other entities of this kind]</em>.</li><li>guiding questions:&nbsp;<ul class="bullet"><li>What specifies the proposed entity from other entities of the proposed super class?</li><li>What would be an example of usage &#x2F; instance of this entity?</li><li>What are potential &#x2F; proposed subclasses of the proposed entity?</ul><li>Add useful definition sources &#x2F; references (not (just) wikipedia)</li><li>add milestone &#x2F; urgency level</ul><li>add a hint that responsiveness is needed from the requesting person?</li><li>disclaimer: this is a proposal, we&#x27;ll discuss, maybe it will be chanded</li><li>disclaimer: ok, if not all infos are filled out, but any infos helps us with the development</li><li>TODO: update template @AW<ul class="bullet"><li>See PR <a href="https&#x3a;&#x2F;&#x2F;github&#x2e;com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;pull&#x2F;2220" rel="noreferrer noopener">https:&#x2F;&#x2F;github.com&#x2F;OpenEnergyPlatform&#x2F;ontology&#x2F;pull&#x2F;2220</a></ul></li></ul></li></ul><br>
+</body>
+</html>

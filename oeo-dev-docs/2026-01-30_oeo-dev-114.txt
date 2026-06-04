@@ -1,0 +1,90 @@
+OEO Developer Meeting #114
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-113
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-114
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-115
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 2026-01-30
+Participants:
+	* Moderator: Mirjam
+	* Main reporter:
+	* Next meeting organiser:
+	* Developers with affiliation:
+		* Ludwig (RLI)
+		* Mirjam (UOS)
+		* Amanda (OFFIS)
+		* Jan (OFFIS)
+		* Björn (UOS)
+		* Norman Zielke (RLI)
+		* Eugenio (DLR-VE)
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Announcement
+	* DB4KWP hat begonnen
+	* SESAME wurde abgelehnt
+Organisational
+	* Best Practice working with Protégé and multiple ontologies
+		* How to easy switch "Preferences"/"New entities"???
+	* Terminumfrage für nächstes Präsenztreffen:
+		* https://dud-poll.inf.tu-dresden.de/xU3bVmsV5g/
+		* 16.-17.04., in Berlin
+	* TIB TS
+		* es geht nur entweder oeo-full oder oeo-closure. Die ontology IRI ändert sich anscheinend mit, laut Frau Arndt?! Vorschlag von TIB ist oeo-closure
+Release
+	* Release 2.11.0 scheduled for beginning of march 2026
+		* https://github.com/OpenEnergyPlatform/ontology/releases
+		* Release team: BG, LH, AW, MS
+		* PR https://github.com/OpenEnergyPlatform/ontology/pull/2186 ✔️
+OEO Classes
+	* tansmission / distribution grid [FP] (related to substation / switchyard [AW])
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2162
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1975
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1960
+			* https://github.com/OpenEnergyPlatform/ontology/issues/1960#issuecomment-2804499525
+		* Transmission grid:
+			* A transmission grid is an electricity grid that is able to transport electrical energy over long distances.
+				* A transmission grid is an electricity grid that transports electrical energy over a distance.
+				*  over long distances. for example from large generation power plants to regional or local distribution networks /  on a high-voltage level.
+				* A transmission grid is a high-voltage electricity grid that transports electrical energy between major nodes of an electricity system 
+				* A transmission grid is an electricity grid that is able to transport electrical energy over long distances.
+			* rdfs:comment: Transmission grids transfer electricity for example from large generation plants to regional or local distribution networks. They operate at high rated voltage or extra high rated voltage.
+			* has function some energy transmission function
+			* how to relate to voltage levels correctly?
+				* high rated voltage is about some transmission grid
+		* Distribution grid:
+			* A distribution grid is an electricity grid that distributes electrical energy from the transmission grid or distributed sources to end users or storages.
+			* rdfs:comment: Distribution grids usually operate at medium rated voltage or low rated voltage.
+			* has function some energy distribution function
+			* how to relate to voltage levels correctly?
+		* wir brauchen ein pattern für die Verknüpfung grid - rated voltage - etc
+
+	* substation / switchyard [AW]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1975
+
+	* obsoletion of has energy input/output of artificial objects [MS]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2190
+		* But with the axioms added in #2053 / #2120 we've got a pattern:
+			* 'energy transformation process' 'has participant' some 'artificial object
+			* 'energy transformation process' ('has occurrent part' some ('energy increase' and ('positively regulates characteristic' some 'energy')))
+			* 'energy transformation process' ('has occurrent part' some ('energy decrease' and ('negatively regulates characteristic' some 'energy')))
+		* The participating artificial object is at least indirectly connected to the increase/decrease of energy. The question is whether this is enough...
+
+	* heating / cooling degree days [MS] (next meeting)
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1397
+
+OEKG
+Other Topics
+	* NFDI4Energy Co-Simulation Scenarios
+		* Overview: https://github.com/OpenEnergyPlatform/ontology/issues/2089
+		* Asked for review for simulation scenario: https://github.com/OpenEnergyPlatform/ontology/issues/2071 /  https://github.com/OpenEnergyPlatform/ontology/pull/2125
+		* New issue for term hardware: https://github.com/OpenEnergyPlatform/ontology/issues/2196
+			* https://github.com/OpenEnergyPlatform/ontology/issues/2151
+			* hardware rename to electronic hardware
+			* NFDI4Energy team will discuss to use artificial object instead of hardware for modeling hardware integration into simulation.
+
+Collection of Tasks:
+	* Add something @A

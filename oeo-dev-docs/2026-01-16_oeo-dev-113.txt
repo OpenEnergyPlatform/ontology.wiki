@@ -1,0 +1,89 @@
+OEO Developer Meeting #113
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-112
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-113
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-114
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 2026-01-16
+Participants:
+	* Moderator: Mirjam
+	* Main reporter: Ludwig
+	* Next meeting organiser: Ludwig
+	* Developers with affiliation:
+		* Eugenio (DLR-VE)
+		* Mirjam (UOS)
+		* Jan (OFFIS)
+		* Amanda (OFFIS)
+		* Ludwig (RLI)
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Announcement
+	* Happy new year!
+	* OEO Foundry is now called ENERO Foundry: decision by Foundry Assembly and Organizational Board
+		* https://enerofoundry.github.io/ENEROFoundry/
+		* alles bis auf Mailingliste ist jetzt umbenannt!
+	* DB4KWP project (municipal heat plans)
+	* SESAME Skizze leider abgelehnt
+Organisational
+	* Themen für 2026:
+		* Use cases dokumentieren!
+		* Anwendungen in den Fokus stellen
+		* has energy participant
+	* oeo-dev in Präsenz:
+		* Terminfindung zwischen 7.-24.4. @MS
+		* wo? Stuttgart, Karlsruhe, Osna?
+Release
+	* Release 2.10.0 done in december 2025
+		* update on OEP is still missing!!
+	* Next release 2.11.0 planned for beginning of march 2026
+
+OEO Classes
+	* power line and overhead line 
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2154
+		* To fix power line: 
+			* We have energy transfer function: An energy transfer function is a function of a grid component link that has been engineered to transfer energy over a spatial distance.
+			* Update power line to: A power line is a grid component link that is an uninterrupted transmission system between two nodes in an electricity grid. It has the energy transfer function.
+			* A power line is a grid component link that enables the transfer of electricity between nodes in an electricity grid. (aggreed, fits defs of grid component link and grid node as well)
+			* And add axiom to energy transfer function
+		* Def proposal for overhead line for vehicles (e.g. electric vehicle powering wire): 
+			* Distinguish powerline for vehicles and overhead line and third rail (subclasses) for vehicles
+			* A power line for vehicles is a power line that is used to transfer electrical energy to an electrically propelled vehicle. The conductor is installed alongside or above the vehicles.
+				* A power line for vehicles is a power line that is designed to transfer electrical energy to an electrically propelled vehicle. The conductor is installed alongside, above or embedded in the infrastructure used by the vehicles.  (aggreed)
+				* comment: For example third rail or catenary
+			* An xxxx is a power line that is used to transfer electrical energy above the ground to an electrically propelled vehicle.
+			* A third rail is a power line installed near the rails of a railway track that is used to transfer electrical energy to an electrically propelled vehicle
+		* Def proposal for overhead power line not related to vehicles: 
+			* An overhead power line is a power line that is used to transfer electrical energy installed above the ground. [conductor] (aggreed)
+				* https://en.wikipedia.org/wiki/Overhead_power_line
+			* A yyyy is a power line installed above the ground/ held above ground by some structure. (?)
+				* -> A power line support structure is an artificial object with the function of holding overhead power lines above the ground surface. (aggreed)
+					* -> Pylon
+					* Tower / transmission tower (also electricity pylon) https://en.wikipedia.org/wiki/Transmission_tower
+						* OSM: A large metal structure that supports high-voltage overhead lines. Built on-site and varying in shape, it is often visible in satellite imagery by its star-shaped or π-shaped footprint. Map as a  and tag with power=tower. Map as with power=tower.
+						* An electricity pylon is a power line support structure that is designed to carry one or more overhead power lines, typically constructed as lattice or tubular tower made of steel. 
+							* alt. label: transmission tower, hydro tower, pylon
+					* -> Pole 
+						* https://wiki.openstreetmap.org/wiki/Power_networks#Poles
+						* https://en.wikipedia.org/wiki/Utility_pole
+						* OSM: A smaller structure for supporting minor lines or cables. Typically made of wood or metal, with a simple T-shaped crossbar. Map as a  and tag with power=pole.
+						* A utility pole is a power line support structure used to support one or more overhead power lines, typically constructed from wood, metal, concrete, or composite materials.
+							* alt. labels: transmission pole, power pole, hydro pole
+		* Def: submarine power line:
+			* A submarine power line is a power line that is installed below the sea surface. [undersea cable]  (aggreed)
+		* Def: underground power line:
+			* An underground power line is a power line that is installed below the ground surface. [underground cable]  (aggreed)
+		* Discuss labelling (xxxx, yyyy) in the next dev meeting
+			* overhead line for vehicles (xxxx) suggestions:
+				* "electric vehicle powering wire"
+				* "overhead line", "overhead catenary", "overhead contact line", third rail
+	* 
+
+OEKG
+Other Topics
+
+Collection of Tasks:
+	* Add something @A

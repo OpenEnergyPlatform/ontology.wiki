@@ -1,0 +1,72 @@
+OEO Developer Meeting #118
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-117
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-118
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-119
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 2026-03-27
+Participants:
+    Uwe (KIT)
+    Amanda (OFFIS)
+    Mirjam (UOS)
+	* Moderator: 
+	* Main reporter:
+	* Next meeting organiser:
+	* Developers with affiliation:
+		* 
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Announcement
+
+Organisational
+	* Upload conference slides to zenodo, check principle links!
+	* Links in ENERO paper are broken, we'll do a corrigendum
+	* oeo-dev in presence
+		* 16.-17.04., in Berlin (RLI)
+		* Uhrzeit 12:00-17:00?
+		* Wer nimmt teil? Ludwig, Mirjam, Amanda, Jan, Norman?
+		* Agenda: https://etherpad.wikimedia.org/p/oeo-dev-120
+
+Release
+	* Next release planned for may 2026
+
+OEO Classes
+	* Has energy participant & co
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2190
+		* goal: remove 'has energy participant' (relation between artificial object and energy in processes)
+		* schema for processes
+			* energy transformation process 
+				* has participant some artificial object
+				* increases some energy
+				* process decreases some energy
+			* relation between artificial object and energy in the respective process??
+
+	* Active/reactive power: https://github.com/OpenEnergyPlatform/ontology/issues/2219
+		* Checked CHIO to see if these terms exist already and can be imported, but didn't find them
+		* Could also consider adding terms for the units that measure reactive power (volt-ampere reactive, var) and complex power (volt-ampere, VA). OEO already imports the term "watt" (used for active power) from the Units Ontology.
+			* Overall, the units section of the OEO could use some restructuring - better handling of SI prefixes, cumulative units (e.g. man-hours), etc.
+
+Other Topics
+	* Improve template for new entity proposals
+		* current template: https://github.com/OpenEnergyPlatform/ontology/blob/dev/.github/ISSUE_TEMPLATE/-a--new-ontology-term.md
+		* Better structure to guide externals in proposing new terms and support us with their implementations
+			* label of proposed term [working title]
+			* potential synonyms
+			* super class [label of existing entity in OEO]
+			* definition proposal: A [proposed entity] is a [proposed entity's super class] that is [specify what distinguished the proposed entity from other entities of this kind].
+			* guiding questions: 
+				* What specifies the proposed entity from other entities of the proposed super class?
+				* What would be an example of usage / instance of this entity?
+				* What are potential / proposed subclasses of the proposed entity?
+			* Add useful definition sources / references (not (just) wikipedia)
+			* add milestone / urgency level
+		* add a hint that responsiveness is needed from the requesting person?
+		* disclaimer: this is a proposal, we'll discuss, maybe it will be chanded
+		* disclaimer: ok, if not all infos are filled out, but any infos helps us with the development
+		* TODO: update template @AW
+			* See PR https://github.com/OpenEnergyPlatform/ontology/pull/2220
+

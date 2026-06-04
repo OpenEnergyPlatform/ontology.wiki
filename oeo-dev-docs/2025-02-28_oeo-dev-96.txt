@@ -1,0 +1,115 @@
+OEO Developer Meeting #96
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-95
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-96
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-97
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 2025-02-28
+Participants:
+	* Moderator: MS
+	* Main reporter:
+	* Next meeting organiser:
+	* Developers with affiliation: 
+		* Carsten Hoyer-Klick (DLR) 
+		* Mirjam (UOS)
+		* Amanda Wein (OFFIS)
+		* Jan Sören Schwarz (OFFIS)
+		* Uwe Stucky (KIT)
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Announcement
+	* G-PST Interoperability meeting
+		* presentation of oeo
+		* Amiris use case [UF]
+		* How do we want to present our use cases?
+			* Wiki/Github page
+			* Beispiel Helmholtz energy computing initiative
+				* https://energy.helmholtz.de/aktuelles/helmholtz-energy-computing-initiative/remix/
+				* https://helmholtz.software/software?keywords=%5B%22ESD%22%5D&page=1&rows=12
+			* databus
+			* oemetadata
+			* oekg
+		* OEO -- CIM
+			* CIM: data model for electricity grids
+			* nfdi4energy co-simulation ontology, JS einbeziegen
+Organisational
+	* Template - Example Topic [Name] 
+		* https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+		* Note and comment
+Release
+	* Release 2.7.0 scheduled for 2025-03-06 
+		* https://github.com/OpenEnergyPlatform/ontology/releases
+		* Release team: MS, LH, EA, CoH
+		* https://github.com/OpenEnergyPlatform/ontology/discussions/2018
+OEO Classes
+	* cco import [LG, MS]
+		* https://github.com/OpenEnergyPlatform/ontology/pull/2016
+		* import of terms from event ontology done
+	* meno import [MS]
+		* https://github.com/OpenEnergyPlatform/ontology/pull/2022
+		* preparation of meno import, leave out specific energy transformations
+		* meno: mapping to cco event ontology
+		* what about energies?
+	* dual licence [LH]
+		* CC0 1.0 OR MIT
+		* https://github.com/OpenEnergyPlatform/ontology/pull/2021
+		* https://github.com/OpenEnergyPlatform/ontology/issues/1985
+		* discussions: see OEO-SC pad
+	* oekg predicates [MS] 
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2013
+		* all relevant predicates (relations) from oekg should be part of oeo or other relevant terminology
+		* requires "shortcut relations" because of oeo structure
+			* study - scenario bundle
+			* scenario - scenario factsheet
+			* https://github.com/OpenEnergyPlatform/ontology/pull/2023
+
+Collection of Tasks from oeo-dev-95:
+	* OEO: 
+		* partial CCO event ontology import finalisieren @MS, LH, CH
+			* Gute Dokumentation im Issue!!
+		* MENO mapping @LG
+		* MENO import @MS, LH, CH
+		* Energy prozesse in OEO anpassen @MS, LH, CH
+		* Dokumentation überarbeiten @LH
+		* Lizenzwechsel @LH -> Ende Feb.
+		* OEO-Tools Lizenz wählen @LH
+		* URLs ändern @MS, LH, CH
+	* OTO
+		* Review BFO-Version @MS @LH
+		* Dokumentation anlegen @Sirko
+		* CCO Import @CHK
+			* Time ontology wird nicht importiert
+			* event ontology als nächstes
+	* OEMetadata
+		* Context.json IRI ändern @LH -> heute
+		* Review Context Terms @ALL
+	* OMI
+		* Validierungen und Statistiken der OEO-Anwendung @LH -> Mittelfristig
+	* Vergleichtstool: Koordination mit Uni Freiburg (NFDI - Mirko Schäfer, Finn Peters) und Adel und RLI und UOS @AW
+		* Koordinationstermin? 
+	* Ontologieprojekt entwickeln @RLI, @DLR, @UOS, @OFFIS
+		* Einseiter zu Inhalten und Zielen @LH
+	* FNE
+		* Datengruppe mit Schwerpunkt Dateninfrastruktur und Ontologien @CHK
+			* LH: bitte rückmelden zu CHKs Vorschlag
+			* Workshop der Projekte NEED/NFDI/???/PtJ/BMWK
+	* Community: 
+		* Darstellung der Projekte, Institute und Personen sollte verbessert werden [LH]
+			* Use cases, siehe oben
+		* OEO-SC-Seite sollte geupdated werden [LH]
+
+Paper:
+	* OTO-Paper Introduction @CHK
+	* OEO Lessons-Learned and Future Plans @EA, MS, LE
+	* OEMetadata 2.0 @LH
+	* OEOFounrdy: Standards and Scopes of energy related ontologies
+	* OEFamily Architecture / OEP @JH @LH @MS @TM
+	* OEKG @MS @JH @LH
+"Räucher-Tofu-Block-Taktik"
+
+Collection of Tasks:
+	* Add something @A               

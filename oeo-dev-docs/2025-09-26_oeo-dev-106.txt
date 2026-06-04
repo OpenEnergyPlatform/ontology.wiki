@@ -1,0 +1,130 @@
+-OEO Developer Meeting #106
+
+Pads:
+	* Notes from last meeting: https://etherpad.wikimedia.org/p/oeo-dev-105
+	* Pad to this meeting: https://etherpad.wikimedia.org/p/oeo-dev-106
+	* Pad for next meeting: https://etherpad.wikimedia.org/p/oeo-dev-107
+	* Pad template: https://github.com/OpenEnergyPlatform/ontology/wiki/oeo-dev-meeting-etherpad-template
+Date: 2025-09-26
+Participants:
+	* Moderator: Mirjam
+	* Main reporter:
+	* Next meeting organiser:
+	* Developers with affiliation:
+		* Anis (KIT/HMC)
+		* Jan (OFFIS)
+		* Amanda (OFFIS)
+		* Mirjam (UOS)
+		* Ludwig (RLI)
+		* Björn (UOS)
+		* Eugenio (DLR)
+Preparation:
+	* Read last protocol: https://github.com/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings
+	* Check issues for next release: https://github.com/OpenEnergyPlatform/ontology/milestones
+	* Load software (GitHub, git, Protégé)
+Agenda:
+Announcement
+	* FOIS and ISAO 2025
+		* great event, recommendation for all ontology developers
+		* learnings for OEO-dev
+			* we need design patterns and annotation guidelines for users
+				* possible discussion topic for 27-28.10 meetings
+				* topic for user meetings
+		* proceedings: https://ebooks.iospress.nl/doi/10.3233/FAIA409 
+Organisational
+	* Planning next oeo-dev meeting in presence
+		* (maybe) together with OEO Foundry workshop
+		* 27.10, 28.10 in Oldenburg, ~10 participants
+		* one day for OEO Foundry meeting, one day for oeo-dev meeting
+		* Location: OFFIS, Room U64 (Escherweg 2, 26121 Oldenburg)
+			* Agenda, when do we start/end?
+				* room is reserved from 8:00-17:00 on both days
+			* Participants: Anis, Mirjam, Amanda, Eugenio, Jan
+		* Themenvorschläge:
+			* Alignment EMMO-OEO (Materialwissenschaft, ggf mit Material Digital abgleichen)
+			* Fossil fuels: https://github.com/OpenEnergyPlatform/ontology/issues/1958 
+			* co-simulation scenarios (https://github.com/OpenEnergyPlatform/ontology/issues/2089)
+			* Sub-Ontologien zur Darstellung von Prozessen mit deren möglichen Teilnehmern, Parametern und Indikatoren (Variablen), etc.
+			* unit (UO) ist nicht in der BFO-Hierarchie
+			* OEO Foundry: IAO vs CCO
+	* Rollen (OEO Github repo) -- nächstes meeting
+	* OEO and FAIR (again)
+		* https://fair-checker.france-bioinformatique.fr/check
+		* https://foops.linkeddata.es/FAIR_validator.html
+	* TS4NFDI in the OEP
+		* https://github.com/ts4nfdi
+		* OEO Viewer
+		* OEO Classes
+		* will be implemented until end of october 
+Release
+	* Release 2.9.0 scheduled for 2025-10-01
+		* https://github.com/OpenEnergyPlatform/ontology/releases
+		* Release team: EA, JS, MS
+OEO Classes
+	* Hygiene tests [EA]:
+		* https://github.com/OpenEnergyPlatform/ontology/pull/2113
+		* test causes some failures
+			* Unit außerhalb der Hierarchie
+			* duplicate labels (wegen importen)
+			* trailing white space: nur für OEO Klassen anwenden. Warnung für importierte zb IAO?
+			* @EA: Ignore extenal ontologies in whitespace test
+			* @EA: Check for prefixes in duplicate labels test
+	* rdfs:label in OEO Foundry [AW, MS]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2121
+		* Eilt nicht, in Ruhe recherchieren
+	* Hands on: implementation and review [MS]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2119
+	* scenario subclasses [FP, MS]
+		* https://github.com/OpenEnergyPlatform/ontology/issues/2099
+		* Technology scenario:
+			* An technology scenario is a scenario that investigates future system states with the focus on a specific technology.
+			* equivalent to scenario and is about some technology
+		* Sector Focused Scenario
+			* A sector focused scenario is a technology scenario that focuses on a specific sector.
+			* direct subclass of scenario
+			* equivalent to scenario and is about some sector
+		* Power-to-x- technologies scenario
+			* A power-to-x-technologies scenario is a technology scenario with the focus on the usage of power-to-x- technologies in the different demand sectors.
+				* formerly, this referred to "green molecules" which was replaced by power-to-fuel
+				* is about some power-to-fuel technology
+				* alternative term: green-molecules-scenario (p2x muss nicht unbedingt grün sein)
+		* Electrification scenario
+			* An electrification scenario is a technology scenario scenario with the focus on electrification in the different demand sectors.
+			* Axiom?
+				* related to sector-coupling technology?
+				* related to electrical energy share?
+				* Begriffsklärung von Electrification notwendig @FP
+				* Kommentar: Unterschied Elektrifizierung (Neu-Elektrifizierung / Technologie-Wechsel) - Ziel mitdenken
+		* Hydrogen Scenario
+			* A hydrogen scenario is an technology scenario with the focus on the usage hydrogen in the different demand sectors.
+			* is about some demand sector and is about some technology (which one?)
+				* hydrogenification vs electrification
+				* nochmal Input von FP
+				* Hydrogenification ist keine klassische Technologie, sondern ein bisschen was anderes. Systemische Kategorie/ Technologiestruktur -- eigenes Issue erstellen @MS
+
+	* review: implementierung der energy transformation subclasses [MS]
+		* https://github.com/OpenEnergyPlatform/ontology/pull/2120
+	* check onotologies on sustainability:  [MS]
+		* Sustainability Core Ontology (SCO)
+		* Sustainable Development Goals Interface Ontology (SDGIO)
+		* Sustainable Met Systems Ontology (SuMSO)
+		* Sustainable Development and Climate (SDC) Ontology. 
+
+OEKG
+Other Topics
+
+Collection of Tasks:
+	* Document and explain design patterns @MS
+	* Document and explain annotation guidelines @MS
+
+OBO and IOF: no explicit principle
+Cross-over requirement:
+What are the basics?
+What‘s already there in our proposed principes?
+Where to extend them?
+How to measure?
+Existing FAIR checkers 
+Domain specific
+Not ontology specific
+Not able to check distributed documentation (see documentation principle)
+
