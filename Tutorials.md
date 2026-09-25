@@ -20,3 +20,4 @@
 * ### [...Change Settings to Numeric Identifiers](https://github.com/OpenEnergyPlatform/ontology/wiki/Numerical-Identifiers)
 
 ## [...Maintain automated Workflows for GitHub Issues and PRs](/OpenEnergyPlatform/ontology/wiki/How-to-maintain-automated-Workflows-for-GitHub-Issues-and-PRs)
+## [...Make Terms obsolete/deprecated](Make-terms-obsolete)
