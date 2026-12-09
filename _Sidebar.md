@@ -55,5 +55,6 @@ This sections will contain the full workflow in the future
     * [ ROBOT](/OpenEnergyPlatform/ontology/wiki/ROBOT-as-commandline-tool)
   * [**Community**](/OpenEnergyPlatform/ontology/wiki/Community)
     * [Developer Meetings and Notes](/OpenEnergyPlatform/ontology/wiki/OEO-developer-meetings)
+    * [User Meetings and Notes](/OpenEnergyPlatform/ontology/wiki/OEO-user-meetings)
     * [OEO Steering Committee](/OpenEnergyPlatform/ontology/wiki/OEO-Steering-Committee)
     * [Outreach](/OpenEnergyPlatform/ontology/wiki/Outreach)
