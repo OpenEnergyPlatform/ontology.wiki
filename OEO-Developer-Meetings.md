@@ -4,6 +4,9 @@
 Clone the OEO wiki. There is a folder called _oeo-dev-docs_.
 Save the respective file there, link it in the list below and commit.
 
+# 2026
+- 2026-12-03 OEO-DEV 137: https://pad.gwdg.de/s/yn-2q_i5TO
+
 # 2024
 
 * 2024-12-13 OEO-DEV 92
